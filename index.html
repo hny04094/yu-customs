@@ -111,6 +111,58 @@
         <p>받은 서류만 그대로 신고하지 않습니다. 신고 전에 품목과 요건을 검토하고, FTA와 환급까지 연결합니다.</p>
       </div>
     </div>
+    <div class="rpt" id="rpt">
+      <div class="rpt-h">
+        <div><b>통관 현황 리포트</b><span class="ex">예시 화면 · 실제 고객 데이터가 아닙니다</span></div>
+        <div class="rtabs" role="tablist" aria-label="리포트 주기">
+          <button role="tab" aria-selected="true" data-r="d">Daily</button>
+          <button role="tab" aria-selected="false" data-r="w">Weekly</button>
+          <button role="tab" aria-selected="false" data-r="m">Monthly</button>
+        </div>
+      </div>
+
+      <div class="rp" data-p="d">
+        <p class="rcap">매일 아침 · 오늘 진행 중인 통관 건</p>
+        <div class="rkpi"><div><small>진행 중</small><b>6건</b></div><div><small>오늘 수리 예정</small><b>3건</b></div><div><small>세관 보완 요청</small><b class="warn">1건</b></div><div><small>요건 확인 대기</small><b>2건</b></div></div>
+        <div class="rtw"><table class="rtb">
+          <thead><tr><th>B/L 번호</th><th>품목</th><th>도착</th><th>진행 단계</th><th>메모</th></tr></thead>
+          <tbody>
+            <tr><td>HDMU1234567</td><td>산업용 펌프 부품</td><td>12/18</td><td><span class="st ok">수리 완료</span></td><td>반출 가능</td></tr>
+            <tr><td>MAEU7654321</td><td>화학 첨가제</td><td>12/19</td><td><span class="st go">심사 중</span></td><td>오늘 수리 예정</td></tr>
+            <tr><td>ONEY2468135</td><td>건강기능식품 원료</td><td>12/19</td><td><span class="st wait">요건 확인</span></td><td>식약처 검사 진행</td></tr>
+            <tr><td>COSU1357924</td><td>와인</td><td>12/20</td><td><span class="st warn">보완 요청</span></td><td>원산지 서류 요청됨 · 오늘 제출</td></tr>
+            <tr><td>EGLV9753186</td><td>계측 장비</td><td>12/21</td><td><span class="st">서류 검토</span></td><td>HS코드 사전 검토 완료</td></tr>
+          </tbody>
+        </table></div>
+      </div>
+
+      <div class="rp" data-p="w" hidden>
+        <p class="rcap">매주 월요일 · 이번 주 챙길 기한과 요건</p>
+        <div class="rkpi"><div><small>이번 주 수리</small><b>14건</b></div><div><small>평균 통관 소요</small><b>1.6일</b></div><div><small>다가오는 기한</small><b class="warn">3건</b></div><div><small>신규 품목 검토</small><b>2건</b></div></div>
+        <ul class="rdl">
+          <li><span class="dd warn">D-2</span><div><b>관세 납부 기한</b><small>MAEU7654321 · 수리일부터 15일</small></div></li>
+          <li><span class="dd">D-5</span><div><b>수입신고 기한</b><small>보세창고 반입 건 · 반입일부터 30일</small></div></li>
+          <li><span class="dd">D-9</span><div><b>FTA 사후 적용 신청</b><small>지난 수입 건 · 수리일부터 1년 이내</small></div></li>
+          <li><span class="dd ok">완료</span><div><b>신규 품목 요건 확인</b><small>건강기능식품 원료 · 계약 전 검토</small></div></li>
+        </ul>
+      </div>
+
+      <div class="rp" data-p="m" hidden>
+        <p class="rcap">매월 초 · 지난달 세액·FTA·환급 정리</p>
+        <div class="rkpi"><div><small>월 수입신고</small><b>42건</b></div><div><small>납부 세액</small><b>1억 2,400만 원</b></div><div><small>FTA 절감액</small><b class="good">1,850만 원</b></div><div><small>환급 신청 예정</small><b class="good">620만 원</b></div></div>
+        <div class="rch" aria-label="최근 6개월 납부 세액과 FTA 절감액 막대 그래프 예시">
+          <div class="bars">
+            <div><i style="height:62%"></i><i class="s" style="height:18%"></i><span>7월</span></div>
+            <div><i style="height:70%"></i><i class="s" style="height:22%"></i><span>8월</span></div>
+            <div><i style="height:55%"></i><i class="s" style="height:16%"></i><span>9월</span></div>
+            <div><i style="height:78%"></i><i class="s" style="height:26%"></i><span>10월</span></div>
+            <div><i style="height:66%"></i><i class="s" style="height:24%"></i><span>11월</span></div>
+            <div><i style="height:84%"></i><i class="s" style="height:30%"></i><span>12월</span></div>
+          </div>
+          <p class="lg"><span><i></i>납부 세액</span><span><i class="s"></i>FTA 절감액</span></p>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -354,6 +406,10 @@
     `<a class="area${c?' core':''}" id="${ids[i]}" href="${pages[i]}"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><small>${s}</small><h3>${h}</h3><p>${p}</p><span class="more">자세히 보기 →</span></a>`).join('');
   $('qgrid').innerHTML = quick.map(([t,i]) => `<a href="${pages[i]}"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg>${t}</a>`).join('');
 
+  document.querySelectorAll('#rpt .rtabs button').forEach(b => b.addEventListener('click', () => {
+    document.querySelectorAll('#rpt .rtabs button').forEach(x => x.setAttribute('aria-selected', x === b));
+    document.querySelectorAll('#rpt .rp').forEach(p => p.hidden = p.dataset.p !== b.dataset.r);
+  }));
   const fl = $('fl');
   const io = new IntersectionObserver(es => es.forEach(e => fl.classList.toggle('hide', e.isIntersecting)), { threshold: 0.15 });
   io.observe($('contact'));

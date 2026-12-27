@@ -325,7 +325,7 @@ footer b{color:var(--ink)}
 .todo-t{display:inline-block;border:1.5px dashed var(--orline);background:var(--orbg);color:var(--ort);border-radius:6px;padding:0 8px;font-size:13px;font-weight:700}
 .sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px}
 @media(max-width:860px){.cards3{grid-template-columns:minmax(0,1fr)}}
-footer .in{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
+footer .in{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:start}
 footer h3{font-size:15px;color:var(--ink);margin-bottom:8px}
 footer dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px}
 footer dt{color:var(--mute)}footer dd{margin:0;color:var(--ink)}

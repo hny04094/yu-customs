@@ -431,7 +431,7 @@
     $('ok').style.display = $('done').style.display = 'none';
     try {
       const r = await fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-        body: JSON.stringify({ ...data, _subject: `[홈페이지 문의] ${data['회사명']} · ${types}`, _template: 'table' }) });
+        body: JSON.stringify({ ...data, _cc: 'hny04094@gmail.com', _subject: `[홈페이지 문의] ${data['회사명']} · ${types}`, _template: 'table' }) });
       const j = await r.json().catch(() => ({}));
       if (!r.ok || String(j.success) === 'false') throw new Error('fail');
       $('ok').style.display = 'block';

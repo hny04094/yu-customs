@@ -3,6 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google 태그 (GTM-5KDHW8X3) · 실제 홈페이지 주소에서만 작동합니다 -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  if (location.hostname === 'hny04094.github.io') {
+    var gs = document.createElement('script'); gs.async = true;
+    gs.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-5KDHW8X3';
+    document.head.appendChild(gs);
+    gtag('js', new Date());
+    // 문의 버튼 클릭 집계: 전화, 카카오톡, 이메일
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
+      var h = a.getAttribute('href');
+      var t = h.indexOf('tel:') === 0 ? 'phone' : h.indexOf('pf.kakao.com') > -1 ? 'kakao' : h.indexOf('mailto:') === 0 ? 'email' : '';
+      if (t) gtag('event', 'contact_click', { method: t });
+    });
+  }
+</script>
 <title>유한나 관세사 | 수출입 통관·관세환급 전문 관세사</title>
 <meta name="description" content="수입통관, 수출통관, 검역·요건 확인, FTA 원산지, 관세환급, 보세공장까지. 관세법인 환급 컨설팅 경력 유한나 관세사가 직접 챙깁니다. 누적 관세 환급액 50억 원, 첫 상담 무료.">
 <link rel="canonical" href="https://hny04094.github.io/yu-customs/">
@@ -444,6 +462,7 @@
       const j = await r.json().catch(() => ({}));
       if (!r.ok || String(j.success) === 'false') throw new Error('fail');
       $('ok').style.display = 'block';
+      gtag('event', 'generate_lead', { method: 'form' });
       f.querySelectorAll('input:not([type=checkbox]),textarea').forEach(x => { x.value = ''; });
       f.querySelectorAll('input[type=checkbox]').forEach(x => x.checked = false);
     } catch {

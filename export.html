@@ -3,6 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google 태그 (GTM-5KDHW8X3) · 실제 홈페이지 주소에서만 작동합니다 -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  if (location.hostname === 'hny04094.github.io') {
+    var gs = document.createElement('script'); gs.async = true;
+    gs.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-5KDHW8X3';
+    document.head.appendChild(gs);
+    gtag('js', new Date());
+    // 문의 버튼 클릭 집계: 전화, 카카오톡, 이메일
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
+      var h = a.getAttribute('href');
+      var t = h.indexOf('tel:') === 0 ? 'phone' : h.indexOf('pf.kakao.com') > -1 ? 'kakao' : h.indexOf('mailto:') === 0 ? 'email' : '';
+      if (t) gtag('event', 'contact_click', { method: t });
+    });
+  }
+</script>
 <title>수출통관 | 유한나 관세사 · 수출입 통관·관세환급 전문</title>
 <meta name="description" content="수출신고와 선적 일정을 관리하고, 수출신고필증은 관세환급 자료로 보관해 환급까지 이어지게 합니다.">
 <link rel="canonical" href="https://hny04094.github.io/yu-customs/export.html">

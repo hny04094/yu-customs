@@ -3,6 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google 태그 (GTM-5KDHW8X3) · 실제 홈페이지 주소에서만 작동합니다 -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  if (location.hostname === 'hny04094.github.io') {
+    var gs = document.createElement('script'); gs.async = true;
+    gs.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-5KDHW8X3';
+    document.head.appendChild(gs);
+    gtag('js', new Date());
+    // 문의 버튼 클릭 집계: 전화, 카카오톡, 이메일
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
+      var h = a.getAttribute('href');
+      var t = h.indexOf('tel:') === 0 ? 'phone' : h.indexOf('pf.kakao.com') > -1 ? 'kakao' : h.indexOf('mailto:') === 0 ? 'email' : '';
+      if (t) gtag('event', 'contact_click', { method: t });
+    });
+  }
+</script>
 <title>보세공장 | 유한나 관세사 · 수출입 통관·관세환급 전문</title>
 <meta name="description" content="보세공장은 외국물품을 관세를 내지 않은 상태로 제조·가공할 수 있는 곳입니다. 반출입 신고와 재고 관리, 세관 대응을 맡습니다.">
 <link rel="canonical" href="https://hny04094.github.io/yu-customs/bonded.html">

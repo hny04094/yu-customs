@@ -3,6 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google 태그 (GTM-5KDHW8X3) · 실제 홈페이지 주소에서만 작동합니다 -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  if (location.hostname === 'hny04094.github.io') {
+    var gs = document.createElement('script'); gs.async = true;
+    gs.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-5KDHW8X3';
+    document.head.appendChild(gs);
+    gtag('js', new Date());
+    // 문의 버튼 클릭 집계: 전화, 카카오톡, 이메일
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
+      var h = a.getAttribute('href');
+      var t = h.indexOf('tel:') === 0 ? 'phone' : h.indexOf('pf.kakao.com') > -1 ? 'kakao' : h.indexOf('mailto:') === 0 ? 'email' : '';
+      if (t) gtag('event', 'contact_click', { method: t });
+    });
+  }
+</script>
 <title>검역·요건 확인 | 유한나 관세사 · 수출입 통관·관세환급 전문</title>
 <meta name="description" content="식품·주류·식물처럼 검역이나 인증이 필요한 품목은 신고 전에 요건을 갖춰야 합니다. 처음 들여오는 품목은 계약 전에 확인해 드립니다.">
 <link rel="canonical" href="https://hny04094.github.io/yu-customs/check.html">

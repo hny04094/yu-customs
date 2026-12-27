@@ -431,3 +431,11 @@ body{counter-reset:sec}
 .kick.num{counter-increment:sec;display:flex;align-items:center;flex-wrap:wrap;gap:4px 10px;font-size:14px}
 .kick.num::before{content:counter(sec,decimal-leading-zero) "  " attr(data-en);white-space:pre;font-size:12.5px;font-weight:800;letter-spacing:.16em;color:var(--ort);padding-right:10px;border-right:1px solid var(--line)}
 .dk .kick.num::before{border-color:#3A4541}
+
+/* 카카오톡 상담 */
+.ki{width:20px;height:20px;flex:none}
+.kko{gap:7px}
+.float .kko{background:#191C1B;color:#F2F5F4;border-color:#3A4541}
+.kcall b{display:flex;align-items:center;gap:8px;font-size:clamp(18px,2.2vw,22px)}
+.kcall .ki{width:24px;height:24px}
+@media(max-width:900px){.float{gap:6px}.float .btn{padding:0 8px;font-size:15px}.float .kko span{font-size:0}.float .kko span::after{content:"카톡 상담";font-size:15px}}

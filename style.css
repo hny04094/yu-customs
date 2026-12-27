@@ -439,3 +439,9 @@ body{counter-reset:sec}
 .kcall b{display:flex;align-items:center;gap:8px;font-size:clamp(18px,2.2vw,22px)}
 .kcall .ki{width:24px;height:24px}
 @media(max-width:900px){.float{gap:6px}.float .btn{padding:0 8px;font-size:15px}.float .kko span{font-size:0}.float .kko span::after{content:"카톡 상담";font-size:15px}}
+
+/* 문의하기 단일 버튼 (카카오톡 채널) */
+.float.kfab{position:fixed;left:auto;top:auto;right:max(24px,calc((100vw - 1200px)/2));bottom:32px;display:inline-flex;align-items:center;gap:8px;padding:20px 40px;border-radius:999px;background:var(--or);color:var(--onor);font-weight:800;font-size:17px;text-decoration:none;border:0;box-shadow:0 10px 28px rgba(60,200,170,.4);z-index:60}
+.float.kfab:hover{filter:brightness(1.06)}
+.float.kfab .ki{width:16px;height:16px}
+@media(max-width:900px){.float.kfab{right:16px;left:auto;bottom:calc(16px + env(safe-area-inset-bottom,0px));padding:13px 20px;font-size:15px;background:var(--or);border-top:0}body{padding-bottom:0}}

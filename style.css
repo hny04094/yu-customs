@@ -425,3 +425,9 @@ background:linear-gradient(90deg,rgba(12,15,14,.94) 0%,rgba(12,15,14,.82) 50%,rg
 .pcta .pb{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
 .pcta .btn.ghost{background:rgba(15,18,17,.4);color:#F2F5F4;border-color:rgba(242,245,244,.35)}
 @media(max-width:700px){.pcta{background:linear-gradient(rgba(12,15,14,.86),rgba(12,15,14,.9)),url(img/cta.webp) center/cover #0F1211}.pcta h2 br{display:none}}
+
+/* 번호 붙은 구간 제목 */
+body{counter-reset:sec}
+.kick.num{counter-increment:sec;display:flex;align-items:center;flex-wrap:wrap;gap:4px 10px;font-size:14px}
+.kick.num::before{content:counter(sec,decimal-leading-zero) "  " attr(data-en);white-space:pre;font-size:12.5px;font-weight:800;letter-spacing:.16em;color:var(--ort);padding-right:10px;border-right:1px solid var(--line)}
+.dk .kick.num::before{border-color:#3A4541}

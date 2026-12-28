@@ -333,7 +333,7 @@
       </div>
       <button class="btn" type="submit" id="sb">무료 상담 신청하기</button>
       <p class="fnote">신청하시면 담당 관세사 이메일로 바로 접수됩니다.</p>
-      <div id="ok" role="status"><b>신청이 접수되었습니다.</b><p>남겨 주신 연락처로 곧 연락드리겠습니다.</p></div>
+      <div id="ok" role="status"><b>신청이 접수되었습니다.</b><p>남겨 주신 연락처로 곧 연락드리겠습니다.</p><p style="margin-top:8px">제품 사진이나 서류(송장, 성분표, 수입신고필증 등)가 있으면 <a href="mailto:hny0409@cacustoms.co.kr?subject=%5B%EC%83%81%EB%8B%B4%20%EC%9E%90%EB%A3%8C%5D%20" style="text-decoration:underline">이메일로 보내 주세요</a>. 더 빨리 검토할 수 있습니다.</p></div>
       <p id="err" class="fnote" role="alert" hidden>전송되지 않았습니다. 잠시 후 다시 눌러 주시거나 031-287-7457(내선 203)으로 전화 주세요.</p>
     </form>
   </div>
@@ -418,7 +418,10 @@
   }));
 
   // 수수료 계산기에서 넘어오면 문의 내용을 미리 채웁니다
-  { const q = new URLSearchParams(location.search).get('q'); if (q && !$('msg').value) $('msg').value = q.slice(0, 500); }
+  { const q = new URLSearchParams(location.search).get('q'); if (q && !$('msg').value) $('msg').value = q.slice(0, 500);
+    // 주제에 맞는 업무 칸 미리 체크
+    if (q) { const M = [['t1', /수입통관|통관 비용|통관 보류|HS코드/], ['t2', /수출통관/], ['t3', /검역|요건|식품 수입/], ['t4', /FTA/], ['t6', /관세환급/], ['t5', /보세공장/]];
+      M.forEach(function (m) { const c = $(m[0]); if (c && m[1].test(q.split('\n')[0] + (q.split('\n')[1] || ''))) c.checked = true; }); } }
   const f = $('f');
   const MAIL = 'hny0409@cacustoms.co.kr';
   // 문의 접수 주소: FormSubmit(무료). 첫 신청 때 위 메일로 오는 확인 메일의 버튼을 한 번 눌러야 이후 접수가 시작됩니다.

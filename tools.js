@@ -68,6 +68,18 @@
     });
   }
 
+  /* 공유 버튼 */
+  [].forEach.call(document.querySelectorAll('[data-share]'), function (b) {
+    b.addEventListener('click', function () {
+      var u = location.href.split('?')[0].split('#')[0], t = document.title;
+      track('share', { page: location.pathname });
+      if (navigator.share) { navigator.share({ title: t, url: u }).catch(function () {}); return; }
+      var done = function () { b.textContent = '링크가 복사되었습니다'; setTimeout(function () { b.textContent = '이 글 공유하기'; }, 2500); };
+      if (navigator.clipboard) navigator.clipboard.writeText(u).then(done, function () { prompt('아래 링크를 복사하세요', u); });
+      else prompt('아래 링크를 복사하세요', u);
+    });
+  });
+
   /* 3. 상담 버튼에 주제 채우기 */
   var topic = document.body.dataset.topic;
   if (topic) {

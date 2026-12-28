@@ -42,6 +42,8 @@
 - 화장품 수입 절차 (책임판매업 등록, 표준통관예정보고): https://hny04094.github.io/yu-customs/guide-cosmetics-import.html
 - KC 인증 품목 수입 (전기용품·어린이제품·전파인증): https://hny04094.github.io/yu-customs/guide-kc-import.html
 - 처음 수출할 때 절차 (수출신고, 선적 30일, 환급): https://hny04094.github.io/yu-customs/guide-first-export.html
+- 수입 서류 3종 읽는 법 (상업송장·포장명세서·선하증권): https://hny04094.github.io/yu-customs/guide-import-documents.html
+- 인코텀즈와 과세가격 (FOB·CIF 계약별 관세 계산): https://hny04094.github.io/yu-customs/guide-incoterms-value.html
 
 ## 바로 쓰는 도구
 - 통관 수수료 계산기: https://hny04094.github.io/yu-customs/pricing.html#calc

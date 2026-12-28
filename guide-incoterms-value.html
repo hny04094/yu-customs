@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google 애널리틱스 (G-6E7DW7782F) · 실제 홈페이지 주소에서만 작동합니다 -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  if (location.hostname === 'hny04094.github.io') {
+    var gs = document.createElement('script'); gs.async = true;
+    gs.src = 'https://www.googletagmanager.com/gtag/js?id=G-6E7DW7782F';
+    document.head.appendChild(gs);
+    gtag('js', new Date());
+    gtag('config', 'G-6E7DW7782F');
+    // 문의 버튼 클릭 집계: 전화, 카카오톡, 이메일
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
+      var h = a.getAttribute('href');
+      var t = h.indexOf('tel:') === 0 ? 'phone' : h.indexOf('pf.kakao.com') > -1 ? 'kakao' : h.indexOf('mailto:') === 0 ? 'email' : '';
+      if (t) gtag('event', 'contact_click', { method: t });
+    });
+  }
+</script>
+<title>인코텀즈와 과세가격 · FOB·CIF 계약별 관세 계산 | 유한나 관세사</title>
+<meta name="description" content="우리나라는 수입항에 도착할 때까지의 운임과 보험료를 포함한 금액(CIF)에 관세를 매깁니다. FOB, EXW, CFR, DDP 계약별로 과세가격을 어떻게 맞추는지 예시와 함께 정리했습니다.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://hny04094.github.io/yu-customs/guide-incoterms-value.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="유한나 관세사">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="인코텀즈와 과세가격 · FOB·CIF 계약별 관세 계산 | 유한나 관세사">
+<meta property="og:description" content="우리나라는 수입항에 도착할 때까지의 운임과 보험료를 포함한 금액(CIF)에 관세를 매깁니다. FOB, EXW, CFR, DDP 계약별로 과세가격을 어떻게 맞추는지 예시와 함께 정리했습니다.">
+<meta property="og:url" content="https://hny04094.github.io/yu-customs/guide-incoterms-value.html">
+<meta property="og:image" content="https://hny04094.github.io/yu-customs/img/og-guide-incoterms-value.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- 네이버·구글 소유 확인 코드는 이 아래에 넣습니다 -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://hny04094.github.io/yu-customs/guide-incoterms-value.html#article", "headline": "인코텀즈에 따라 세금 계산 금액이 달라집니다", "description": "우리나라는 수입항에 도착할 때까지의 운임과 보험료를 포함한 금액(CIF)에 관세를 매깁니다. FOB, EXW, CFR, DDP 계약별로 과세가격을 어떻게 맞추는지 예시와 함께 정리했습니다.", "url": "https://hny04094.github.io/yu-customs/guide-incoterms-value.html", "mainEntityOfPage": "https://hny04094.github.io/yu-customs/guide-incoterms-value.html", "inLanguage": "ko-KR", "datePublished": "2026-12-29", "dateModified": "2026-12-29", "image": "https://hny04094.github.io/yu-customs/img/og-guide-incoterms-value.jpg", "author": {"@type": "Person", "@id": "https://hny04094.github.io/yu-customs/#founder", "name": "유한나", "jobTitle": "관세사"}, "publisher": {"@id": "https://hny04094.github.io/yu-customs/#org"}, "isPartOf": {"@id": "https://hny04094.github.io/yu-customs/#website"}, "about": "인코텀즈와 과세가격"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://hny04094.github.io/yu-customs/"}, {"@type": "ListItem", "position": 2, "name": "통관 안내", "item": "https://hny04094.github.io/yu-customs/index.html#service"}, {"@type": "ListItem", "position": 3, "name": "인코텀즈와 과세가격", "item": "https://hny04094.github.io/yu-customs/guide-incoterms-value.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "FOB로 계약하면 관세가 더 적게 나오나요?", "acceptedAnswer": {"@type": "Answer", "text": "아닙니다. 어떤 조건으로 계약해도 수입항 도착까지의 운임과 보험료를 포함한 금액으로 계산하므로, 같은 거래라면 세금은 같습니다."}}, {"@type": "Question", "name": "운임을 아직 모르면 신고할 수 없나요?", "acceptedAnswer": {"@type": "Answer", "text": "운임은 실제 청구 금액으로 신고해야 하므로 포워더에게 운임 청구서를 받아 두는 것이 좋습니다. 상황에 맞는 방법을 안내해 드립니다."}}, {"@type": "Question", "name": "DDP로 들여오면 우리 회사는 신경 안 써도 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "DDP여도 수입신고는 국내 수입자 명의로 하는 경우가 많고, 신고 내용의 책임도 함께 생길 수 있습니다. 신고 전에 금액 구성을 확인하세요."}}, {"@type": "Question", "name": "인코텀즈는 어떤 버전을 쓰나요?", "acceptedAnswer": {"@type": "Answer", "text": "현재는 인코텀즈 2020이 주로 쓰입니다. 계약서에 버전을 함께 적어 두면 분쟁을 줄일 수 있습니다."}}]}]}</script>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-topic="통관 비용">
+<header>
+  <div class="in">
+    <a class="logo" href="index.html"><i></i>유한나 관세사</a>
+    <nav aria-label="주요 메뉴">
+      <a href="index.html#service">서비스</a>
+      <a href="refund.html">관세환급</a>
+      <a href="index.html#about">대표 관세사</a>
+    </nav>
+    <a class="btn" href="index.html#contact">무료 상담 신청</a>
+  </div>
+</header>
+
+<section class="band dk dhero" style="--ph:url(img/d-export.webp);--phm:url(img/d-export-m.webp)">
+  <div class="in">
+    <p class="crumb"><a href="index.html">홈</a> › 통관 안내 › 인코텀즈와 과세가격</p>
+    <span class="tag">FOB·CIF·EXW·DDP</span>
+    <h1>인코텀즈에 따라<br>세금 계산 금액이 달라집니다</h1>
+    <p class="sub">계약 조건이 FOB인지 CIF인지에 따라 신고할 때 더하거나 빼야 할 비용이 달라집니다.</p>
+    <div class="cta"><a class="btn" href="index.html#contact">무료 상담 신청</a><a class="btn ghost" href="pricing.html#calc">수수료 계산해 보기</a></div>
+  </div>
+</section>
+<section class="band">
+  <div class="in">
+    <p class="kick num" data-en="SUMMARY">한눈에 보기</p>
+    <h2>인코텀즈에 따라 관세가 달라지나요?</h2>
+    <div class="dl" style="grid-template-columns:minmax(0,1fr)"><div><span><h3>핵심 답변</h3><p>우리나라는 물품 가격에 수입항 도착까지의 운임과 보험료를 더한 금액(CIF)을 기준으로 관세를 계산합니다. 그래서 FOB나 EXW로 계약했다면 운임·보험료 등을 더해 신고하고, DDP처럼 국내 비용까지 포함된 가격이라면 국내에서 생긴 비용을 빼서 맞춥니다. 계약 조건과 관계없이 기준은 같고, 맞추는 방법만 다릅니다.</p></span></div></div>
+    <div class="dcols" style="margin-top:20px"><div class="dbox"><h3>계약 조건별로 맞추는 법</h3><ul><li>EXW: 수출국 내륙 운송·선적 비용 + 운임 + 보험료를 더함</li><li>FOB: 운임 + 보험료를 더함</li><li>CFR: 보험료를 더함</li><li>CIF: 그대로 기준</li><li>DDP: 국내 운송비, 관세·부가세 등 국내 비용을 뺌</li></ul></div><div class="dbox" style="background:var(--orbg)"><h3>준비하시면 좋은 자료</h3><ul><li>상업송장의 거래 조건</li><li>운임 청구서 (포워더 인보이스)</li><li>보험 증권 (가입했다면)</li><li>계약서나 견적서</li></ul><small>없는 자료는 상담 때 함께 확인해 드립니다.</small></div></div>
+  </div>
+</section>
+<section class="band alt">
+  <div class="in">
+    <p class="kick num" data-en="STEPS">계산 순서</p>
+    <h2>과세가격은 이렇게 맞춥니다</h2>
+    <ol class="dsteps"><li><div><h3>거래 조건 확인</h3><p>상업송장과 계약서에서 인코텀즈를 확인합니다.</p></div></li><li><div><h3>더하거나 뺄 비용 정리</h3><p>CIF 기준에 맞추려면 무엇을 더하고 뺄지 정리합니다.</p></div></li><li><div><h3>증빙 확인</h3><p>운임·보험료 청구서 등 실제 금액을 보여 주는 서류를 챙깁니다.</p></div></li><li><div><h3>원화 환산</h3><p>외화 금액은 관세청이 매주 고시하는 과세환율로 바꿉니다.</p></div></li><li><div><h3>세액 계산</h3><p>과세가격에 관세율을 곱하고, 관세를 더한 금액의 10%로 부가세를 계산합니다.</p></div></li></ol>
+    
+  </div>
+</section>
+<section class="band">
+  <div class="in">
+    <p class="kick num" data-en="EXAMPLE">계산 예시</p>
+    <h2>FOB 10,000달러로 계약했다면</h2>
+    <div class="ptw"><table class="ptb pt3"><thead><tr><th>항목</th><th>금액</th><th>설명</th></tr></thead><tbody><tr><th scope="row">물품 가격 (FOB)</th><td data-l="금액" class="pr">10,000달러</td><td data-l="설명">상업송장 금액</td></tr><tr><th scope="row">해상 운임</th><td data-l="금액" class="pr">500달러</td><td data-l="설명">포워더 운임 청구서</td></tr><tr><th scope="row">보험료</th><td data-l="금액" class="pr">30달러</td><td data-l="설명">보험 증권</td></tr><tr><th scope="row">과세가격 (CIF)</th><td data-l="금액" class="pr">10,530달러</td><td data-l="설명">과세환율로 원화 환산 후 관세율 적용</td></tr></tbody></table></div>
+    <p class="src">설명을 위한 예시입니다. 실제 금액은 운임·보험료 증빙과 과세환율에 따라 달라집니다.</p>
+    <div class="cta" style="margin-top:24px"><a class="btn" href="pricing.html#calc">수수료 계산해 보기</a></div>
+  </div>
+</section>
+<section class="band">
+  <div class="in">
+    <p class="kick num" data-en="FEES">수수료</p>
+    <h2>관세사 수수료도 같은 기준인가요?</h2>
+    <div class="ptw"><table class="ptb pt3"><thead><tr><th>업무</th><th>수수료</th><th>기준</th></tr></thead><tbody><tr><th scope="row">수입통관</th><td data-l="수수료" class="pr">30,000원부터</td><td data-l="기준">과세가격(CIF)의 0.2% · 과세가격 1,500만 원까지는 최소 30,000원</td></tr><tr><th scope="row">수출통관</th><td data-l="수수료" class="pr">15,000원부터</td><td data-l="기준">수출신고 금액(FOB)의 0.15% · FOB 1,000만 원까지는 최소 15,000원</td></tr></tbody></table></div>
+    <p class="src">부가세 별도 · 2026년 12월 기준 · 관세·부가세 등 세금과 운송·검사기관 비용은 따로입니다. <a href="pricing.html#detail">전체 수수료 보기 →</a></p>
+  </div>
+</section>
+<section class="band alt">
+  <div class="in">
+    <p class="kick num" data-en="FAQ">자주 묻는 질문</p>
+    <h2>인코텀즈와 과세가격, 이런 점을 많이 물어보십니다</h2>
+    <div class="faq"><details><summary>FOB로 계약하면 관세가 더 적게 나오나요?</summary><p>아닙니다. 어떤 조건으로 계약해도 수입항 도착까지의 운임과 보험료를 포함한 금액으로 계산하므로, 같은 거래라면 세금은 같습니다.</p></details><details><summary>운임을 아직 모르면 신고할 수 없나요?</summary><p>운임은 실제 청구 금액으로 신고해야 하므로 포워더에게 운임 청구서를 받아 두는 것이 좋습니다. 상황에 맞는 방법을 안내해 드립니다.</p></details><details><summary>DDP로 들여오면 우리 회사는 신경 안 써도 되나요?</summary><p>DDP여도 수입신고는 국내 수입자 명의로 하는 경우가 많고, 신고 내용의 책임도 함께 생길 수 있습니다. 신고 전에 금액 구성을 확인하세요.</p></details><details><summary>인코텀즈는 어떤 버전을 쓰나요?</summary><p>현재는 인코텀즈 2020이 주로 쓰입니다. 계약서에 버전을 함께 적어 두면 분쟁을 줄일 수 있습니다.</p></details></div>
+    <p class="src" style="margin-top:20px">근거: 「관세법」 제30조(과세가격 결정의 원칙) · 개별 사안은 품목과 거래 조건에 따라 달라질 수 있습니다.</p>
+    <p style="margin-top:28px;font-weight:600">함께 보면 좋은 업무</p>
+    <div class="related"><a href="guide-customs-cost.html">통관 비용 구성</a><a href="guide-import-documents.html">수입 서류 3종 읽는 법</a><a href="pricing.html">비용 안내</a></div>
+    <p style="margin-top:20px"><button type="button" class="rq-chip" data-share>이 글 공유하기</button></p>
+  </div>
+</section>
+<section class="band dk endcta">
+  <div class="in">
+    <h2>우리 거래, 과세가격을 무료로 확인하세요</h2>
+    <p class="lead" style="margin-inline:auto">상업송장과 운임 청구서를 보내 주시면 관세사가 과세가격과 세금을 직접 확인해 드립니다.</p>
+    <a class="btn" href="index.html#contact">무료 상담 신청</a>
+  </div>
+</section>
+<footer class="band" style="padding-block:28px;background:var(--soft)">
+  <div class="in" style="display:block">
+    <p><b>유한나 관세사</b> · 우리 회사 통관 전담팀</p>
+    <p style="margin-top:4px">대표 관세사 유한나 · 031-287-7457 (내선 203) · hny0409@cacustoms.co.kr</p>
+    <p style="margin-top:4px"><a href="https://pf.kakao.com/_cinkX" target="_blank" rel="noopener">카카오톡 상담</a> · <a href="https://www.youtube.com/@%EC%9C%A0%EA%B4%80%EC%84%B8%EC%82%ACTV" target="_blank" rel="noopener">유튜브 유관세사TV</a> · <a href="https://blog.naver.com/hnhn9449" target="_blank" rel="noopener">네이버 블로그</a></p>
+    <p style="margin-top:4px">작성·감수 <a href="index.html#about">유한나 관세사</a> · 최종 업데이트 2026년 12월 29일</p>
+  </div>
+</footer>
+<a class="float kfab" id="fl" href="https://pf.kakao.com/_cinkX" target="_blank" rel="noopener"><svg class="ki" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.48 3 2 6.58 2 11c0 2.84 1.86 5.33 4.66 6.75l-.95 3.48c-.08.3.26.54.52.37l4.13-2.73c.54.07 1.08.13 1.64.13 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>문의하기</a>
+<script src="tools.js" defer></script>
+<script src="tools.js" defer></script>
+</body>
+</html>

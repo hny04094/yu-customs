@@ -597,3 +597,7 @@ a.gl:hover{color:#127a62}
 
 /* 고객 경험 */
 @media(max-width:700px){.hero>.in:first-child>div:nth-child(2){display:none}}
+
+/* 모바일 메뉴 */
+nav a[aria-current="page"]{color:var(--ink);background:var(--soft)}
+@media(max-width:900px){header .in{flex-wrap:wrap;row-gap:8px;min-height:0;padding-block:8px}header nav{display:flex;order:3;width:100%;margin:0 calc(-1*max(3vw,16px));padding:0 max(3vw,16px) 8px;width:calc(100% + 2*max(3vw,16px));scrollbar-width:none;gap:4px}header nav::-webkit-scrollbar{display:none}header nav a{padding:6px 10px;font-size:14px;background:var(--soft)}header nav a[aria-current="page"]{background:#2FBF9C;color:#0F1211;font-weight:600}}

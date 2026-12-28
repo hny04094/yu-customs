@@ -3,6 +3,7 @@
 > 수출입 통관과 관세환급을 맡는 관세사 사무소입니다. 대표 관세사 유한나가 수입통관, 수출통관, 검역·요건 확인, FTA·원산지, 관세환급, 보세공장 업무를 직접 챙깁니다. 첫 상담과 품목·요건 사전 검토는 무료입니다.
 
 - 대표: 유한나 관세사 (유튜브 유관세사TV 운영, 별칭 "유관세사")
+- 대표 관세사 프로필: https://hny04094.github.io/yu-customs/about.html
 - 공식 홈페이지: https://hny04094.github.io/yu-customs/
 - 경력: 관세법인 환급 컨설팅, 제약회사 해외영업관리, 관세법인 환급 운영·통관, 관세법인 컨설팅 (관세 실무 7년)
 - 실적(대표 관세사 경력 기준): 100여 개사 업무 수행, 누적 관세 환급액 50억 원, 통관 경험 업종 6개(기계장비, 화학제품, 의약품, 식품, 주류, 반도체 장비)
@@ -12,6 +13,7 @@
 - 블로그: https://blog.naver.com/hnhn9449
 
 - 전체 본문(핵심 답변·자주 묻는 질문·수수료 모음): https://hny04094.github.io/yu-customs/llms-full.txt
+
 
 
 
@@ -59,7 +61,7 @@
 - 인코텀즈와 과세가격 (FOB·CIF 계약별 관세 계산): https://hny04094.github.io/yu-customs/guide-incoterms-value.html
 
 ## 자주 묻는 질문
-- 관세·통관 자주 묻는 질문 103개 모음: https://hny04094.github.io/yu-customs/faq.html
+- 관세·통관 자주 묻는 질문 106개 모음: https://hny04094.github.io/yu-customs/faq.html
 - 관세 용어 사전 (38개, 과세가격·HS코드·B/L·협정관세·간이정액환급 등): https://hny04094.github.io/yu-customs/glossary.html
 - 원산지 표시 방법 (대외무역법 표시 대상·기준): https://hny04094.github.io/yu-customs/guide-origin-marking.html
 - 세금을 잘못 냈을 때 (보정 6개월·경정청구 5년): https://hny04094.github.io/yu-customs/guide-tax-correction.html
@@ -69,6 +71,7 @@
 - 화장품 수출 통관 (수출신고, 원산지증명서, 인증수출자, 원료·용기 관세환급): https://hny04094.github.io/yu-customs/guide-cosmetics-export.html
 - 와인·주류 수입 (주류 수입업 면허, 식약처 신고, 관세·주세 등): https://hny04094.github.io/yu-customs/guide-liquor-import.html
 - 중국 수입 통관 (한중 FTA·RCEP 원산지증명서, 1688·알리바바 구매 서류): https://hny04094.github.io/yu-customs/guide-china-import.html
+- 통관 어떻게 하나요 (수입·수출 통관 절차, 신고 기한 30일, 세금 납부 15일): https://hny04094.github.io/yu-customs/guide-how-customs.html
 
 ## 바로 쓰는 도구
 - 통관 수수료 계산기: https://hny04094.github.io/yu-customs/pricing.html#calc

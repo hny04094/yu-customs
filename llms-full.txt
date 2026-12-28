@@ -18,6 +18,7 @@
 
 
 
+
 - 외국어 안내 (해외 수출기업·외국인 고객용): English https://hny04094.github.io/yu-customs/en.html · 简体中文 https://hny04094.github.io/yu-customs/zh-cn.html · 繁體中文 https://hny04094.github.io/yu-customs/zh-tw.html · 日本語 https://hny04094.github.io/yu-customs/ja.html · Tiếng Việt https://hny04094.github.io/yu-customs/vi.html · ภาษาไทย https://hny04094.github.io/yu-customs/th.html · Bahasa Indonesia https://hny04094.github.io/yu-customs/id.html · Español https://hny04094.github.io/yu-customs/es.html · Français https://hny04094.github.io/yu-customs/fr.html · Deutsch https://hny04094.github.io/yu-customs/de.html · Italiano https://hny04094.github.io/yu-customs/it.html · Монгол https://hny04094.github.io/yu-customs/mn.html
 
 이 문서는 홈페이지 각 페이지의 핵심 답변, 자주 묻는 질문, 수수료를 한곳에 모은 전체 본문입니다. 수수료는 부가세 별도이며 2026년 12월 기준입니다. 개별 사안은 품목과 거래 조건에 따라 달라질 수 있습니다.
@@ -211,6 +212,28 @@
   답변: 품목과 물량을 확인한 뒤, 진행하기 전에 안내해 드립니다.
 - 질문: 관세환급을 받을 수 있는지 확인하는 데 비용이 드나요?
   답변: 환급 가능 여부 확인은 무료입니다. 수출신고필증과 원재료 수입 자료를 보고 확인해 드립니다.
+
+## 중국 수입 통관 · 한중 FTA 원산지증명서와 진행 순서
+
+출처: https://hny04094.github.io/yu-customs/guide-china-import.html
+핵심 답변: 중국에서 판매용 상품을 수입할 때는 사업자 명의로 수입신고를 합니다. 품목의 HS코드와 요건(식품, KC 인증 등)을 먼저 확인하고, 중국 수출자에게 한중 FTA 또는 RCEP 원산지증명서를 요청하면 협정관세로 관세를 줄일 수 있습니다. 1688이나 알리바바에서 구매할 때도 인보이스와 포장명세서를 받아 두면 통관이 빨라집니다.
+
+수수료:
+- 업무 | 수수료 | 기준
+- 수입통관 | 30,000원부터 | 과세가격(CIF)의 0.2% · 과세가격 1,500만 원까지는 최소 30,000원
+- FTA 협정관세 사후 적용 신청 | 30,000원 | 수입신고 수리 후, 건당
+- 전기용품·방송통신기자재 요건확인 | 20,000원부터 | 건당 · 인증 모델 수에 따라 추가
+- 식품 수입신고 (서류검사) | 70,000원 | 식약처 수입신고, 건당 · 검사기관 수수료 별도
+
+자주 묻는 질문:
+- 질문: 중국산도 FTA로 관세를 줄일 수 있나요?
+  답변: 네. 한중 FTA나 RCEP 원산지증명서를 갖추면 협정관세를 적용받을 수 있습니다. 품목마다 세율이 다르니 HS코드로 확인해 보세요.
+- 질문: 1688이나 알리바바에서 산 물건도 통관할 수 있나요?
+  답변: 네. 판매용이라면 사업자 명의로 수입신고를 합니다. 판매자에게 인보이스와 포장명세서를 받아 두면 통관이 빨라집니다.
+- 질문: 원산지증명서는 누가 발급하나요?
+  답변: 중국 측 발급기관에서 발급해 수출자가 보내 줍니다. 계약할 때 발급을 함께 요청하세요.
+- 질문: 원산지증명서를 늦게 받았어요.
+  답변: 수입신고 수리일부터 1년 안이라면 협정관세 사후 적용을 신청해 낸 관세 차액을 돌려받을 수 있습니다.
 
 ## 화장품 수출 통관 · 서류, 원산지증명서, 관세환급
 

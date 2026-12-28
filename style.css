@@ -590,3 +590,7 @@ a.gl:hover{color:#127a62}
 @media(max-width:700px){.gcards.hrow{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:max(5vw,16px);gap:12px;padding-bottom:8px;margin-inline:calc(-1*max(5vw,16px));padding-inline:max(5vw,16px);scrollbar-width:none}.gcards.hrow .gcard{flex:0 0 78%;scroll-snap-align:start}}
 :lang(ja),:lang(zh-Hans),:lang(zh-Hant){word-break:normal;line-break:strict}
 @media(max-width:420px){:lang(en) header .logo{font-size:15px}:lang(en) header .btn{padding-inline:12px}}
+
+.hlang{font-size:13px;font-weight:700;letter-spacing:.04em;padding:6px 10px;border:1px solid rgba(255,255,255,.25);border-radius:999px;color:#fff;text-decoration:none;margin-right:10px;white-space:nowrap}
+.hlang:hover{border-color:var(--or)}
+.hlang{flex:none}@media(max-width:700px){.hlg{display:none}.hlang{margin-left:auto;margin-right:8px;padding:5px 9px}}

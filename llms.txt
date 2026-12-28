@@ -45,6 +45,9 @@
 - 수입 서류 3종 읽는 법 (상업송장·포장명세서·선하증권): https://hny04094.github.io/yu-customs/guide-import-documents.html
 - 인코텀즈와 과세가격 (FOB·CIF 계약별 관세 계산): https://hny04094.github.io/yu-customs/guide-incoterms-value.html
 
+## 자주 묻는 질문
+- 관세·통관 자주 묻는 질문 73개 모음: https://hny04094.github.io/yu-customs/faq.html
+
 ## 바로 쓰는 도구
 - 통관 수수료 계산기: https://hny04094.github.io/yu-customs/pricing.html#calc
 - 수입 요건 자가진단 (물품 종류별 대표 요건): https://hny04094.github.io/yu-customs/check.html#rq

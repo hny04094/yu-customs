@@ -611,3 +611,7 @@ nav a[aria-current="page"]{color:var(--ink);background:var(--soft)}
 
 /* 검색 */
 .gcard[hidden],.faq details[hidden],section[hidden]{display:none!important}.qsearch{padding-block:24px 8px}.qs{display:flex;flex-direction:column;gap:8px;max-width:640px;font-weight:600;font-size:15px}.qs input{font:inherit;font-weight:400;font-size:16px;padding:14px 16px;border:1.5px solid var(--line,#dfe3e1);border-radius:12px;background:#fff;color:inherit}.qs input:focus{outline:none;border-color:#2FBF9C;box-shadow:0 0 0 3px color-mix(in srgb,#2FBF9C 25%,transparent)}#qs-out{margin-top:8px;min-height:1.4em}
+
+/* 비용 표 묶음 */
+.fgrp{margin-top:28px}.fgrp>summary{list-style:none;cursor:pointer}.fgrp>summary::-webkit-details-marker{display:none}.fgrp>summary h3{display:inline}.fgrp .pth{margin:0}.fgrp{padding-top:4px}
+@media(max-width:700px){.fgrp{margin-top:12px;border:1px solid var(--line,#dfe3e1);border-radius:12px;padding:14px 16px;background:#fff}.fgrp>summary{display:flex;justify-content:space-between;align-items:center;gap:8px}.fgrp>summary::after{content:"+";font-size:22px;font-weight:700;color:var(--ort)}.fgrp[open]>summary::after{content:"−"}.fgrp>summary h3{font-size:17px;margin:0}.fgrp>summary:before{display:none}.fgrp>summary{padding:0;min-height:0}.fgrp[open]>summary{margin-bottom:12px}}

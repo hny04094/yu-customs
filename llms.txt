@@ -35,3 +35,6 @@
 - 식품 처음 수입할 때 절차와 서류: https://hny04094.github.io/yu-customs/guide-food-import.html
 - 수입 통관 비용 구성과 세금 계산법: https://hny04094.github.io/yu-customs/guide-customs-cost.html
 - 원산지증명서 늦게 받았을 때 (FTA 사후 적용): https://hny04094.github.io/yu-customs/guide-fta-late.html
+- 관세환급 간이정액환급과 개별환급 비교: https://hny04094.github.io/yu-customs/guide-refund-method.html
+- 통관 보류됐을 때 대처법: https://hny04094.github.io/yu-customs/guide-customs-hold.html
+- HS코드(품목분류) 확인 방법: https://hny04094.github.io/yu-customs/guide-hs-code.html

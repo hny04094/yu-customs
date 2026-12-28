@@ -32,6 +32,7 @@
 - 첫 상담, 품목·요건 사전 검토, 관세환급 가능 여부 확인은 무료
 
 ## 안내 글
+- 통관 안내 전체 목록: https://hny04094.github.io/yu-customs/guide.html
 - 식품 처음 수입할 때 절차와 서류: https://hny04094.github.io/yu-customs/guide-food-import.html
 - 수입 통관 비용 구성과 세금 계산법: https://hny04094.github.io/yu-customs/guide-customs-cost.html
 - 원산지증명서 늦게 받았을 때 (FTA 사후 적용): https://hny04094.github.io/yu-customs/guide-fta-late.html

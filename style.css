@@ -558,3 +558,13 @@ body{counter-reset:sec}
 .gt{background:#fff;border:1px solid var(--line,#dfe3e1);border-radius:14px;padding:18px 20px}
 .gt h3{margin:0 0 6px;font-size:17px}.gt p{margin:0;line-height:1.7;color:#3b4542}
 @media(max-width:700px){.glist{grid-template-columns:minmax(0,1fr)}}
+
+/* 통관 안내 목록 */
+.gcards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
+.gcard{display:flex;flex-direction:column;gap:8px;background:#fff;border:1px solid var(--line,#dfe3e1);border-radius:16px;padding:22px;color:inherit;text-decoration:none;transition:border-color .2s,transform .2s}
+.gcard:hover{border-color:#2FBF9C;transform:translateY(-2px)}
+.gtag{align-self:flex-start;font-size:13px;font-weight:600;color:#127a62;background:var(--orbg,#eafaf5);padding:4px 10px;border-radius:8px}
+.gcard h3{margin:4px 0 0;font-size:18px}.gcard p{margin:0;font-size:14.5px;line-height:1.65;color:#4a5551;flex:1}.gcard b{font-size:14px;color:#127a62}
+@media(max-width:900px){.gcards{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.gcards{grid-template-columns:minmax(0,1fr)}}
+a.gl{color:inherit;text-decoration:underline dotted;text-underline-offset:3px}
+a.gl:hover{color:#127a62}

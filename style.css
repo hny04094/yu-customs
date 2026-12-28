@@ -552,3 +552,9 @@ body{counter-reset:sec}
 .rq-out h3{margin:0 0 10px}.rq-out ul{margin:0 0 12px;padding-left:20px;line-height:1.8}
 .rq-prep{margin:0 0 16px;color:#3b4542}.rq-out .cl-note{margin-top:12px;font-size:13px;color:#5d6764}
 #dl-tool input[type=date]{font:inherit}
+
+/* 용어 사전 */
+.glist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:20px}
+.gt{background:#fff;border:1px solid var(--line,#dfe3e1);border-radius:14px;padding:18px 20px}
+.gt h3{margin:0 0 6px;font-size:17px}.gt p{margin:0;line-height:1.7;color:#3b4542}
+@media(max-width:700px){.glist{grid-template-columns:minmax(0,1fr)}}

@@ -19,6 +19,32 @@ for f in sorted(glob.glob('*.html')):
         bad.append(f'{f}: 시안용 코드가 남아 있습니다')
     if '<title>' not in s or 'name="description"' not in s:
         bad.append(f'{f}: 제목이나 설명이 없습니다')
+# 보류 항목이 실제 홈페이지에 들어가지 않았는지
+for f, pats in {'index.html': ['id="youtube"', 'id="mk"', 'yt-m9ygB40T8ek']}.items():
+    t = open(f, encoding='utf-8').read()
+    for p in pats:
+        if p in t: bad.append(f'{f}: 보류 항목({p})이 들어 있습니다')
+# 내부 링크와 앵커가 실제로 있는지
+import os
+files = {f: open(f, encoding='utf-8').read() for f in glob.glob('*.html')}
+for f, s in files.items():
+    for h in re.findall(r'href="([^"]+)"', s):
+        if re.match(r'(https?:|mailto:|tel:|javascript:)', h) or h.startswith('#') and len(h) == 1: continue
+        path, _, anc = h.split('?')[0].partition('#')
+        path = (path.replace('/yu-customs/', '') or 'index.html') if path.startswith('/yu-customs/') else path
+        if path and not os.path.exists(path): bad.append(f'{f}: 없는 페이지로 가는 링크 {h}'); continue
+        tgt = files.get(path or f, '')
+        if anc and tgt and f'id="{anc}"' not in tgt: bad.append(f'{f}: 없는 위치로 가는 링크 {h}')
+    if s.count('<h1') != 1 and f != '404.html' or s.count('<h1') != 1: bad.append(f'{f}: 제목(h1)이 1개가 아닙니다')
+    if f != '404.html' and 'rel="canonical"' not in s: bad.append(f'{f}: 표준 주소(canonical)가 없습니다')
+    m = re.search(r'<title>(.*?)</title>', s)
+    if m and len(m.group(1)) > 60: bad.append(f'{f}: 제목이 깁니다 ({len(m.group(1))}자)')
+# 사이트맵에 모든 공개 페이지가 있는지
+sm = open('sitemap.xml', encoding='utf-8').read()
+for f in files:
+    if f == '404.html': continue
+    u = 'https://hny04094.github.io/yu-customs/' + ('' if f == 'index.html' else f)
+    if f'<loc>{u}</loc>' not in sm: bad.append(f'sitemap.xml: {f}가 빠졌습니다')
 if bad:
     print('\n'.join(bad)); sys.exit(1)
 print('검사 통과:', len(glob.glob('*.html')), '페이지')

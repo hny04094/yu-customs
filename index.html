@@ -123,7 +123,7 @@
   <div class="in">
     <p class="kick">처음이신가요?</p>
     <h2>처음 수입·수출, 여기서 시작하세요</h2>
-    <div class="gcards" style="margin-top:24px"><a class="gcard" href="guide-how-customs.html"><span class="gtag">통관 절차</span><h3>통관, 어떻게 하나요?</h3><p>도착부터 신고, 검사, 세금 납부, 반출까지 순서대로</p><b>읽어 보기 →</b></a><a class="gcard" href="guide-first-import.html"><span class="gtag">처음 수입</span><h3>처음 수입 7단계</h3><p>사업자등록, 통관고유부호부터 통관까지 체크리스트</p><b>읽어 보기 →</b></a><a class="gcard" href="guide-first-export.html"><span class="gtag">처음 수출</span><h3>처음 수출할 때</h3><p>수출신고와 선적, 관세환급까지 한 번에</p><b>읽어 보기 →</b></a></div>
+    <div class="gcards hrow" style="margin-top:24px"><a class="gcard" href="guide-how-customs.html"><span class="gtag">통관 절차</span><h3>통관, 어떻게 하나요?</h3><p>도착부터 신고, 검사, 세금 납부, 반출까지 순서대로</p><b>읽어 보기 →</b></a><a class="gcard" href="guide-first-import.html"><span class="gtag">처음 수입</span><h3>처음 수입 7단계</h3><p>사업자등록, 통관고유부호부터 통관까지 체크리스트</p><b>읽어 보기 →</b></a><a class="gcard" href="guide-first-export.html"><span class="gtag">처음 수출</span><h3>처음 수출할 때</h3><p>수출신고와 선적, 관세환급까지 한 번에</p><b>읽어 보기 →</b></a></div>
   </div>
 </section>
 <section class="band alt" id="why">
@@ -339,10 +339,10 @@
     <form id="f" novalidate>
       <h3>무료 상담 신청</h3>
       <div class="fr">
-        <label>회사명<input id="co" name="co" autocomplete="organization" required></label>
-        <label>담당자<input id="nm" name="nm" autocomplete="name" required></label>
+        <label>회사명 (선택)<input id="co" name="co" autocomplete="organization" placeholder="개인이면 비워 두세요"></label>
+        <label>성함<input id="nm" name="nm" autocomplete="name" required></label>
       </div>
-      <label>연락처<input id="ph" name="ph" type="tel" autocomplete="tel" placeholder="전화번호 또는 이메일" required></label>
+      <label>연락처<input id="ph" name="ph" type="text" autocomplete="tel" placeholder="전화번호 또는 이메일" required></label>
       <div>
         <p style="font-weight:600;font-size:15px;margin-bottom:8px">궁금한 업무 <span style="color:var(--mute);font-weight:400">(선택)</span></p>
         <div class="chips">
@@ -358,12 +358,13 @@
       <input type="text" id="hp" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
       <div class="agree">
         <label class="chkline"><input type="checkbox" id="ag"><span>개인정보 수집·이용에 동의합니다 (필수)</span></label>
-        <details><summary>자세히 보기</summary><p>수집 항목: 회사명, 담당자, 연락처, 문의 내용<br>이용 목적: 사전 검토 및 상담 응대<br>보유 기간: 상담 목적 달성 후 지체 없이 파기<br>동의하지 않으실 수 있으며, 이 경우 이메일로 문의하실 수 있습니다.</p></details>
+        <details><summary>자세히 보기</summary><p>수집 항목: 회사명(선택), 성함, 연락처, 문의 내용<br>이용 목적: 사전 검토 및 상담 응대<br>보유 기간: 상담 목적 달성 후 지체 없이 파기<br>동의하지 않으실 수 있으며, 이 경우 이메일로 문의하실 수 있습니다.</p></details>
       </div>
+      <p id="fhint" class="fnote" role="alert" hidden style="color:#0B7A62;font-weight:600"></p>
       <button class="btn" type="submit" id="sb">무료 상담 신청하기</button>
-      <p class="fnote">신청하시면 담당 관세사 이메일로 바로 접수됩니다.</p>
+      <p class="fnote">성함과 연락처만 적으셔도 접수됩니다. 관세사 이메일로 바로 전달됩니다.</p>
       <div id="ok" role="status"><b>신청이 접수되었습니다.</b><p>남겨 주신 연락처로 곧 연락드리겠습니다.</p><p style="margin-top:8px">제품 사진이나 서류(송장, 성분표, 수입신고필증 등)가 있으면 <a href="mailto:hny0409@cacustoms.co.kr?subject=%5B%EC%83%81%EB%8B%B4%20%EC%9E%90%EB%A3%8C%5D%20" style="text-decoration:underline">이메일로 보내 주세요</a>. 더 빨리 검토할 수 있습니다.</p></div>
-      <p id="err" class="fnote" role="alert" hidden>전송되지 않았습니다. 잠시 후 다시 눌러 주시거나 031-287-7457(내선 203)으로 전화 주세요.</p>
+      <p id="err" class="fnote" role="alert" hidden>연결이 잠시 느립니다. 한 번 더 눌러 주시거나 031-287-7457(내선 203)으로 전화 주세요.</p>
     </form>
   </div>
 </section>
@@ -459,16 +460,18 @@
   f.addEventListener('submit', async e => {
     e.preventDefault();
     if ($('hp').value) return;
-    const need = ['co','nm','ph'].find(id => !$(id).value.trim());
-    if (need) { $(need).focus(); $(need).style.borderColor = '#0B7A62'; return; }
-    if (!$('ag').checked) { $('ag').focus(); $('ag').closest('.agree').style.outline = '2px solid #0B7A62'; return; }
+    const hint = t => { $('fhint').textContent = t; $('fhint').hidden = false; };
+    const need = ['nm','ph'].find(id => !$(id).value.trim());
+    if (need) { $(need).focus(); $(need).style.borderColor = '#0B7A62'; hint(need === 'nm' ? '성함을 적어 주세요.' : '연락받으실 전화번호나 이메일을 적어 주세요.'); return; }
+    if (!$('ag').checked) { $('ag').focus(); $('ag').closest('.agree').style.outline = '2px solid #0B7A62'; hint('개인정보 수집·이용 동의에 체크해 주세요.'); return; }
+    $('fhint').hidden = true;
     const types = [...f.querySelectorAll('.chips input:checked')].map(x => x.value).join(', ') || '미선택';
-    const data = { '회사명': $('co').value, '담당자': $('nm').value, '연락처': $('ph').value, '궁금한 업무': types, '문의 내용': $('msg').value || '-' };
+    const data = { '회사명': $('co').value || '개인', '성함': $('nm').value, '연락처': $('ph').value, '궁금한 업무': types, '문의 내용': $('msg').value || '-' };
     const sb = $('sb'); sb.disabled = true; sb.textContent = '접수 중…';
     $('ok').style.display = 'none'; $('err').hidden = true;
     try {
       const r = await fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-        body: JSON.stringify({ ...data, _cc: 'hny04094@gmail.com', _subject: `[홈페이지 문의] ${data['회사명']} · ${types}`, _template: 'table' }) });
+        body: JSON.stringify({ ...data, _cc: 'hny04094@gmail.com', _subject: `[홈페이지 문의] ${data['회사명'] === '개인' ? data['성함'] : data['회사명']} · ${types}`, _template: 'table' }) });
       const j = await r.json().catch(() => ({}));
       if (!r.ok || String(j.success) === 'false') throw new Error('fail');
       $('ok').style.display = 'block';
@@ -479,7 +482,7 @@
       $('err').hidden = false;
     } finally { sb.disabled = false; sb.textContent = '무료 상담 신청하기'; }
   });
-  f.addEventListener('input', e => { e.target.style.borderColor = ''; });
+  f.addEventListener('input', e => { e.target.style.borderColor = ''; $('fhint').hidden = true; });
   $('ag').addEventListener('change', () => { $('ag').closest('.agree').style.outline = ''; });
 }
 </script>

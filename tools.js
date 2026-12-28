@@ -1,38 +1,8 @@
-/* 홈페이지 도구: 기한 계산기, 수입 요건 자가진단, 상담 버튼 주제 채우기 */
+/* 홈페이지 도구: 수입 요건 자가진단, 질문 검색, 상담 버튼 주제 채우기 */
 (function () {
   var $ = function (id) { return document.getElementById(id); };
   var track = function (n, p) { if (window.gtag && location.hostname === 'hny04094.github.io') gtag('event', n, p || {}); };
   var go = function (q) { return 'index.html?q=' + encodeURIComponent(q) + '#contact'; };
-
-  /* 1. 기한 계산기 */
-  var dl = $('dl-tool');
-  if (dl) {
-    var K = {
-      fta: ['FTA 협정관세 사후 적용', '수입신고 수리일', 1, 'year'],
-      use: ['관세환급 · 원재료를 수출에 써야 하는 기한', '원재료 수입신고 수리일', 2, 'year'],
-      claim: ['관세환급 청구 기한', '수출신고 수리일', 5, 'year']
-    };
-    var sel = $('dl-type'), inp = $('dl-date'), lab = $('dl-lab');
-    if (dl.dataset.def) sel.value = dl.dataset.def;
-    var fmt = function (d) { return d.getFullYear() + '년 ' + (d.getMonth() + 1) + '월 ' + d.getDate() + '일'; };
-    var once = false;
-    var run = function () {
-      var k = K[sel.value]; lab.firstChild.nodeValue = k[1];
-      var v = inp.value;
-      if (!v) { $('dl-sum').textContent = '-'; $('dl-detail').textContent = k[1] + '을 넣어 주세요.'; $('dl-left').textContent = ''; $('dl-go').href = 'index.html#contact'; return; }
-      var p = v.split('-'), s = new Date(+p[0], +p[1] - 1, +p[2]);
-      var e = new Date(s.getFullYear() + k[2], s.getMonth(), s.getDate());
-      if (e.getMonth() !== s.getMonth()) e = new Date(s.getFullYear() + k[2], s.getMonth() + 1, 0);
-      var t = new Date(); t.setHours(0, 0, 0, 0);
-      var left = Math.round((e - t) / 864e5);
-      $('dl-sum').textContent = fmt(e) + '까지';
-      $('dl-detail').textContent = k[0] + ' · ' + k[1] + ' ' + fmt(s) + '부터 ' + k[2] + '년';
-      $('dl-left').textContent = left > 0 ? '오늘부터 ' + left + '일 남았습니다.' + (left <= 60 ? ' 기한이 가깝습니다. 서둘러 확인하세요.' : '') : left === 0 ? '오늘이 마지막 날입니다.' : '기한이 ' + (-left) + '일 지났습니다. 다른 방법이 있는지 상담으로 확인해 보세요.';
-      $('dl-go').href = go('[기한 확인] ' + k[0] + '\n' + k[1] + ': ' + fmt(s) + '\n계산된 기한: ' + fmt(e) + '\n');
-      if (!once) { once = true; track('deadline_calc', { type: sel.value }); }
-    };
-    sel.addEventListener('change', run); inp.addEventListener('input', run); inp.addEventListener('change', run); run();
-  }
 
   /* 2. 수입 요건 자가진단 */
   var rq = $('rq-tool');
@@ -114,28 +84,4 @@
     var q0 = new URLSearchParams(location.search).get('s'); if (q0) { qs.value = q0; run(); }
   }
 
-  /* 5. 수입 세금 계산기 */
-  var tx = document.getElementById('tx');
-  if (tx) {
-    var num = function (id) { return Number(String(document.getElementById(id).value).replace(/[^0-9.]/g, '')) || 0; };
-    var won = function (n) { return Math.floor(n).toLocaleString('ko-KR') + '원'; };
-    var tt;
-    var calc = function () {
-      var g = num('tx-goods'), cif = g + num('tx-frt') + num('tx-ins'), r = num('tx-rate');
-      if (!g) { document.getElementById('tx-sum').textContent = '-'; document.getElementById('tx-detail').textContent = '물품 가격을 넣어 주세요.'; return; }
-      var duty = Math.floor(cif * r / 100), vat = Math.floor((cif + duty) / 10);
-      document.getElementById('tx-sum').textContent = won(duty + vat);
-      document.getElementById('tx-detail').textContent = '과세가격 ' + won(cif) + ' · 관세 ' + won(duty) + ' (' + r + '%) · 부가세 ' + won(vat);
-      document.getElementById('tx-go').href = go('[수입 세금 계산] 과세가격 ' + won(cif) + ', 관세율 ' + r + '% 기준으로 계산했습니다. 품목 관세율 확인 부탁드립니다.\n품목: ');
-      clearTimeout(tt); tt = setTimeout(function () { if (typeof gtag === 'function') gtag('event', 'tax_calc', { rate: r }); }, 1500);
-    };
-    ['tx-goods', 'tx-frt', 'tx-ins'].forEach(function (id) {
-      var el = document.getElementById(id);
-      el.addEventListener('input', function () { var v = el.value.replace(/[^0-9]/g, ''); el.value = v ? Number(v).toLocaleString('ko-KR') : ''; calc(); });
-    });
-    document.getElementById('tx-rate').addEventListener('input', calc);
-    [].forEach.call(tx.querySelectorAll('.tx-pre button'), function (b) {
-      b.addEventListener('click', function () { document.getElementById('tx-rate').value = b.dataset.r; calc(); });
-    });
-  }
 })();

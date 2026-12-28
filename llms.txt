@@ -39,6 +39,10 @@
 - 통관 보류됐을 때 대처법: https://hny04094.github.io/yu-customs/guide-customs-hold.html
 - HS코드(품목분류) 확인 방법: https://hny04094.github.io/yu-customs/guide-hs-code.html
 
+- 화장품 수입 절차 (책임판매업 등록, 표준통관예정보고): https://hny04094.github.io/yu-customs/guide-cosmetics-import.html
+- KC 인증 품목 수입 (전기용품·어린이제품·전파인증): https://hny04094.github.io/yu-customs/guide-kc-import.html
+- 처음 수출할 때 절차 (수출신고, 선적 30일, 환급): https://hny04094.github.io/yu-customs/guide-first-export.html
+
 ## 바로 쓰는 도구
 - 통관 수수료 계산기: https://hny04094.github.io/yu-customs/pricing.html#calc
 - 수입 요건 자가진단 (물품 종류별 대표 요건): https://hny04094.github.io/yu-customs/check.html#rq

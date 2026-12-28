@@ -605,3 +605,6 @@ nav a[aria-current="page"]{color:var(--ink);background:var(--soft)}
 /* 서비스 모바일 */
 @media(max-width:760px){.pstrip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:max(5vw,16px);margin-inline:calc(-1*max(5vw,16px));padding-inline:max(5vw,16px);scrollbar-width:none}.pstrip::-webkit-scrollbar{display:none}.ps{flex:0 0 80%;scroll-snap-align:start}}
 @media(max-width:560px){#service .areas{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#service .area{padding:16px 14px;gap:4px}#service .area svg{width:28px;height:28px}#service .area p{font-size:13.5px;line-height:1.5}#service .area .more{display:none}}
+
+/* 안내 글 첫 화면 */
+@media(max-width:700px){.band.dhero{padding-block:32px 36px}.dhero h1{font-size:28px}.dhero .sub{font-size:15.5px;margin-top:12px}.dhero .cta{margin-top:20px}.dhero .crumb{margin-bottom:10px}}

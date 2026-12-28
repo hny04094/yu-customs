@@ -568,3 +568,6 @@ body{counter-reset:sec}
 @media(max-width:900px){.gcards{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.gcards{grid-template-columns:minmax(0,1fr)}}
 a.gl{color:inherit;text-decoration:underline dotted;text-underline-offset:3px}
 a.gl:hover{color:#127a62}
+
+.skip{position:absolute;left:12px;top:-60px;z-index:999;background:#0F1211;color:#fff;padding:10px 16px;border-radius:10px;font-weight:600}
+.skip:focus{top:12px}

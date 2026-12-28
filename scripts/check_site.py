@@ -39,6 +39,9 @@ for f, s in files.items():
     if f != '404.html' and 'rel="canonical"' not in s: bad.append(f'{f}: 표준 주소(canonical)가 없습니다')
     m = re.search(r'<title>(.*?)</title>', s)
     if m and len(m.group(1)) > 60: bad.append(f'{f}: 제목이 깁니다 ({len(m.group(1))}자)')
+    for tag in re.findall(r'<meta [^>]*content="[^>]*>', s):
+        if not re.fullmatch(r'<meta (?:[\w:-]+="[^"]*"\s*)+/?>', tag): bad.append(f'{f}: 메타 태그 따옴표 오류 {tag[:60]}')
+    if len(set(re.findall(r'hreflang="([^"]+)"', s))) != len(re.findall(r'hreflang="([^"]+)"', s)): bad.append(f'{f}: hreflang 중복')
 # 사이트맵에 모든 공개 페이지가 있는지
 sm = open('sitemap.xml', encoding='utf-8').read()
 for f in files:

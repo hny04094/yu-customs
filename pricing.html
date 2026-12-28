@@ -61,7 +61,7 @@
     <span class="tag">비용 안내</span>
     <h1>통관 수수료,<br>미리 확인하세요</h1>
     <p class="sub">업무별 수수료와 계산 기준을 공개합니다. 모든 수수료는 부가세 별도이며, 첫 상담과 품목·요건 사전 검토는 무료입니다.</p>
-    <div class="cta"><a class="btn" href="index.html#contact">무료 견적 문의</a><a class="btn ghost" href="#prices">업무별 수수료 보기</a></div>
+    <div class="cta"><a class="btn" href="index.html#contact">무료 견적 문의</a><a class="btn ghost" href="#calc">수수료 계산해 보기</a></div>
   </div>
 </section>
 
@@ -103,6 +103,34 @@
       <tbody id="ptbody"><tr><th scope="row"><a href="import.html">수입통관</a></th><td data-l="대표 업무">수입신고, 품목분류·세액 검토, 세관 대응</td><td data-l="정해지는 기준">물품 금액, 신고 건수</td><td data-l="비용" class="pr">과세가격의 0.2% · 최소 30,000원</td></tr><tr><th scope="row"><a href="export.html">수출통관</a></th><td data-l="대표 업무">수출신고, 선적 일정 관리</td><td data-l="정해지는 기준">수출 금액, 신고 건수</td><td data-l="비용" class="pr">FOB의 0.15% · 최소 15,000원</td></tr><tr><th scope="row"><a href="check.html">검역·요건 확인</a></th><td data-l="대표 업무">식품·주류·식물 등 요건 확인과 검역 진행</td><td data-l="정해지는 기준">품목 수, 원재료·성분, 처음 수입하는지 여부</td><td data-l="비용" class="pr">식품 수입신고 70,000원부터</td></tr><tr><th scope="row"><a href="fta.html">FTA·원산지</a></th><td data-l="대표 업무">협정관세 적용 검토, 원산지증명서 발급 지원</td><td data-l="정해지는 기준">품목 수, 원재료 수, 발급 건수</td><td data-l="비용" class="pr">원산지증명서 건당 50,000원</td></tr><tr><th scope="row"><a href="refund.html">관세환급</a></th><td data-l="대표 업무">수출용 원재료 관세환급</td><td data-l="정해지는 기준">환급 방식, 신고 건수, 환급액</td><td data-l="비용" class="pr">필증 1건 10,000원</td></tr><tr><th scope="row"><a href="bonded.html">보세공장</a></th><td data-l="대표 업무">반출입 신고, 재고 관리</td><td data-l="정해지는 기준">반출입 물량, 관리 범위</td><td data-l="비용" class="pr ask">상담 후 안내</td></tr></tbody>
     </table></div>
     <p class="src" id="pnote">모든 수수료는 부가세 별도이며 2026년 12월 기준입니다. "부터"는 가장 기본적인 업무 기준의 최소 금액으로, 품목과 물량에 따라 달라질 수 있습니다. 관세·부가세 등 세금과 운송·검사기관 비용은 따로입니다.</p>
+    <div class="calc" id="calc">
+      <div class="cl-in">
+        <h3>통관 수수료 계산기</h3>
+        <p class="cl-s">물품 금액만 넣으면 예상 수수료를 바로 계산합니다.</p>
+        <label>업무
+          <select id="c-type">
+            <option value="imp">수입통관 (과세가격 CIF 기준)</option>
+            <option value="exp">수출통관 (FOB 기준)</option>
+            <option value="exp2">수출통관 · 세관 서류심사 건</option>
+            <option value="ret">반송통관</option>
+          </select>
+        </label>
+        <label>물품 금액 (원)<input id="c-amt" inputmode="numeric" autocomplete="off" placeholder="예: 30,000,000"></label>
+        <fieldset class="cl-add"><legend>함께 필요한 업무 (선택)</legend>
+          <label class="chkline"><input type="checkbox" value="50000" data-n="세관 검사 입회" data-from="1"><span>세관 검사 입회 · 50,000원부터</span></label>
+          <label class="chkline"><input type="checkbox" value="70000" data-n="식품 수입신고(서류검사)"><span>식품 수입신고 (서류검사) · 70,000원</span></label>
+          <label class="chkline"><input type="checkbox" value="50000" data-n="원산지증명서 발급"><span>원산지증명서 발급 · 50,000원</span></label>
+        </fieldset>
+      </div>
+      <div class="cl-out" aria-live="polite">
+        <small>예상 수수료 (부가세 별도)</small>
+        <b id="c-sum">-</b>
+        <p id="c-detail">물품 금액을 넣어 주세요.</p>
+        <p class="cl-vat" id="c-vat"></p>
+        <a class="btn" id="c-go" href="index.html#contact">이 내용으로 무료 상담 신청</a>
+        <p class="cl-note">관세·부가세 등 세금과 운송·검사기관 비용은 따로입니다. 실제 금액은 서류 확인 후 안내해 드립니다.</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -172,5 +200,30 @@
   </div>
 </footer>
 <a class="float kfab" id="fl" href="https://pf.kakao.com/_cinkX" target="_blank" rel="noopener"><svg class="ki" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.48 3 2 6.58 2 11c0 2.84 1.86 5.33 4.66 6.75l-.95 3.48c-.08.3.26.54.52.37l4.13-2.73c.54.07 1.08.13 1.64.13 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>문의하기</a>
+<script>
+{
+  // 통관 수수료 계산기 (2026년 12월 요율, 부가세 별도)
+  const R = { imp: ['수입통관', 0.002, 30000], exp: ['수출통관', 0.0015, 15000], exp2: ['수출통관(서류심사)', 0.0015, 30000], ret: ['반송통관', 0.0015, 30000] };
+  const $ = id => document.getElementById(id), won = n => Math.round(n).toLocaleString('ko-KR') + '원';
+  let sent = false;
+  function calc() {
+    const amt = Number(($('c-amt').value || '').replace(/[^0-9]/g, ''));
+    if ($('c-amt').value && amt) $('c-amt').value = amt.toLocaleString('ko-KR');
+    if (!amt) { $('c-sum').textContent = '-'; $('c-detail').textContent = '물품 금액을 넣어 주세요.'; $('c-vat').textContent = ''; $('c-go').href = 'index.html#contact'; return; }
+    const [name, rate, min] = R[$('c-type').value];
+    const base = Math.max(amt * rate, min), parts = [name + ' ' + won(base) + (amt * rate < min ? ' (최소 금액)' : '')];
+    let sum = base, from = false;
+    document.querySelectorAll('.cl-add input:checked').forEach(c => { sum += Number(c.value); parts.push(c.dataset.n + ' ' + won(Number(c.value)) + (c.dataset.from ? '부터' : '')); if (c.dataset.from) from = true; });
+    $('c-sum').textContent = won(sum) + (from ? '부터' : '');
+    $('c-detail').textContent = parts.join(' + ');
+    $('c-vat').textContent = '부가세 포함 ' + won(sum * 1.1) + (from ? '부터' : '');
+    const q = '[수수료 계산기] ' + name + ' · 물품 금액 ' + won(amt) + ' · ' + parts.join(' + ') + ' = 예상 ' + won(sum) + (from ? '부터' : '') + ' (부가세 별도)';
+    $('c-go').href = 'index.html?q=' + encodeURIComponent(q) + '#contact';
+    if (!sent && typeof gtag === 'function') { sent = true; gtag('event', 'fee_calc', { calc_type: $('c-type').value }); }
+  }
+  ['c-amt', 'c-type'].forEach(id => $(id).addEventListener('input', calc));
+  document.querySelectorAll('.cl-add input').forEach(c => c.addEventListener('change', calc));
+}
+</script>
 </body>
 </html>

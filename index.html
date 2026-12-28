@@ -414,6 +414,8 @@
     document.querySelectorAll('#rpt .rp').forEach(p => p.hidden = p.dataset.p !== b.dataset.r);
   }));
 
+  // 수수료 계산기에서 넘어오면 문의 내용을 미리 채웁니다
+  { const q = new URLSearchParams(location.search).get('q'); if (q && !$('msg').value) $('msg').value = q.slice(0, 500); }
   const f = $('f');
   const MAIL = 'hny0409@cacustoms.co.kr';
   // 문의 접수 주소: FormSubmit(무료). 첫 신청 때 위 메일로 오는 확인 메일의 버튼을 한 번 눌러야 이후 접수가 시작됩니다.

@@ -11,6 +11,8 @@
 - 유튜브: 유관세사TV https://www.youtube.com/@%EC%9C%A0%EA%B4%80%EC%84%B8%EC%82%ACTV
 - 블로그: https://blog.naver.com/hnhn9449
 
+- 전체 본문(핵심 답변·자주 묻는 질문·수수료 모음): https://hny04094.github.io/yu-customs/llms-full.txt
+
 ## 업무 안내
 
 - [수입통관](https://hny04094.github.io/yu-customs/import.html): 서류 준비, 품목분류·세액 검토, 요건 확인, 수입신고와 세관 대응

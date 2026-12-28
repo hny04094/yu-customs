@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google 애널리틱스 (G-6E7DW7782F) · 실제 홈페이지 주소에서만 작동합니다 -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  if (location.hostname === 'hny04094.github.io') {
+    var gs = document.createElement('script'); gs.async = true;
+    gs.src = 'https://www.googletagmanager.com/gtag/js?id=G-6E7DW7782F';
+    document.head.appendChild(gs);
+    gtag('js', new Date());
+    gtag('config', 'G-6E7DW7782F');
+    // 문의 버튼 클릭 집계: 전화, 카카오톡, 이메일
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
+      var h = a.getAttribute('href');
+      var t = h.indexOf('tel:') === 0 ? 'phone' : h.indexOf('pf.kakao.com') > -1 ? 'kakao' : h.indexOf('mailto:') === 0 ? 'email' : '';
+      if (t) gtag('event', 'contact_click', { method: t });
+    });
+  }
+</script>
+<title>페이지를 찾을 수 없습니다 | 유한나 관세사</title>
+<meta name="description" content="요청하신 페이지를 찾을 수 없습니다. 유한나 관세사 홈페이지에서 업무 안내와 통관 수수료를 확인하세요.">
+<meta name="robots" content="noindex, follow">
+<link rel="icon" href="/yu-customs/favicon.svg" type="image/svg+xml">
+<meta name="twitter:card" content="summary_large_image">
+<!-- 네이버·구글 소유 확인 코드는 이 아래에 넣습니다 -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="/yu-customs/style.css">
+</head>
+<body>
+<header>
+  <div class="in">
+    <a class="logo" href="/yu-customs/index.html"><i></i>유한나 관세사</a>
+    <nav aria-label="주요 메뉴">
+      <a href="/yu-customs/index.html#service">서비스</a>
+      <a href="/yu-customs/refund.html">관세환급</a>
+      <a href="/yu-customs/index.html#about">대표 관세사</a>
+    </nav>
+    <a class="btn" href="/yu-customs/index.html#contact">무료 상담 신청</a>
+  </div>
+</header>
+
+<section class="band" style="min-height:60vh">
+  <div class="in">
+    <p class="kick">404</p>
+    <h1 style="font-size:clamp(28px,4vw,40px)">페이지를 찾을 수 없습니다</h1>
+    <p class="lead">주소가 바뀌었거나 없는 페이지입니다. 아래에서 필요한 업무를 찾아보세요.</p>
+    <div class="related" style="margin-top:28px"><a href="/yu-customs/import.html">수입통관</a><a href="/yu-customs/export.html">수출통관</a><a href="/yu-customs/check.html">검역·요건 확인</a><a href="/yu-customs/fta.html">FTA·원산지</a><a href="/yu-customs/refund.html">관세환급</a><a href="/yu-customs/bonded.html">보세공장</a><a href="/yu-customs/pricing.html">비용 안내</a></div>
+    <div class="cta" style="margin-top:32px"><a class="btn" href="/yu-customs/#contact">무료 상담 신청</a><a class="btn ghost" href="/yu-customs/pricing.html#calc">수수료 계산해 보기</a></div>
+  </div>
+</section>
+<footer class="band" style="padding-block:28px;background:var(--soft)">
+  <div class="in" style="display:block">
+    <p><b>유한나 관세사</b> · 우리 회사 통관 전담팀</p>
+    <p style="margin-top:4px">대표 관세사 유한나 · 031-287-7457 (내선 203) · hny0409@cacustoms.co.kr</p>
+    <p style="margin-top:4px"><a href="https://pf.kakao.com/_cinkX" target="_blank" rel="noopener">카카오톡 상담</a> · <a href="https://www.youtube.com/@%EC%9C%A0%EA%B4%80%EC%84%B8%EC%82%ACTV" target="_blank" rel="noopener">유튜브 유관세사TV</a> · <a href="https://blog.naver.com/hnhn9449" target="_blank" rel="noopener">네이버 블로그</a></p>
+    <p style="margin-top:4px">작성·감수 유한나 관세사 · 최종 업데이트 2026년 12월 28일</p>
+  </div>
+</footer>
+<a class="float kfab" id="fl" href="https://pf.kakao.com/_cinkX" target="_blank" rel="noopener"><svg class="ki" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.48 3 2 6.58 2 11c0 2.84 1.86 5.33 4.66 6.75l-.95 3.48c-.08.3.26.54.52.37l4.13-2.73c.54.07 1.08.13 1.64.13 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>문의하기</a>
+</body>
+</html>

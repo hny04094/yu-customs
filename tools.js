@@ -88,4 +88,29 @@
       a.href = go('[' + topic + '] 문의드립니다.\n');
     });
   }
+  /* 4. 질문·안내 글 검색 */
+  var qs = document.getElementById('qs');
+  if (qs) {
+    var items = [].slice.call(document.querySelectorAll(qs.dataset.items));
+    var out = document.getElementById('qs-out');
+    var norm = function (x) { return x.toLowerCase().replace(/\s+/g, ''); };
+    var idx = items.map(function (el) { return norm(el.textContent); });
+    var groups = []; items.forEach(function (el) { var g = el.closest('section'); if (g && groups.indexOf(g) < 0) groups.push(g); });
+    var t1, t2;
+    var run = function () {
+      var v = qs.value.trim(), words = v.split(/\s+/).filter(Boolean).map(norm), n = 0;
+      items.forEach(function (el, i) {
+        var hit = !words.length || words.every(function (w) { return idx[i].indexOf(w) > -1; });
+        el.hidden = !hit; if (hit) n++;
+        if (el.tagName === 'DETAILS') el.open = !!words.length && hit && n <= 3;
+      });
+      if (qs.dataset.hideGroups) groups.forEach(function (g) { g.hidden = !g.querySelector(qs.dataset.items + ':not([hidden])'); });
+      if (!words.length) { out.textContent = ''; return; }
+      if (n) out.textContent = n + '개를 찾았습니다.';
+      else { out.textContent = '찾는 내용이 아직 없습니다. '; var a = document.createElement('a'); a.href = go(v); a.textContent = '이 질문 그대로 관세사에게 물어보기 →'; a.style.textDecoration = 'underline'; out.appendChild(a); }
+      clearTimeout(t2); t2 = setTimeout(function () { if (typeof gtag === 'function') gtag('event', 'search', { search_term: v.slice(0, 80), results: n }); }, 1500);
+    };
+    qs.addEventListener('input', function () { clearTimeout(t1); t1 = setTimeout(run, 120); });
+    var q0 = new URLSearchParams(location.search).get('s'); if (q0) { qs.value = q0; run(); }
+  }
 })();

@@ -608,3 +608,6 @@ nav a[aria-current="page"]{color:var(--ink);background:var(--soft)}
 
 /* 안내 글 첫 화면 */
 @media(max-width:700px){.band.dhero{padding-block:32px 36px}.dhero h1{font-size:28px}.dhero .sub{font-size:15.5px;margin-top:12px}.dhero .cta{margin-top:20px}.dhero .crumb{margin-bottom:10px}}
+
+/* 검색 */
+.gcard[hidden],.faq details[hidden],section[hidden]{display:none!important}.qsearch{padding-block:24px 8px}.qs{display:flex;flex-direction:column;gap:8px;max-width:640px;font-weight:600;font-size:15px}.qs input{font:inherit;font-weight:400;font-size:16px;padding:14px 16px;border:1.5px solid var(--line,#dfe3e1);border-radius:12px;background:#fff;color:inherit}.qs input:focus{outline:none;border-color:#2FBF9C;box-shadow:0 0 0 3px color-mix(in srgb,#2FBF9C 25%,transparent)}#qs-out{margin-top:8px;min-height:1.4em}

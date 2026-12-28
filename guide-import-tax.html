@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google 애널리틱스 (G-6E7DW7782F) · 실제 홈페이지 주소에서만 작동합니다 -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  if (location.hostname === 'hny04094.github.io') {
+    var gs = document.createElement('script'); gs.async = true;
+    gs.src = 'https://www.googletagmanager.com/gtag/js?id=G-6E7DW7782F';
+    document.head.appendChild(gs);
+    gtag('js', new Date());
+    gtag('config', 'G-6E7DW7782F');
+    // 문의 버튼 클릭 집계: 전화, 카카오톡, 이메일
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
+      var h = a.getAttribute('href');
+      var t = h.indexOf('tel:') === 0 ? 'phone' : h.indexOf('pf.kakao.com') > -1 ? 'kakao' : h.indexOf('mailto:') === 0 ? 'email' : '';
+      if (t) gtag('event', 'contact_click', { method: t });
+      // 상담 버튼, 메뉴 클릭: 어느 페이지 어느 위치에서 눌렀는지
+      var sec = a.closest('section,header,footer,.kfab'); var pos = sec ? (sec.id || sec.className.split(' ').pop() || sec.tagName.toLowerCase()) : '';
+      if (/#contact$/.test(h)) gtag('event', 'cta_click', { from_page: location.pathname.split('/').pop() || 'index.html', position: pos });
+      else if (a.closest('#qgrid,#start,#who')) gtag('event', 'menu_click', { target: h, position: pos });
+    });
+    // 상담 신청서: 쓰기 시작
+    document.addEventListener('focusin', function (e) {
+      var f = e.target.closest && e.target.closest('form#f'); if (!f || f.dataset.started) return;
+      f.dataset.started = '1'; gtag('event', 'form_start', { form_lang: f.dataset.lang || 'ko' });
+    });
+  }
+</script>
+<title>수입 관세 계산 방법 · 관세·부가세 계산기 | 유한나 관세사</title>
+<meta name="description" content="수입할 때 내는 세금을 미리 계산하세요. 과세가격(물품 가격+운임+보험료)에 관세율을 곱한 관세와, 과세가격과 관세를 더한 금액의 10%인 부가세를 계산기로 바로 확인할 수 있습니다.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://hny04094.github.io/yu-customs/guide-import-tax.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="유한나 관세사">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="수입 관세 계산 방법 · 관세·부가세 계산기 | 유한나 관세사">
+<meta property="og:description" content="수입할 때 내는 세금을 미리 계산하세요. 과세가격(물품 가격+운임+보험료)에 관세율을 곱한 관세와, 과세가격과 관세를 더한 금액의 10%인 부가세를 계산기로 바로 확인할 수 있습니다.">
+<meta property="og:url" content="https://hny04094.github.io/yu-customs/guide-import-tax.html">
+<meta property="og:image" content="https://hny04094.github.io/yu-customs/img/og-guide-import-tax.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- 네이버·구글 소유 확인 코드는 이 아래에 넣습니다 -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://hny04094.github.io/yu-customs/guide-import-tax.html#article", "headline": "수입 세금, 미리 계산해 보세요", "description": "수입할 때 내는 세금을 미리 계산하세요. 과세가격(물품 가격+운임+보험료)에 관세율을 곱한 관세와, 과세가격과 관세를 더한 금액의 10%인 부가세를 계산기로 바로 확인할 수 있습니다.", "url": "https://hny04094.github.io/yu-customs/guide-import-tax.html", "mainEntityOfPage": "https://hny04094.github.io/yu-customs/guide-import-tax.html", "inLanguage": "ko-KR", "datePublished": "2026-12-29", "dateModified": "2026-12-29", "image": "https://hny04094.github.io/yu-customs/img/og-guide-import-tax.jpg", "author": {"@type": "Person", "@id": "https://hny04094.github.io/yu-customs/#founder", "name": "유한나", "jobTitle": "관세사"}, "publisher": {"@id": "https://hny04094.github.io/yu-customs/#org"}, "isPartOf": {"@id": "https://hny04094.github.io/yu-customs/#website"}, "about": "수입 세금 계산 방법"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://hny04094.github.io/yu-customs/"}, {"@type": "ListItem", "position": 2, "name": "통관 안내", "item": "https://hny04094.github.io/yu-customs/guide.html"}, {"@type": "ListItem", "position": 3, "name": "수입 세금 계산", "item": "https://hny04094.github.io/yu-customs/guide-import-tax.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "관세율은 어디서 확인하나요?", "acceptedAnswer": {"@type": "Answer", "text": "품목의 HS코드로 확인합니다. 같은 제품도 재질과 용도에 따라 HS코드가 달라질 수 있어, 처음 수입하는 품목은 관세사와 함께 품목분류부터 확인하는 것이 정확합니다."}}, {"@type": "Question", "name": "운임도 세금 계산에 들어가나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 우리나라는 CIF 기준이라 해외 운임과 보험료까지 과세가격에 포함합니다. 국내 운송비는 포함하지 않습니다."}}, {"@type": "Question", "name": "FTA를 적용하면 세금이 얼마나 줄어드나요?", "acceptedAnswer": {"@type": "Answer", "text": "협정관세율만큼 관세가 줄고, 관세가 줄어든 만큼 부가세도 함께 줄어듭니다. 원산지증명서가 협정 요건에 맞는지 먼저 확인이 필요합니다."}}, {"@type": "Question", "name": "부가세는 돌려받을 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "수입할 때 낸 부가세는 사업자라면 부가세 신고 때 매입세액으로 공제받을 수 있습니다. 수입세금계산서를 잘 보관해 두세요."}}]}]}</script>
+<link rel="preload" as="image" href="img/d-import-m.webp" media="(max-width:700px)" fetchpriority="high">
+<link rel="preload" as="image" href="img/d-import.webp" media="(min-width:701px)" fetchpriority="high">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"></noscript>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-topic="수입 세금 계산">
+<a class="skip" href="#main">본문 바로가기</a>
+<header>
+  <div class="in">
+    <a class="logo" href="index.html"><i></i>유한나 관세사</a>
+    <nav aria-label="주요 메뉴">
+      <a href="index.html#service">서비스</a>
+      <a href="pricing.html">비용</a>
+      <a href="refund.html">관세환급</a>
+      <a href="guide.html" aria-current="page">통관 안내</a>
+      <a href="faq.html">자주 묻는 질문</a>
+      <a href="about.html">대표 관세사</a>
+    </nav>
+    <a class="hlang" href="en.html" lang="en" aria-label="English and other languages">EN<span class="hlg"> · Global</span></a>
+    <a class="btn" href="index.html#contact">무료 상담 신청</a>
+  </div>
+</header>
+
+<section id="main" class="band dk dhero" style="--ph:url(img/d-import.webp);--phm:url(img/d-import-m.webp)">
+  <div class="in">
+    <p class="crumb"><a href="index.html">홈</a> › <a href="guide.html">통관 안내</a> › 수입 세금 계산</p>
+    <span class="tag">관세 계산기</span>
+    <h1>수입 세금,<br>미리 계산해 보세요</h1>
+    <p class="sub">물품 가격과 운임만 알면 관세와 부가세를 바로 계산할 수 있습니다. 계산 공식과 예시를 함께 정리했습니다.</p>
+    <div class="cta"><a class="btn" href="index.html#contact">무료 상담 신청</a><a class="btn ghost" href="pricing.html#calc">수수료 계산해 보기</a></div>
+  </div>
+</section>
+<div class="band tocband"><div class="in"><nav class="toc" aria-label="이 페이지 순서"><b>이 글의 순서</b><a href="#sum">핵심 답변</a><a href="#steps">진행 순서</a><a href="#fees">수수료</a><a href="#faq">자주 묻는 질문</a></nav></div></div>
+<section id="sum" class="band">
+  <div class="in">
+    <p class="kick num" data-en="SUMMARY">한눈에 보기</p>
+    <h2>수입하면 세금은 어떻게 계산하나요?</h2>
+    <div class="dl" style="grid-template-columns:minmax(0,1fr)"><div><span><h3>핵심 답변</h3><p>수입 세금은 관세와 부가세가 기본입니다. 관세는 <a class="gl" href="glossary.html#t-과세가격">과세가격</a>(물품 가격+해외 운임+보험료, 보통 CIF)에 품목별 관세율을 곱해 계산하고, 부가세는 과세가격과 관세를 더한 금액의 10%입니다. 예를 들어 과세가격 1,000만 원, 관세율 8%라면 관세 80만 원, 부가세 108만 원으로 세금은 모두 188만 원입니다. FTA 원산지증명서가 있으면 협정관세율(0% 등)을 적용받을 수 있습니다.</p></span></div></div>
+    <div class="dcols" style="margin-top:20px"><div class="dbox"><h3>계산 공식</h3><ul><li>과세가격 = 물품 가격 + 운임 + 보험료</li><li>관세 = 과세가격 × 관세율</li><li>부가세 = (과세가격 + 관세) × 10%</li><li>세금 합계 = 관세 + 부가세</li></ul></div><div class="dbox" style="background:var(--orbg)"><h3>계산 예시 (관세율 8%)</h3><ul><li>과세가격 10,000,000원</li><li>관세 800,000원</li><li>부가세 1,080,000원</li><li>합계 1,880,000원</li></ul><small>외화 금액은 관세청이 고시하는 과세환율로 원화로 바꿔 계산합니다.</small></div></div>
+  </div>
+</section>
+<section id="steps" class="band alt">
+  <div class="in">
+    <p class="kick num" data-en="STEPS">계산 순서</p>
+    <h2>이 순서로 계산합니다</h2>
+    <ol class="dsteps"><li><div><h3>과세가격 정하기</h3><p>인보이스 물품 가격에 해외 운임과 보험료를 더합니다. FOB 조건이면 운임을 따로 더하고, CIF 조건이면 이미 포함되어 있습니다.</p></div></li><li><div><h3>원화로 바꾸기</h3><p>외화 금액은 관세청이 고시하는 <a class="gl" href="glossary.html#t-과세환율">과세환율</a>을 적용해 원화로 바꿉니다.</p></div></li><li><div><h3>관세율 확인</h3><p>품목의 HS코드로 관세율을 확인합니다. FTA 원산지증명서가 있으면 <a class="gl" href="glossary.html#t-협정관세">협정관세</a>율을 적용할 수 있습니다.</p></div></li><li><div><h3>관세와 부가세 계산</h3><p>과세가격에 관세율을 곱해 관세를, 과세가격과 관세를 더한 금액에 10%를 곱해 부가세를 구합니다.</p></div></li></ol>
+    <div class="calc" id="tx" style="margin-top:28px"><div class="cl-in"><h3>수입 세금 계산기</h3><p class="cl-s">물품 가격과 운임, 관세율을 넣으면 관세와 부가세를 바로 계산합니다.</p><label>물품 가격 (원)<input id="tx-goods" inputmode="numeric" autocomplete="off" placeholder="예: 10,000,000"></label><label>해외 운임 (원)<input id="tx-frt" inputmode="numeric" autocomplete="off" placeholder="예: 500,000"></label><label>보험료 (원, 모르면 비워 두세요)<input id="tx-ins" inputmode="numeric" autocomplete="off" placeholder="예: 20,000"></label><label>관세율 (%)<input id="tx-rate" inputmode="decimal" autocomplete="off" value="8"></label><div class="tx-pre"><button type="button" data-r="8">기본 8%</button><button type="button" data-r="0">FTA 0%</button></div></div><div class="cl-out" aria-live="polite"><small>예상 세금 합계</small><b id="tx-sum">-</b><p id="tx-detail">물품 가격을 넣어 주세요.</p><a class="btn" id="tx-go" href="index.html#contact">이 품목 관세율 확인 요청</a><p class="cl-note">관세율은 품목(HS코드)마다 다릅니다. 주세·개별소비세 대상 품목은 세금이 더 붙습니다. 정확한 세액은 품목분류 후 안내해 드립니다.</p></div></div>
+  </div>
+</section>
+<section id="fees" class="band">
+  <div class="in">
+    <p class="kick num" data-en="FEES">수수료</p>
+    <h2>세금 말고 통관 수수료는 얼마인가요?</h2>
+    <div class="ptw"><table class="ptb pt3"><thead><tr><th>업무</th><th>수수료</th><th>기준</th></tr></thead><tbody><tr><th scope="row">수입통관</th><td data-l="수수료" class="pr">30,000원부터</td><td data-l="기준">과세가격(CIF)의 0.2% · 과세가격 1,500만 원까지는 최소 30,000원</td></tr><tr><th scope="row">FTA 협정관세 사후 적용 신청</th><td data-l="수수료" class="pr">30,000원</td><td data-l="기준">수입신고 수리 후, 건당</td></tr><tr><th scope="row">품목분류 사전심사</th><td data-l="수수료" class="pr">50,000원부터</td><td data-l="기준">신청서 작성 50,000원 · 품목 검토 후 신청 200,000원</td></tr></tbody></table></div>
+    <p class="src">부가세 별도 · 2026년 12월 기준 · 관세·부가세 등 세금과 운송·검사기관 비용은 따로입니다. <a href="pricing.html#detail">전체 수수료 보기 →</a></p>
+  </div>
+</section>
+<section id="faq" class="band alt">
+  <div class="in">
+    <p class="kick num" data-en="FAQ">자주 묻는 질문</p>
+    <h2>수입 세금, 이런 점을 많이 물어보십니다</h2>
+    <div class="faq"><details><summary>관세율은 어디서 확인하나요?</summary><p>품목의 HS코드로 확인합니다. 같은 제품도 재질과 용도에 따라 HS코드가 달라질 수 있어, 처음 수입하는 품목은 관세사와 함께 품목분류부터 확인하는 것이 정확합니다.</p></details><details><summary>운임도 세금 계산에 들어가나요?</summary><p>네. 우리나라는 CIF 기준이라 해외 운임과 보험료까지 과세가격에 포함합니다. 국내 운송비는 포함하지 않습니다.</p></details><details><summary>FTA를 적용하면 세금이 얼마나 줄어드나요?</summary><p>협정관세율만큼 관세가 줄고, 관세가 줄어든 만큼 부가세도 함께 줄어듭니다. 원산지증명서가 협정 요건에 맞는지 먼저 확인이 필요합니다.</p></details><details><summary>부가세는 돌려받을 수 있나요?</summary><p>수입할 때 낸 부가세는 사업자라면 부가세 신고 때 매입세액으로 공제받을 수 있습니다. 수입세금계산서를 잘 보관해 두세요.</p></details></div>
+    <p class="src" style="margin-top:20px">근거: 「관세법」 제30조(과세가격), 「부가가치세법」 제29조(과세표준) · 개별 사안은 품목과 거래 조건에 따라 달라질 수 있습니다.</p>
+    <p style="margin-top:28px;font-weight:600">함께 보면 좋은 업무</p>
+    <div class="related"><a href="guide-hs-code.html">HS코드 확인 방법</a><a href="guide-incoterms-value.html">인코텀즈와 과세가격</a><a href="guide-customs-cost.html">통관 비용 구성</a></div>
+    <p style="margin-top:20px"><button type="button" class="rq-chip" data-share>이 글 공유하기</button></p>
+  </div>
+</section>
+<section class="band dk endcta">
+  <div class="in">
+    <h2>정확한 관세율, 무료로 확인하세요</h2>
+    <p class="lead" style="margin-inline:auto">품목 정보만 보내 주시면 관세사가 HS코드와 관세율, 예상 세금을 직접 확인해 드립니다.</p>
+    <div class="cta" style="justify-content:center"><a class="btn" href="index.html#contact">무료 상담 신청</a><a class="btn ghost" href="https://pf.kakao.com/_cinkX" target="_blank" rel="noopener">카카오톡으로 문의</a></div>
+  </div>
+</section>
+<footer class="band" style="padding-block:28px;background:var(--soft)">
+  <div class="in" style="display:block">
+    <p><b>유한나 관세사</b> · 우리 회사 통관 전담팀</p>
+    <p style="margin-top:4px">대표 관세사 유한나 · 031-287-7457 (내선 203) · hny0409@cacustoms.co.kr</p>
+    <p style="margin-top:4px"><a href="https://pf.kakao.com/_cinkX" target="_blank" rel="noopener">카카오톡 상담</a> · <a href="https://www.youtube.com/@%EC%9C%A0%EA%B4%80%EC%84%B8%EC%82%ACTV" target="_blank" rel="noopener">유튜브 유관세사TV</a> · <a href="https://blog.naver.com/hnhn9449" target="_blank" rel="noopener">네이버 블로그</a></p>
+    <p style="margin-top:4px">작성·감수 <a href="about.html" rel="author">유한나 관세사</a> · 최종 업데이트 2026년 12월 29일</p>
+    <p class="langsw" style="margin-top:6px"><a href="index.html" lang="ko">한국어</a> · <a href="en.html" lang="en">English</a> · <a href="zh-cn.html" lang="zh-Hans">简体中文</a> · <a href="zh-tw.html" lang="zh-Hant">繁體中文</a> · <a href="ja.html" lang="ja">日本語</a></p>
+  </div>
+</footer>
+<a class="float kfab" id="fl" href="https://pf.kakao.com/_cinkX" target="_blank" rel="noopener"><svg class="ki" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.48 3 2 6.58 2 11c0 2.84 1.86 5.33 4.66 6.75l-.95 3.48c-.08.3.26.54.52.37l4.13-2.73c.54.07 1.08.13 1.64.13 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>문의하기</a>
+<script>(function(){var f=document.getElementById('fl');if(!f||!('IntersectionObserver' in window))return;var on=[];var io=new IntersectionObserver(function(es){es.forEach(function(e){var i=on.indexOf(e.target);if(e.isIntersecting&&i<0)on.push(e.target);if(!e.isIntersecting&&i>-1)on.splice(i,1)});f.classList.toggle('off',on.length>0)});[].forEach.call(document.querySelectorAll('#contact,.endcta,footer'),function(x){io.observe(x)})})();</script>
+<script src="tools.js" defer></script>
+<script src="tools.js" defer></script>
+</body>
+</html>

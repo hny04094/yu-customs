@@ -113,4 +113,29 @@
     qs.addEventListener('input', function () { clearTimeout(t1); t1 = setTimeout(run, 120); });
     var q0 = new URLSearchParams(location.search).get('s'); if (q0) { qs.value = q0; run(); }
   }
+
+  /* 5. 수입 세금 계산기 */
+  var tx = document.getElementById('tx');
+  if (tx) {
+    var num = function (id) { return Number(String(document.getElementById(id).value).replace(/[^0-9.]/g, '')) || 0; };
+    var won = function (n) { return Math.floor(n).toLocaleString('ko-KR') + '원'; };
+    var tt;
+    var calc = function () {
+      var g = num('tx-goods'), cif = g + num('tx-frt') + num('tx-ins'), r = num('tx-rate');
+      if (!g) { document.getElementById('tx-sum').textContent = '-'; document.getElementById('tx-detail').textContent = '물품 가격을 넣어 주세요.'; return; }
+      var duty = Math.floor(cif * r / 100), vat = Math.floor((cif + duty) / 10);
+      document.getElementById('tx-sum').textContent = won(duty + vat);
+      document.getElementById('tx-detail').textContent = '과세가격 ' + won(cif) + ' · 관세 ' + won(duty) + ' (' + r + '%) · 부가세 ' + won(vat);
+      document.getElementById('tx-go').href = go('[수입 세금 계산] 과세가격 ' + won(cif) + ', 관세율 ' + r + '% 기준으로 계산했습니다. 품목 관세율 확인 부탁드립니다.\n품목: ');
+      clearTimeout(tt); tt = setTimeout(function () { if (typeof gtag === 'function') gtag('event', 'tax_calc', { rate: r }); }, 1500);
+    };
+    ['tx-goods', 'tx-frt', 'tx-ins'].forEach(function (id) {
+      var el = document.getElementById(id);
+      el.addEventListener('input', function () { var v = el.value.replace(/[^0-9]/g, ''); el.value = v ? Number(v).toLocaleString('ko-KR') : ''; calc(); });
+    });
+    document.getElementById('tx-rate').addEventListener('input', calc);
+    [].forEach.call(tx.querySelectorAll('.tx-pre button'), function (b) {
+      b.addEventListener('click', function () { document.getElementById('tx-rate').value = b.dataset.r; calc(); });
+    });
+  }
 })();

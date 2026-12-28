@@ -24,6 +24,7 @@
 
 
 
+
 - 외국어 안내 (해외 수출기업·외국인 고객용): English https://hny04094.github.io/yu-customs/en.html · 简体中文 https://hny04094.github.io/yu-customs/zh-cn.html · 繁體中文 https://hny04094.github.io/yu-customs/zh-tw.html · 日本語 https://hny04094.github.io/yu-customs/ja.html
 
 ## 업무 안내
@@ -62,7 +63,7 @@
 - 인코텀즈와 과세가격 (FOB·CIF 계약별 관세 계산): https://hny04094.github.io/yu-customs/guide-incoterms-value.html
 
 ## 자주 묻는 질문
-- 관세·통관 자주 묻는 질문 110개 모음: https://hny04094.github.io/yu-customs/faq.html
+- 관세·통관 자주 묻는 질문 113개 모음: https://hny04094.github.io/yu-customs/faq.html
 - 관세 용어 사전 (38개, 과세가격·HS코드·B/L·협정관세·간이정액환급 등): https://hny04094.github.io/yu-customs/glossary.html
 - 원산지 표시 방법 (대외무역법 표시 대상·기준): https://hny04094.github.io/yu-customs/guide-origin-marking.html
 - 세금을 잘못 냈을 때 (보정 6개월·경정청구 5년): https://hny04094.github.io/yu-customs/guide-tax-correction.html
@@ -74,6 +75,7 @@
 - 중국 수입 통관 (한중 FTA·RCEP 원산지증명서, 1688·알리바바 구매 서류): https://hny04094.github.io/yu-customs/guide-china-import.html
 - 통관 어떻게 하나요 (수입·수출 통관 절차, 신고 기한 30일, 세금 납부 15일): https://hny04094.github.io/yu-customs/guide-how-customs.html
 - 처음 수입할 때 (사업자등록·통관고유부호부터 통관까지 7단계): https://hny04094.github.io/yu-customs/guide-first-import.html
+- 수입 관세 계산 방법 (관세=과세가격×관세율, 부가세=(과세가격+관세)×10%, 계산기): https://hny04094.github.io/yu-customs/guide-import-tax.html
 
 ## 바로 쓰는 도구
 - 통관 수수료 계산기: https://hny04094.github.io/yu-customs/pricing.html#calc

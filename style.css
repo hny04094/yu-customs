@@ -615,3 +615,6 @@ nav a[aria-current="page"]{color:var(--ink);background:var(--soft)}
 /* 비용 표 묶음 */
 .fgrp{margin-top:28px}.fgrp>summary{list-style:none;cursor:pointer}.fgrp>summary::-webkit-details-marker{display:none}.fgrp>summary h3{display:inline}.fgrp .pth{margin:0}.fgrp{padding-top:4px}
 @media(max-width:700px){.fgrp{margin-top:12px;border:1px solid var(--line,#dfe3e1);border-radius:12px;padding:14px 16px;background:#fff}.fgrp>summary{display:flex;justify-content:space-between;align-items:center;gap:8px}.fgrp>summary::after{content:"+";font-size:22px;font-weight:700;color:var(--ort)}.fgrp[open]>summary::after{content:"−"}.fgrp>summary h3{font-size:17px;margin:0}.fgrp>summary:before{display:none}.fgrp>summary{padding:0;min-height:0}.fgrp[open]>summary{margin-bottom:12px}}
+
+/* 떠 있는 문의 버튼: 문의 영역이 보이면 숨김 */
+.float.kfab{transition:opacity .2s,transform .2s}.float.kfab.off{opacity:0;transform:translateY(16px);pointer-events:none}

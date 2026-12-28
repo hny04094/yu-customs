@@ -601,3 +601,7 @@ a.gl:hover{color:#127a62}
 /* 모바일 메뉴 */
 nav a[aria-current="page"]{color:var(--ink);background:var(--soft)}
 @media(max-width:900px){header .in{flex-wrap:wrap;row-gap:8px;min-height:0;padding-block:8px}header nav{display:flex;order:3;width:100%;margin:0 calc(-1*max(3vw,16px));padding:0 max(3vw,16px) 8px;width:calc(100% + 2*max(3vw,16px));scrollbar-width:none;gap:4px}header nav::-webkit-scrollbar{display:none}header nav a{padding:6px 10px;font-size:14px;background:var(--soft)}header nav a[aria-current="page"]{background:#2FBF9C;color:#0F1211;font-weight:600}}
+
+/* 서비스 모바일 */
+@media(max-width:760px){.pstrip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:max(5vw,16px);margin-inline:calc(-1*max(5vw,16px));padding-inline:max(5vw,16px);scrollbar-width:none}.pstrip::-webkit-scrollbar{display:none}.ps{flex:0 0 80%;scroll-snap-align:start}}
+@media(max-width:560px){#service .areas{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#service .area{padding:16px 14px;gap:4px}#service .area svg{width:28px;height:28px}#service .area p{font-size:13.5px;line-height:1.5}#service .area .more{display:none}}

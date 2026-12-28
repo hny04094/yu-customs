@@ -38,3 +38,8 @@
 - 관세환급 간이정액환급과 개별환급 비교: https://hny04094.github.io/yu-customs/guide-refund-method.html
 - 통관 보류됐을 때 대처법: https://hny04094.github.io/yu-customs/guide-customs-hold.html
 - HS코드(품목분류) 확인 방법: https://hny04094.github.io/yu-customs/guide-hs-code.html
+
+## 바로 쓰는 도구
+- 통관 수수료 계산기: https://hny04094.github.io/yu-customs/pricing.html#calc
+- 수입 요건 자가진단 (물품 종류별 대표 요건): https://hny04094.github.io/yu-customs/check.html#rq
+- 관세 기한 계산기 (FTA 사후 적용 1년, 관세환급 청구 5년): https://hny04094.github.io/yu-customs/guide-fta-late.html#deadline

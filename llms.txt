@@ -30,3 +30,8 @@
 - 관세환급: 수출신고필증 1건 10,000원
 - 관세·부가세 등 세금과 운송·보관비, 검사기관 비용은 대행 수수료와 별도
 - 첫 상담, 품목·요건 사전 검토, 관세환급 가능 여부 확인은 무료
+
+## 안내 글
+- 식품 처음 수입할 때 절차와 서류: https://hny04094.github.io/yu-customs/guide-food-import.html
+- 수입 통관 비용 구성과 세금 계산법: https://hny04094.github.io/yu-customs/guide-customs-cost.html
+- 원산지증명서 늦게 받았을 때 (FTA 사후 적용): https://hny04094.github.io/yu-customs/guide-fta-late.html

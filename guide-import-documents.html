@@ -7,7 +7,9 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
-  if (location.hostname === 'hny04094.github.io') {
+  try{if(/[?&]me=1/.test(location.search))localStorage.setItem('yu_me','1');if(/[?&]me=0/.test(location.search))localStorage.removeItem('yu_me')}catch(e){}
+  var yuMe=false;try{yuMe=localStorage.getItem('yu_me')==='1'}catch(e){}
+  if (location.hostname === 'hny04094.github.io' && !yuMe) {
     var gs = document.createElement('script'); gs.async = true;
     gs.src = 'https://www.googletagmanager.com/gtag/js?id=G-6E7DW7782F';
     document.head.appendChild(gs);

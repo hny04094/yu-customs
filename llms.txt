@@ -28,6 +28,7 @@
 
 
 
+
 - 외국어 안내 (해외 수출기업·외국인 고객용): English https://hny04094.github.io/yu-customs/en.html · 简体中文 https://hny04094.github.io/yu-customs/zh-cn.html · 繁體中文 https://hny04094.github.io/yu-customs/zh-tw.html · 日本語 https://hny04094.github.io/yu-customs/ja.html
 
 ## 업무 안내
@@ -66,7 +67,7 @@
 - 인코텀즈와 과세가격 (FOB·CIF 계약별 관세 계산): https://hny04094.github.io/yu-customs/guide-incoterms-value.html
 
 ## 자주 묻는 질문
-- 관세·통관 자주 묻는 질문 121개 모음: https://hny04094.github.io/yu-customs/faq.html
+- 관세·통관 자주 묻는 질문 129개 모음: https://hny04094.github.io/yu-customs/faq.html
 - 관세 용어 사전 (38개, 과세가격·HS코드·B/L·협정관세·간이정액환급 등): https://hny04094.github.io/yu-customs/glossary.html
 - 원산지 표시 방법 (대외무역법 표시 대상·기준): https://hny04094.github.io/yu-customs/guide-origin-marking.html
 - 세금을 잘못 냈을 때 (보정 6개월·경정청구 5년): https://hny04094.github.io/yu-customs/guide-tax-correction.html
@@ -81,6 +82,8 @@
 - 수입 관세 계산 방법 (관세=과세가격×관세율, 부가세=(과세가격+관세)×10%, 계산 예시): https://hny04094.github.io/yu-customs/guide-import-tax.html
 - 해외 전자상거래 수출 제도 변화 2026~2028 (EU 품목당 €3 관세 2026.7, 미국 소액면세 폐지 2027.7, 일본 해외 판매자 소비세 2028.4): https://hny04094.github.io/yu-customs/guide-ecommerce-export-rules.html
 - 인증수출자 관리 (유효기간 5년, 만료 30일 전 연장 신청, 공급사 원산지확인서): https://hny04094.github.io/yu-customs/guide-approved-exporter.html
+- 원산지증명서 발급 방법 (기관발급: 한-아세안·한-중 등, 자율발급: 한-EU·한-미 등, 한-EU 6,000유로 초과 인증수출자만): https://hny04094.github.io/yu-customs/guide-origin-certificate.html
+- FTA 원산지 검증 대응 (간접검증·직접검증, 서면조사 준비 서류): https://hny04094.github.io/yu-customs/guide-origin-verification.html
 
 ## 바로 쓰는 도구
 - 수입 요건 자가진단 (물품 종류별 대표 요건): https://hny04094.github.io/yu-customs/check.html#rq

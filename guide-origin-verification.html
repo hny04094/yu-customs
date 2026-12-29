@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google 애널리틱스 (G-6E7DW7782F) · 실제 홈페이지 주소에서만 작동합니다 -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  if (location.hostname === 'hny04094.github.io') {
+    var gs = document.createElement('script'); gs.async = true;
+    gs.src = 'https://www.googletagmanager.com/gtag/js?id=G-6E7DW7782F';
+    document.head.appendChild(gs);
+    gtag('js', new Date());
+    gtag('config', 'G-6E7DW7782F');
+    // 문의 버튼 클릭 집계: 전화, 카카오톡, 이메일
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
+      var h = a.getAttribute('href');
+      var t = h.indexOf('tel:') === 0 ? 'phone' : h.indexOf('pf.kakao.com') > -1 ? 'kakao' : h.indexOf('mailto:') === 0 ? 'email' : '';
+      if (t) gtag('event', 'contact_click', { method: t });
+      // 상담 버튼, 메뉴 클릭: 어느 페이지 어느 위치에서 눌렀는지
+      var sec = a.closest('section,header,footer,.kfab'); var pos = sec ? (sec.id || sec.className.split(' ').pop() || sec.tagName.toLowerCase()) : '';
+      if (/#contact$/.test(h)) gtag('event', 'cta_click', { from_page: location.pathname.split('/').pop() || 'index.html', position: pos });
+      else if (a.closest('#qgrid,#start,#who')) gtag('event', 'menu_click', { target: h, position: pos });
+    });
+    // 상담 신청서: 쓰기 시작
+    document.addEventListener('focusin', function (e) {
+      var f = e.target.closest && e.target.closest('form#f'); if (!f || f.dataset.started) return;
+      f.dataset.started = '1'; gtag('event', 'form_start', { form_lang: f.dataset.lang || 'ko' });
+    });
+  }
+</script>
+<title>FTA 원산지 검증 대응 · 서면조사 통지를 받았을 때 준비할 것 | 유한나 관세사</title>
+<meta name="description" content="FTA 원산지 검증은 수입국 세관이 원산지증명서가 맞는지 확인하는 절차로, 한국 관세청을 거치는 간접검증과 수입국이 수출자에게 직접 묻는 직접검증이 있습니다. 통지를 받았을 때 확인할 것과 준비 서류를 정리했습니다.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://hny04094.github.io/yu-customs/guide-origin-verification.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="유한나 관세사">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="FTA 원산지 검증 대응 · 서면조사 통지를 받았을 때 준비할 것 | 유한나 관세사">
+<meta property="og:description" content="FTA 원산지 검증은 수입국 세관이 원산지증명서가 맞는지 확인하는 절차로, 한국 관세청을 거치는 간접검증과 수입국이 수출자에게 직접 묻는 직접검증이 있습니다. 통지를 받았을 때 확인할 것과 준비 서류를 정리했습니다.">
+<meta property="og:url" content="https://hny04094.github.io/yu-customs/guide-origin-verification.html">
+<meta property="og:image" content="https://hny04094.github.io/yu-customs/img/og-guide-origin-verification.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- 네이버·구글 소유 확인 코드는 이 아래에 넣습니다 -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://hny04094.github.io/yu-customs/guide-origin-verification.html#article", "headline": "원산지 검증, 기한 안에 차분히", "description": "FTA 원산지 검증은 수입국 세관이 원산지증명서가 맞는지 확인하는 절차로, 한국 관세청을 거치는 간접검증과 수입국이 수출자에게 직접 묻는 직접검증이 있습니다. 통지를 받았을 때 확인할 것과 준비 서류를 정리했습니다.", "url": "https://hny04094.github.io/yu-customs/guide-origin-verification.html", "mainEntityOfPage": "https://hny04094.github.io/yu-customs/guide-origin-verification.html", "inLanguage": "ko-KR", "datePublished": "2026-12-29", "dateModified": "2026-12-29", "image": "https://hny04094.github.io/yu-customs/img/og-guide-origin-verification.jpg", "author": {"@type": "Person", "@id": "https://hny04094.github.io/yu-customs/#founder", "name": "유한나", "jobTitle": "관세사"}, "publisher": {"@id": "https://hny04094.github.io/yu-customs/#org"}, "isPartOf": {"@id": "https://hny04094.github.io/yu-customs/#website"}, "about": "FTA 원산지 검증 대응"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://hny04094.github.io/yu-customs/"}, {"@type": "ListItem", "position": 2, "name": "통관 안내", "item": "https://hny04094.github.io/yu-customs/guide.html"}, {"@type": "ListItem", "position": 3, "name": "FTA 원산지 검증 대응", "item": "https://hny04094.github.io/yu-customs/guide-origin-verification.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "간접검증과 직접검증은 무엇이 다른가요?", "acceptedAnswer": {"@type": "Answer", "text": "간접검증은 수입국 세관이 한국 관세청에 요청하고, 관세청이 수출자에게 자료를 받아 회신합니다. 직접검증은 수입국 세관이 수출자에게 직접 서면 질의를 보내거나 방문해 확인합니다. 협정마다 쓰는 방식이 다릅니다."}}, {"@type": "Question", "name": "회신 기한은 얼마나 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "협정과 검증 방식마다 다릅니다. 통지서에 적힌 기한을 기준으로 하고, 준비가 어렵다면 합당한 사유로 연장을 신청할 수 있습니다."}}, {"@type": "Question", "name": "원산지가 확인되면 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "수입자는 받은 협정관세를 그대로 유지합니다. 검증 자료는 다음 검증에도 쓰이므로 정리한 상태로 보관해 두세요."}}, {"@type": "Question", "name": "평소에 무엇을 준비해 두면 좋나요?", "acceptedAnswer": {"@type": "Answer", "text": "원산지 판정 내역과 공급사 원산지확인서를 품목별로 정리하고, 원산지 증빙서류를 5년간 보관합니다. 원재료나 공급사가 바뀔 때마다 원산지 판정을 다시 확인하면 검증이 와도 바로 대응할 수 있습니다."}}]}]}</script>
+<link rel="preload" as="image" href="img/d-fta-m.webp" media="(max-width:700px)" fetchpriority="high">
+<link rel="preload" as="image" href="img/d-fta.webp" media="(min-width:701px)" fetchpriority="high">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"></noscript>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-topic="FTA 원산지 검증 대응">
+<a class="skip" href="#main">본문 바로가기</a>
+<header>
+  <div class="in">
+    <a class="logo" href="index.html"><i></i>유한나 관세사</a>
+    <nav aria-label="주요 메뉴">
+      <a href="index.html#service">서비스</a>
+      <a href="pricing.html">비용</a>
+      <a href="refund.html">관세환급</a>
+      <a href="guide.html" aria-current="page">통관 안내</a>
+      <a href="faq.html">자주 묻는 질문</a>
+      <a href="about.html">대표 관세사</a>
+    </nav>
+    <a class="hlang" href="en.html" lang="en" aria-label="English and other languages">EN<span class="hlg"> · Global</span></a>
+    <a class="btn" href="index.html#contact">무료 상담 신청</a>
+  </div>
+</header>
+
+<section id="main" class="band dk dhero" style="--ph:url(img/d-fta.webp);--phm:url(img/d-fta-m.webp)">
+  <div class="in">
+    <p class="crumb"><a href="index.html">홈</a> › <a href="guide.html">통관 안내</a> › FTA 원산지 검증 대응</p>
+    <span class="tag">원산지 검증</span>
+    <h1>원산지 검증,<br>기한 안에 차분히</h1>
+    <p class="sub">수입국에서 원산지 검증 요청이 왔을 때 확인할 것과 준비할 서류, 대응 순서를 정리했습니다.</p>
+    <div class="cta"><a class="btn" href="index.html#contact">무료 상담 신청</a><a class="btn ghost" href="pricing.html">비용 안내 보기</a></div>
+  </div>
+</section>
+<div class="band tocband"><div class="in"><nav class="toc" aria-label="이 페이지 순서"><b>이 글의 순서</b><a href="#sum">핵심 답변</a><a href="#steps">진행 순서</a><a href="#fees">수수료</a><a href="#faq">자주 묻는 질문</a></nav></div></div>
+<section id="sum" class="band">
+  <div class="in">
+    <p class="kick num" data-en="SUMMARY">한눈에 보기</p>
+    <h2>FTA 원산지 검증은 어떻게 대응하나요?</h2>
+    <div class="dl" style="grid-template-columns:minmax(0,1fr)"><div><span><h3>핵심 답변</h3><p>FTA 원산지 검증은 수입국 세관이 수출 물품의 원산지증명서가 협정 요건에 맞는지 확인하는 절차입니다. 수입국이 한국 관세청에 요청하고 관세청이 수출자에게 자료를 받는 간접검증과, 수입국 세관이 수출자에게 직접 서면 질의나 방문조사를 하는 직접검증이 있습니다. 서면조사가 먼저이고, 회신 기한은 협정마다 다릅니다. 통지를 받으면 적용 협정, 대상 기간, 품목(HS코드), 요구 자료, 제출 기한부터 확인하고, 원재료 목록(BOM), 제조공정 설명, 원산지 판정 내역, 공급사 원산지확인서를 준비합니다. 기한 안에 준비가 어려우면 합당한 사유로 연장을 신청할 수 있습니다.</p></span></div></div>
+    <div class="dcols" style="margin-top:20px"><div class="dbox"><h3>먼저 확인할 것</h3><ul><li>적용 협정과 대상 기간</li><li>대상 품목과 HS코드</li><li>요구 자료 목록</li><li>제출 기한과 제출처</li></ul></div><div class="dbox" style="background:var(--orbg)"><h3>준비 서류</h3><ul><li>원재료 목록(BOM)</li><li>제조공정 설명</li><li>원산지 판정 내역</li><li>공급사 원산지확인서</li></ul><small>원재료나 공급사가 바뀐 적이 있다면 그 기간의 원산지 판정도 함께 확인합니다.</small></div></div>
+  </div>
+</section>
+<section id="steps" class="band alt">
+  <div class="in">
+    <p class="kick num" data-en="STEPS">대응 순서</p>
+    <h2>이 순서로 대응합니다</h2>
+    <ol class="dsteps"><li><div><h3>통지 내용 확인</h3><p>검증을 요청한 나라와 협정, 대상 수출 건과 기간, 요구 자료, 제출 기한을 정리합니다.</p></div></li><li><div><h3>자료 모으기</h3><p>대상 기간의 원산지증명서, 수출신고필증, BOM, 제조공정 설명, 공급사 원산지확인서를 모읍니다.</p></div></li><li><div><h3>원산지 다시 점검</h3><p>원산지결정기준을 충족했는지 다시 확인합니다. 원재료나 공급사가 바뀐 기간은 따로 점검합니다.</p></div></li><li><div><h3>답변서 제출</h3><p>질의서(Questionnaire)에 답하고 증빙을 붙여 기한 안에 제출합니다. 기한 안에 어렵다면 연장을 신청합니다.</p></div></li></ol>
+    
+  </div>
+</section>
+<section id="fees" class="band">
+  <div class="in">
+    <p class="kick num" data-en="FEES">수수료</p>
+    <h2>원산지 검증 대응 비용은 얼마인가요?</h2>
+    <div class="ptw"><table class="ptb pt3"><thead><tr><th>업무</th><th>수수료</th><th>기준</th></tr></thead><tbody><tr><th scope="row">원산지 판정 (최초 발급)</th><td data-l="수수료" class="pr">300,000원부터</td><td data-l="기준">품목·원재료 구성에 따라</td></tr><tr><th scope="row">자문 의견서</th><td data-l="수수료" class="pr">200,000원부터</td><td data-l="기준">쟁점 검토 의견서</td></tr><tr><th scope="row">원산지 검증 대응 대행</th><td data-l="수수료" class="pr">상담 후 안내</td><td data-l="기준">대상 건수와 요구 자료를 보고 안내</td></tr></tbody></table></div>
+    <p class="src">부가세 별도 · 2026년 12월 기준 · 관세·부가세 등 세금과 운송·검사기관 비용은 따로입니다. <a href="pricing.html#detail">전체 수수료 보기 →</a></p>
+  </div>
+</section>
+<section id="faq" class="band alt">
+  <div class="in">
+    <p class="kick num" data-en="FAQ">자주 묻는 질문</p>
+    <h2>원산지 검증, 이런 점을 많이 물어보십니다</h2>
+    <div class="faq"><details><summary>간접검증과 직접검증은 무엇이 다른가요?</summary><p>간접검증은 수입국 세관이 한국 관세청에 요청하고, 관세청이 수출자에게 자료를 받아 회신합니다. 직접검증은 수입국 세관이 수출자에게 직접 서면 질의를 보내거나 방문해 확인합니다. 협정마다 쓰는 방식이 다릅니다.</p></details><details><summary>회신 기한은 얼마나 되나요?</summary><p>협정과 검증 방식마다 다릅니다. 통지서에 적힌 기한을 기준으로 하고, 준비가 어렵다면 합당한 사유로 연장을 신청할 수 있습니다.</p></details><details><summary>원산지가 확인되면 어떻게 되나요?</summary><p>수입자는 받은 <a class="gl" href="glossary.html#t-협정관세">협정관세</a>를 그대로 유지합니다. 검증 자료는 다음 검증에도 쓰이므로 정리한 상태로 보관해 두세요.</p></details><details><summary>평소에 무엇을 준비해 두면 좋나요?</summary><p>원산지 판정 내역과 공급사 원산지확인서를 품목별로 정리하고, 원산지 증빙서류를 5년간 보관합니다. 원재료나 공급사가 바뀔 때마다 원산지 판정을 다시 확인하면 검증이 와도 바로 대응할 수 있습니다.</p></details></div>
+    <p class="src" style="margin-top:20px">근거: 「자유무역협정의 이행을 위한 관세법의 특례에 관한 법률」 제17조~제19조(원산지 조사) · 개별 사안은 품목과 거래 조건에 따라 달라질 수 있습니다.</p>
+    <p style="margin-top:28px;font-weight:600">함께 보면 좋은 업무</p>
+    <div class="related"><a href="guide-origin-certificate.html">원산지증명서 발급 방법</a><a href="guide-approved-exporter.html">인증수출자 관리</a><a href="fta.html">FTA·원산지</a><a href="guide-cosmetics-export.html">화장품 수출 통관</a></div>
+    <p style="margin-top:20px"><button type="button" class="rq-chip" data-share>이 글 공유하기</button></p>
+  </div>
+</section>
+<section class="band dk endcta">
+  <div class="in">
+    <h2>원산지 검증, 무료로 먼저 상담하세요</h2>
+    <p class="lead" style="margin-inline:auto">받으신 통지서와 대상 품목을 보내 주시면 관세사가 준비할 자료와 일정을 직접 정리해 드립니다.</p>
+    <div class="cta" style="justify-content:center"><a class="btn" href="index.html#contact">무료 상담 신청</a><a class="btn ghost" href="https://pf.kakao.com/_cinkX" target="_blank" rel="noopener">카카오톡으로 문의</a></div>
+  </div>
+</section>
+<footer class="band" style="padding-block:28px;background:var(--soft)">
+  <div class="in" style="display:block">
+    <p><b>유한나 관세사</b> · 우리 회사 통관 전담팀</p>
+    <p style="margin-top:4px">대표 관세사 유한나 (천안관세법인 소속) · 031-287-7457 (내선 203) · hny0409@cacustoms.co.kr</p>
+    <p style="margin-top:4px"><a href="https://pf.kakao.com/_cinkX" target="_blank" rel="noopener">카카오톡 상담</a> · <a href="https://www.youtube.com/@%EC%9C%A0%EA%B4%80%EC%84%B8%EC%82%ACTV" target="_blank" rel="noopener">유튜브 유관세사TV</a> · <a href="https://blog.naver.com/hnhn9449" target="_blank" rel="noopener">네이버 블로그</a></p>
+    <p style="margin-top:4px">작성·감수 <a href="about.html" rel="author">유한나 관세사</a> · 최종 업데이트 2026년 12월 29일</p>
+    <p class="langsw" style="margin-top:6px"><a href="index.html" lang="ko">한국어</a> · <a href="en.html" lang="en">English</a> · <a href="zh-cn.html" lang="zh-Hans">简体中文</a> · <a href="zh-tw.html" lang="zh-Hant">繁體中文</a> · <a href="ja.html" lang="ja">日本語</a></p>
+  </div>
+</footer>
+<a class="float kfab" id="fl" href="https://pf.kakao.com/_cinkX" target="_blank" rel="noopener"><svg class="ki" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.48 3 2 6.58 2 11c0 2.84 1.86 5.33 4.66 6.75l-.95 3.48c-.08.3.26.54.52.37l4.13-2.73c.54.07 1.08.13 1.64.13 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>문의하기</a>
+<script>(function(){var f=document.getElementById('fl');if(!f||!('IntersectionObserver' in window))return;var on=[];var io=new IntersectionObserver(function(es){es.forEach(function(e){var i=on.indexOf(e.target);if(e.isIntersecting&&i<0)on.push(e.target);if(!e.isIntersecting&&i>-1)on.splice(i,1)});f.classList.toggle('off',on.length>0)});[].forEach.call(document.querySelectorAll('#contact,.endcta,footer'),function(x){io.observe(x)})})();</script>
+<script src="tools.js" defer></script>
+<script src="tools.js" defer></script>
+</body>
+</html>

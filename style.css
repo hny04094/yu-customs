@@ -648,3 +648,11 @@ footer dd a,footer p a{display:inline-block;padding:4px 0}
 h1,h2{text-wrap:balance}
 .info li a+a{grid-column:2}
 .card-me .who{margin-top:16px;font-size:16px;line-height:1.75;color:var(--mute)}
+/* inq */
+.asknow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 28px;align-items:center;margin-top:28px;padding:22px 24px;border-radius:16px;background:var(--orbg)}
+.asknow p{margin:0;font-size:16px;line-height:1.7}.asknow b{display:block;font-size:18px;color:var(--ink)}
+.asknow>div{display:flex;flex-wrap:wrap;gap:8px}.asknow .btn{padding:0 18px}.btn small{font-size:.82em;font-weight:600;margin-left:4px}
+.feesum{margin-top:16px;max-width:44em;font-size:17px;line-height:1.75}
+@media(max-width:1180px){.asknow{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.asknow{padding:20px 18px}.asknow>div{display:grid;grid-template-columns:minmax(0,1fr)}}
+@media(max-width:380px){.float.kfab{right:4px;width:52px;height:52px}}

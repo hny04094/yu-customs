@@ -144,7 +144,7 @@
       <p class="lead">Send us your product, HS code (if known) and country of origin by email. A licensed customs broker will review it.</p>
       <a class="call" href="mailto:hny0409@cacustoms.co.kr?subject=Food%20export%20inquiry%20(en)"><small>Email</small><b style="font-size:clamp(18px,2.2vw,22px);overflow-wrap:anywhere">hny0409@cacustoms.co.kr</b></a>
       <a class="call" style="margin-top:10px" href="tel:+82312877457"><small>Phone</small><b>+82-31-287-7457 <span style="font-size:.7em;color:var(--mute)">(203)</span></b></a>
-      <a class="call kcall" style="margin-top:10px" href="https://pf.kakao.com/_cinkX" target="_blank" rel="noopener"><small>KakaoTalk</small><b lang="ko">유한나 관세사</b></a>
+      <a class="call kcall" style="margin-top:10px" href="https://pf.kakao.com/_cinkX/chat" target="_blank" rel="noopener"><small>KakaoTalk</small><b lang="ko">유한나 관세사</b></a>
       <p class="fnote" style="margin-top:14px">Hours · Weekdays 9:00–20:00 (Korea time)</p>
     </div>
     <form id="f" novalidate data-lang="en">
@@ -195,7 +195,7 @@ f.addEventListener('input',function(e){e.target.style.borderColor=''});})();
     <p class="langsw" style="margin-top:6px"><a href="tracking.html" lang="ko">한국어</a> · <a href="en-tracking.html" lang="en">English</a> · <a href="zh-cn-tracking.html" lang="zh-Hans">简体中文</a> · <a href="zh-tw-tracking.html" lang="zh-Hant">繁體中文</a> · <a href="ja-tracking.html" lang="ja">日本語</a></p>
   </div>
 </footer>
-<aside aria-label="Quick contact"><a class="float kfab" id="fl" href="https://pf.kakao.com/_cinkX" target="_blank" rel="noopener"><svg class="ki" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.48 3 2 6.58 2 11c0 2.84 1.86 5.33 4.66 6.75l-.95 3.48c-.08.3.26.54.52.37l4.13-2.73c.54.07 1.08.13 1.64.13 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>Contact us</a></aside>
+<aside aria-label="Quick contact"><a class="float kfab" id="fl" href="https://pf.kakao.com/_cinkX/chat" target="_blank" rel="noopener"><svg class="ki" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.48 3 2 6.58 2 11c0 2.84 1.86 5.33 4.66 6.75l-.95 3.48c-.08.3.26.54.52.37l4.13-2.73c.54.07 1.08.13 1.64.13 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>Contact us</a></aside>
 <script>(function(){var f=document.getElementById('fl');if(!f||!('IntersectionObserver' in window))return;var on=[];var io=new IntersectionObserver(function(es){es.forEach(function(e){var i=on.indexOf(e.target);if(e.isIntersecting&&i<0)on.push(e.target);if(!e.isIntersecting&&i>-1)on.splice(i,1)});f.classList.toggle('off',on.length>0)});[].forEach.call(document.querySelectorAll('#contact,.endcta,footer'),function(x){io.observe(x)})})();</script>
 <script src="tools.js" defer></script>
 <script>(function(){var UP='https://unipass.customs.go.kr/';var API='';
@@ -230,7 +230,7 @@ fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':
 new MutationObserver(function(){if(e.hidden||busy)return;busy=true;
 if(W3&&!retried){e.textContent='…';w3(function(ok){if(ok){e.hidden=true;var k=document.getElementById('ok');if(k)k.style.display='block';if(window.gtag)gtag('event','generate_lead',{method:'form_backup',language:L});busy=false;return}busy=false;e.hidden=true;e.hidden=false});return}var co=(f.querySelector('#co')||{}).value||'',nm=(f.querySelector('#nm')||f.querySelector('#cn')||{}).value||'';
 var href='mailto:'+M+'?subject='+encodeURIComponent(t[4]+(co||nm||''))+'&body='+encodeURIComponent(body());
-var Q='"',H='hr'+'ef=';e.innerHTML=t[0]+'<span style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px"><a class="btn" '+H+Q+href+Q+'>'+t[1]+'</a><a class="btn ghost" href="https://pf.kakao.com/_cinkX" target="_blank" rel="noopener">'+t[2]+'</a><a class="btn ghost" href="tel:+82312877457">'+t[3]+'</a></span>';
+var Q='"',H='hr'+'ef=';e.innerHTML=t[0]+'<span style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px"><a class="btn" '+H+Q+href+Q+'>'+t[1]+'</a><a class="btn ghost" href="https://pf.kakao.com/_cinkX/chat" target="_blank" rel="noopener">'+t[2]+'</a><a class="btn ghost" href="tel:+82312877457">'+t[3]+'</a></span>';
 if(window.gtag)gtag('event','form_fail',{language:L});setTimeout(function(){busy=false},50)}).observe(e,{attributes:true,attributeFilter:['hidden']})})();</script>
 <script src="protect.js" defer></script>
 </body>

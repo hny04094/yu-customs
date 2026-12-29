@@ -9,3 +9,6 @@ if(location.hostname==='hny04094.github.io'&&window.top!==window.self){
     document.body.replaceChildren(a);
   });
 }
+/* anchor */(function(){if(location.hash.length<2)return;var m=false,e;['wheel','touchstart','keydown','mousedown'].forEach(function(v){addEventListener(v,function(){m=true},{passive:true,once:true})});
+function go(){if(m)return;try{e=document.getElementById(decodeURIComponent(location.hash.slice(1)))}catch(x){}if(!e)return;var g=parseFloat(getComputedStyle(e).scrollMarginTop)+parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop)||0;if(Math.abs(e.getBoundingClientRect().top-g)>24)e.scrollIntoView({behavior:'instant',block:'start'})}
+function run(){go();setTimeout(go,400);setTimeout(go,1200)}if(document.readyState==='complete')run();else addEventListener('load',run);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(go)})();

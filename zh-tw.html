@@ -194,7 +194,11 @@ ja:['ただいま送信できません。入力内容はそのまま残ってい
 var t=T[L]||T[L.split('-')[0]]||(L.indexOf('zh')==0?T['zh-hans']:T.en);
 function lab(x){var l=x.id&&f.querySelector('label[for="'+x.id+'"]');l=l||x.closest('label');return l?l.textContent.replace(/\s+/g,' ').trim():(x.placeholder||x.name||x.id)}
 function body(){var out=[];[].forEach.call(f.querySelectorAll('input,textarea,select'),function(x){if(x.id==='hp'||x.type==='hidden'||x.type==='submit')return;if(x.type==='checkbox'||x.type==='radio'){if(x.checked&&x.id!=='ag'&&x.id!=='mk')out.push('- '+lab(x));return}if(x.value&&x.value.trim())out.push(lab(x)+': '+x.value.trim())});return out.join('\n').slice(0,1500)}
-var busy=false;new MutationObserver(function(){if(e.hidden||busy)return;busy=true;var co=(f.querySelector('#co')||{}).value||'',nm=(f.querySelector('#nm')||f.querySelector('#cn')||{}).value||'';
+var W3='',busy=false,retried=false;
+function w3(cb){if(!W3||retried)return cb(false);retried=true;var fd={access_key:W3,subject:t[4]+(((f.querySelector('#co')||{}).value)||((f.querySelector('#nm')||f.querySelector('#cn')||{}).value)||''),from_name:'유한나 관세사 홈페이지',message:body(),page:location.pathname};var em=f.querySelector('input[type=email]');if(em&&em.value)fd.replyto=em.value;
+fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(fd)}).then(function(r){return r.json()}).then(function(j){cb(!!(j&&j.success))}).catch(function(){cb(false)})}
+new MutationObserver(function(){if(e.hidden||busy)return;busy=true;
+if(W3&&!retried){e.textContent='…';w3(function(ok){if(ok){e.hidden=true;var k=document.getElementById('ok');if(k)k.style.display='block';if(window.gtag)gtag('event','generate_lead',{method:'form_backup',language:L});busy=false;return}busy=false;e.hidden=true;e.hidden=false});return}var co=(f.querySelector('#co')||{}).value||'',nm=(f.querySelector('#nm')||f.querySelector('#cn')||{}).value||'';
 var href='mailto:'+M+'?subject='+encodeURIComponent(t[4]+(co||nm||''))+'&body='+encodeURIComponent(body());
 var Q='"',H='hr'+'ef=';e.innerHTML=t[0]+'<span style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px"><a class="btn" '+H+Q+href+Q+'>'+t[1]+'</a><a class="btn ghost" href="https://pf.kakao.com/_cinkX" target="_blank" rel="noopener">'+t[2]+'</a><a class="btn ghost" href="tel:+82312877457">'+t[3]+'</a></span>';
 if(window.gtag)gtag('event','form_fail',{language:L});setTimeout(function(){busy=false},50)}).observe(e,{attributes:true,attributeFilter:['hidden']})})();</script>

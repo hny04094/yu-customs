@@ -59,6 +59,7 @@
     <a class="btn" href="/yu-customs/index.html#contact">무료 상담 신청</a>
   </div>
 </header>
+<main>
 
 <section id="main" class="band" style="min-height:60vh">
   <div class="in">
@@ -69,6 +70,7 @@
     <div class="cta" style="margin-top:32px"><a class="btn" href="/yu-customs/#contact">무료 상담 신청</a><a class="btn ghost" href="/yu-customs/pricing.html">비용 안내 보기</a></div>
   </div>
 </section>
+</main>
 <footer class="band" style="padding-block:28px;background:var(--soft)">
   <div class="in" style="display:block">
     <p><b>유한나 관세사</b> · 우리 회사 통관 전담팀</p>
@@ -79,7 +81,8 @@
     <p class="langsw" style="margin-top:6px"><a href="/yu-customs/index.html" lang="ko">한국어</a> · <a href="/yu-customs/en.html" lang="en">English</a> · <a href="/yu-customs/zh-cn.html" lang="zh-Hans">简体中文</a> · <a href="/yu-customs/zh-tw.html" lang="zh-Hant">繁體中文</a> · <a href="/yu-customs/ja.html" lang="ja">日本語</a></p>
   </div>
 </footer>
-<a class="float kfab" id="fl" href="https://pf.kakao.com/_cinkX" target="_blank" rel="noopener"><svg class="ki" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.48 3 2 6.58 2 11c0 2.84 1.86 5.33 4.66 6.75l-.95 3.48c-.08.3.26.54.52.37l4.13-2.73c.54.07 1.08.13 1.64.13 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>문의하기</a>
+<aside aria-label="빠른 문의"><a class="float kfab" id="fl" href="https://pf.kakao.com/_cinkX" target="_blank" rel="noopener"><svg class="ki" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.48 3 2 6.58 2 11c0 2.84 1.86 5.33 4.66 6.75l-.95 3.48c-.08.3.26.54.52.37l4.13-2.73c.54.07 1.08.13 1.64.13 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>문의하기</a></aside>
 <script>(function(){var f=document.getElementById('fl');if(!f||!('IntersectionObserver' in window))return;var on=[];var io=new IntersectionObserver(function(es){es.forEach(function(e){var i=on.indexOf(e.target);if(e.isIntersecting&&i<0)on.push(e.target);if(!e.isIntersecting&&i>-1)on.splice(i,1)});f.classList.toggle('off',on.length>0)});[].forEach.call(document.querySelectorAll('#contact,.endcta,footer'),function(x){io.observe(x)})})();</script>
+<script>/* ux: 메뉴 끝 표시 */(function(){var n=document.querySelector('header nav');if(!n)return;function u(){n.classList.toggle('end',n.scrollLeft+n.clientWidth>=n.scrollWidth-4)}n.addEventListener('scroll',u,{passive:true});window.addEventListener('resize',u);u()})();</script>
 </body>
 </html>

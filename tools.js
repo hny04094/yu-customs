@@ -85,3 +85,6 @@
   }
 
 })();
+
+/* ux: 메뉴 끝 표시 */
+(function(){var n=document.querySelector('header nav');if(!n)return;function u(){n.classList.toggle('end',n.scrollLeft+n.clientWidth>=n.scrollWidth-4)}n.addEventListener('scroll',u,{passive:true});window.addEventListener('resize',u);u();var c=n.querySelector('[aria-current="page"]');if(c&&c.scrollIntoView&&n.scrollWidth>n.clientWidth){n.scrollLeft=c.offsetLeft-16;u()}})();

@@ -42,6 +42,8 @@
 - 韓国コスメの輸入 (日本語: 輸入国別の原産地証明書、中国・日本・オーストラリア・EU、料金): https://hny04094.github.io/yu-customs/ja-kbeauty.html
 
 
+
+
 - 외국어 안내 (해외 수출기업·외국인 고객용): English https://hny04094.github.io/yu-customs/en.html · 简体中文 https://hny04094.github.io/yu-customs/zh-cn.html · 繁體中文 https://hny04094.github.io/yu-customs/zh-tw.html · 日本語 https://hny04094.github.io/yu-customs/ja.html
 
 이 문서는 홈페이지 각 페이지의 핵심 답변, 자주 묻는 질문, 수수료를 한곳에 모은 전체 본문입니다. 수수료는 부가세 별도이며 2026년 12월 기준입니다. 개별 사안은 품목과 거래 조건에 따라 달라질 수 있습니다.

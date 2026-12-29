@@ -155,21 +155,32 @@
 </section>
 <script>(function(){
 var UP='https://unipass.customs.go.kr/';
-var API=window.YU_TRACK_API||'';var LK='<a target="_blank" rel="noopener" style="text-decoration:underline" href='+'"'+UP+'"'+'>';
+var API='';
+var LK='<a target="_blank" rel="noopener" style="text-decoration:underline" href='+'"'+UP+'"'+'>';
 function clean(v){return (v||'').toUpperCase().replace(/[\s-]/g,'')}
-function esc(t){return String(t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-function copy(t){try{if(navigator.clipboard)return navigator.clipboard.writeText(t)}catch(e){}return Promise.reject()}
-function guide(out,no,menu,extra){out.hidden=false;out.innerHTML='<b>'+esc(no)+'</b> 번호로 UNI-PASS 조회 화면을 새 창으로 열었습니다.<ol><li>UNI-PASS 메인 화면에서 <b>'+menu+'</b> 조회를 찾습니다.</li>'+(extra||'')+'<li>번호 칸에 붙여넣기(Ctrl+V, 휴대폰은 길게 눌러 붙여넣기)하고 조회합니다.</li></ol><p style="margin-top:8px">'+LK+'새 창이 안 열렸다면 여기를 누르세요 →</a></p>'}
+function esc(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function copy(t){try{if(navigator.clipboard)navigator.clipboard.writeText(t).catch(function(){})}catch(e){}}
+function guide(out,no,menu,extra){out.hidden=false;out.innerHTML='<p style="margin-bottom:6px;color:var(--mute);font-size:14px">번호를 복사해 두었습니다.</p><b>'+esc(no)+'</b> 번호로 UNI-PASS 조회 화면을 새 창으로 열었습니다.<ol><li>UNI-PASS 메인 화면에서 <b>'+menu+'</b> 조회를 찾습니다.</li>'+(extra||'')+'<li>번호 칸에 붙여넣기(Ctrl+V, 휴대폰은 길게 눌러 붙여넣기)하고 조회합니다.</li></ol><p style="margin-top:8px">'+LK+'새 창이 안 열렸다면 여기를 누르세요 →</a></p>'}
+function linkout(out,no,form){copy(no);out.hidden=false;out.innerHTML='<p>'+LK+'UNI-PASS에서 직접 조회하기 →</a></p><p style="margin-top:6px;color:var(--mute);font-size:14px">번호 '+esc(no)+'를 복사해 두었습니다. UNI-PASS 메인 화면의 <b>화물진행정보</b>에 붙여넣으세요.</p>'}
+function row(k,v){return v?'<li><span style="color:var(--mute)">'+k+'</span> '+esc(v)+'</li>':''}
+function show(out,j,form,no){
+ if(j.multiple){out.innerHTML='<b>같은 번호의 화물이 '+j.multiple.length+'건 있습니다.</b> 조회할 화물을 고르세요.<div class="related" style="margin-top:10px">'+j.multiple.map(function(m){return '<a href="#lookup" data-cargo="'+esc(m.cargo)+'">'+esc((m.arrival||'')+' '+(m.port||'')+' · '+(m.hbl||m.mbl||m.cargo))+'</a>'}).join('')+'</div>';
+  [].forEach.call(out.querySelectorAll('[data-cargo]'),function(a){a.addEventListener('click',function(e){e.preventDefault();live(out,{type:'cargo',no:a.dataset.cargo},form,a.dataset.cargo)})});return}
+ out.innerHTML='<p style="font-size:13px;color:var(--mute)">관세청 UNI-PASS 조회 결과'+(j.updated?' · 최근 처리 '+esc(j.updated):'')+'</p><p style="font-size:18px;font-weight:700;margin-top:4px">'+esc(j.status||'진행 정보')+'</p><ul style="list-style:none;padding:0;margin:8px 0 0;display:grid;gap:2px">'+row('품명',j.product)+row('입항',[j.arrival,j.port].filter(Boolean).join(' · '))+row('포장',j.packages)+row('중량',j.weight)+row('화물관리번호',j.cargo)+'</ul>'+
+ (j.steps&&j.steps.length?'<ol style="margin-top:12px">'+j.steps.map(function(s){return '<li><b>'+esc(s.name)+'</b><br><span style="color:var(--mute);font-size:14px">'+esc(s.time)+(s.place?' · '+esc(s.place):'')+'</span></li>'}).join('')+'</ol>':'')+
+ '<p style="margin-top:10px;font-size:14px">진행이 멈춰 있다면 <a href="index.html#contact" style="text-decoration:underline">관세사에게 바로 물어보세요 →</a></p>'}
+function live(out,q,form,no){out.hidden=false;out.textContent='조회 중입니다…';
+ fetch(API+'?'+new URLSearchParams(q)).then(function(r){return r.json()}).then(function(j){
+  if(j&&j.ok){show(out,j,form,no);return}
+  if(j&&j.reason==='notfound'){out.innerHTML='<span class="err">조회 결과가 없습니다.</span> 아직 입항 전이거나, 번호 종류·연도가 다를 수 있습니다. 하이픈과 공백 없이 다시 넣어 보세요.<p style="margin-top:8px">'+LK+'UNI-PASS에서 직접 조회하기 →</a></p>';return}
+  linkout(out,no,form)}).catch(function(){linkout(out,no,form)})}
 function run(form,out,type){form.addEventListener('submit',function(e){e.preventDefault();var inp=form.querySelector('input[name=no]');var no=clean(inp.value);inp.value=no;
-if(!/^[A-Z0-9]{4,35}$/.test(no)){out.hidden=false;out.innerHTML='<span class="err">번호를 확인해 주세요.</span> 영문과 숫자만 4~35자로 넣어 주세요.';inp.focus();return}
-if(window.gtag)gtag('event','track_lookup',{kind:type});
-if(API){out.hidden=false;out.textContent='조회 중입니다…';var q=type==='post'?{type:'post',no:no}:{type:form.kind.value,no:no,year:form.year.value};
-fetch(API+'?'+new URLSearchParams(q)).then(function(r){return r.json()}).then(function(j){if(!j||!j.steps||!j.steps.length)throw 0;out.innerHTML='<b>'+esc(j.status||'진행 정보')+'</b><ol>'+j.steps.map(function(s){return '<li>'+esc(s.time||'')+' · '+esc(s.name||'')+(s.place?' · '+esc(s.place):'')+'</li>'}).join('')+'</ol>'}).catch(function(){out.innerHTML='<span class="err">조회 결과가 없습니다.</span> 번호와 연도를 확인하거나 '+LK+'UNI-PASS에서 직접 조회</a>해 보세요.'});return}
-var w=window.open(UP,'_blank','noopener');
-copy(no).then(function(){},function(){});
-if(type==='post')guide(out,no,'우편물 통관');
-else{var k=form.kind.value;guide(out,no,'화물진행정보',k==='cargo'?'<li><b>화물관리번호</b> 조회를 고릅니다.</li>':'<li><b>'+(k==='mbl'?'M B/L':'H B/L')+'</b>과 연도 <b>'+form.year.value+'</b>을 고릅니다.</li>')}
-out.insertAdjacentHTML('afterbegin','<p style="margin-bottom:6px;color:var(--mute);font-size:14px">번호를 복사해 두었습니다.</p>')})}
+ if(!/^[A-Z0-9]{4,35}$/.test(no)){out.hidden=false;out.innerHTML='<span class="err">번호를 확인해 주세요.</span> 영문과 숫자만 4~35자로 넣어 주세요.';inp.focus();return}
+ if(window.gtag)gtag('event','track_lookup',{kind:type,mode:(API&&type!=='post')?'live':'link'});
+ if(API&&type!=='post'){live(out,{type:form.kind.value,no:no,year:form.year.value},form,no);return}
+ window.open(UP,'_blank','noopener');copy(no);
+ if(type==='post')guide(out,no,'우편물 통관');
+ else{var k=form.kind.value;guide(out,no,'화물진행정보',k==='cargo'?'<li><b>화물관리번호</b> 조회를 고릅니다.</li>':'<li><b>'+(k==='mbl'?'M B/L':'H B/L')+'</b>과 연도 <b>'+form.year.value+'</b>을 고릅니다.</li>')}})}
 var a=document.getElementById('tf-bl'),b=document.getElementById('tf-post');
 if(a)run(a,document.getElementById('to-bl'),'bl');if(b)run(b,document.getElementById('to-post'),'post');
 })();</script>

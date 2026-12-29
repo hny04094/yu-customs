@@ -31,9 +31,13 @@
 
 
 - Exporting food to Korea (English: facility registration 7 days before import, Korean labels, MFDS import declaration, fees): https://hny04094.github.io/yu-customs/en-food.html
+- Importing Korean cosmetics (English: certificate of origin by destination, China/Japan/Australia/EU, fees): https://hny04094.github.io/yu-customs/en-kbeauty.html
 - 出口食品到韓國 (繁體中文: 進口申報7日前登錄國外製造廠、韓文標示、MFDS食品進口申報、費用): https://hny04094.github.io/yu-customs/zh-tw-food.html
+- 進口韓國化妝品 (繁體中文: 依進口地區分的原產地證明、台灣/香港一般原產地證明、費用): https://hny04094.github.io/yu-customs/zh-tw-kbeauty.html
 - 向韩国出口食品 (简体中文: 进口申报7日前注册境外生产企业、韩文标签、MFDS食品进口申报、费用): https://hny04094.github.io/yu-customs/zh-cn-food.html
+- 进口韩国化妆品 (简体中文: 按进口国区分的原产地证书、中国/日本/澳大利亚/欧盟、费用): https://hny04094.github.io/yu-customs/zh-cn-kbeauty.html
 - 韓国への食品輸出 (日本語: 製造施設の登録は輸入申告の7日前まで、韓国語表示、MFDS食品輸入申告、料金): https://hny04094.github.io/yu-customs/ja-food.html
+- 韓国コスメの輸入 (日本語: 輸入国別の原産地証明書、中国・日本・オーストラリア・EU、料金): https://hny04094.github.io/yu-customs/ja-kbeauty.html
 
 - 외국어 안내 (해외 수출기업·외국인 고객용): English https://hny04094.github.io/yu-customs/en.html · 简体中文 https://hny04094.github.io/yu-customs/zh-cn.html · 繁體中文 https://hny04094.github.io/yu-customs/zh-tw.html · 日本語 https://hny04094.github.io/yu-customs/ja.html
 

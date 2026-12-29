@@ -55,6 +55,8 @@
 
 
 
+
+
 - 외국어 안내 (해외 수출기업·외국인 고객용): English https://hny04094.github.io/yu-customs/en.html · 简体中文 https://hny04094.github.io/yu-customs/zh-cn.html · 繁體中文 https://hny04094.github.io/yu-customs/zh-tw.html · 日本語 https://hny04094.github.io/yu-customs/ja.html
 
 ## 업무 안내
@@ -93,7 +95,7 @@
 - 인코텀즈와 과세가격 (FOB·CIF 계약별 관세 계산): https://hny04094.github.io/yu-customs/guide-incoterms-value.html
 
 ## 자주 묻는 질문
-- 관세·통관 자주 묻는 질문 168개 모음: https://hny04094.github.io/yu-customs/faq.html
+- 관세·통관 자주 묻는 질문 173개 모음: https://hny04094.github.io/yu-customs/faq.html
 - 관세 용어 사전 (38개, 과세가격·HS코드·B/L·협정관세·간이정액환급 등): https://hny04094.github.io/yu-customs/glossary.html
 - 원산지 표시 방법 (대외무역법 표시 대상·기준): https://hny04094.github.io/yu-customs/guide-origin-marking.html
 - 세금을 잘못 냈을 때 (보정 6개월·경정청구 5년): https://hny04094.github.io/yu-customs/guide-tax-correction.html
@@ -120,6 +122,7 @@
 - 관세·부가세 납부 방법 (수입신고 수리일부터 15일 이내, 수리 전 납부, 세관장 발급 수입세금계산서와 매입세액 공제): https://hny04094.github.io/yu-customs/guide-tax-payment.html
 - 커피 원두 수입 (생두는 식물검역+식약처 수입신고, 볶은 원두는 식약처 수입신고와 해외제조업소 등록): https://hny04094.github.io/yu-customs/guide-coffee-import.html
 - 통관 진행 상태 뜻 (입항→하선·하기신고→반입신고→수입신고→수입신고수리→반출신고): https://hny04094.github.io/yu-customs/guide-cargo-status.html
+- 특송 수입 통관 (개인 자가사용 소액은 목록통관, 판매용은 목록통관 대상이 아니어서 수입신고): https://hny04094.github.io/yu-customs/guide-express-import.html
 
 ## 바로 쓰는 도구
 - 화물추적 (B/L·화물관리번호·국제우편 번호로 관세청 UNI-PASS 통관 진행 조회, 진행 단계 읽는 법): https://hny04094.github.io/yu-customs/tracking.html

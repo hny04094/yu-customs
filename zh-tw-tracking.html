@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google 애널리틱스 (G-6E7DW7782F) · 실제 홈페이지 주소에서만 작동합니다 -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  try{if(/[?&]me=1/.test(location.search))localStorage.setItem('yu_me','1');if(/[?&]me=0/.test(location.search))localStorage.removeItem('yu_me')}catch(e){}
+  var yuMe=false;try{yuMe=localStorage.getItem('yu_me')==='1'}catch(e){}
+  if (location.hostname === 'hny04094.github.io' && !yuMe) {
+    var gs = document.createElement('script'); gs.async = true;
+    gs.src = 'https://www.googletagmanager.com/gtag/js?id=G-6E7DW7782F';
+    document.head.appendChild(gs);
+    gtag('js', new Date());
+    gtag('config', 'G-6E7DW7782F');
+    // 문의 버튼 클릭 집계: 전화, 카카오톡, 이메일
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
+      var h = a.getAttribute('href');
+      var t = h.indexOf('tel:') === 0 ? 'phone' : h.indexOf('pf.kakao.com') > -1 ? 'kakao' : h.indexOf('mailto:') === 0 ? 'email' : '';
+      if (t) gtag('event', 'contact_click', { method: t });
+      // 상담 버튼, 메뉴 클릭: 어느 페이지 어느 위치에서 눌렀는지
+      var sec = a.closest('section,header,footer,.kfab'); var pos = sec ? (sec.id || sec.className.split(' ').pop() || sec.tagName.toLowerCase()) : '';
+      if (/#contact$/.test(h)) gtag('event', 'cta_click', { from_page: location.pathname.split('/').pop() || 'index.html', position: pos });
+      else if (a.closest('#qgrid,#start,#who')) gtag('event', 'menu_click', { target: h, position: pos });
+    });
+    // 상담 신청서: 쓰기 시작
+    document.addEventListener('focusin', function (e) {
+      var f = e.target.closest && e.target.closest('form#f'); if (!f || f.dataset.started) return;
+      f.dataset.started = '1'; gtag('event', 'form_start', { form_lang: f.dataset.lang || 'ko' });
+    });
+  }
+</script>
+<title>查詢韓國通關進度（UNI-PASS） | 柳韓娜 關稅士</title>
+<meta name="description" content="用提單號、貨物管理號或國際郵件號查詢貨物在韓國的通關進度，並了解UNI-PASS各個狀態的意思。">
+<link rel="alternate" hreflang="ko" href="https://hny04094.github.io/yu-customs/tracking.html">
+<link rel="alternate" hreflang="en" href="https://hny04094.github.io/yu-customs/en-tracking.html">
+<link rel="alternate" hreflang="zh-CN" href="https://hny04094.github.io/yu-customs/zh-cn-tracking.html">
+<link rel="alternate" hreflang="zh-TW" href="https://hny04094.github.io/yu-customs/zh-tw-tracking.html">
+<link rel="alternate" hreflang="ja" href="https://hny04094.github.io/yu-customs/ja-tracking.html">
+<link rel="alternate" hreflang="x-default" href="https://hny04094.github.io/yu-customs/en-tracking.html">
+<link rel="canonical" href="https://hny04094.github.io/yu-customs/zh-tw-tracking.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="查詢韓國通關進度（UNI-PASS） | 柳韓娜 關稅士">
+<meta property="og:description" content="用提單號、貨物管理號或國際郵件號查詢貨物在韓國的通關進度，並了解UNI-PASS各個狀態的意思。">
+<meta property="og:url" content="https://hny04094.github.io/yu-customs/zh-tw-tracking.html">
+<meta property="og:image" content="https://hny04094.github.io/yu-customs/og.png">
+<meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="img/d-import-m.webp" media="(max-width:700px)" fetchpriority="high">
+<link rel="preload" as="image" href="img/d-import.webp" media="(min-width:701px)" fetchpriority="high">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"></noscript>
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://hny04094.github.io/yu-customs/zh-tw-tracking.html#page", "url": "https://hny04094.github.io/yu-customs/zh-tw-tracking.html", "name": "查詢韓國通關進度（UNI-PASS） | 柳韓娜 關稅士", "description": "用提單號、貨物管理號或國際郵件號查詢貨物在韓國的通關進度，並了解UNI-PASS各個狀態的意思。", "inLanguage": "zh-Hant", "about": {"@id": "https://hny04094.github.io/yu-customs/#org"}, "author": {"@id": "https://hny04094.github.io/yu-customs/#founder"}, "dateModified": "2026-12-29"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首頁", "item": "https://hny04094.github.io/yu-customs/zh-tw.html"}, {"@type": "ListItem", "position": 2, "name": "貨物追蹤", "item": "https://hny04094.github.io/yu-customs/zh-tw-tracking.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "提單號在哪裡？", "acceptedAnswer": {"@type": "Answer", "text": "在運送人或貨代簽發的海運提單或空運提單上。House B/L由貨代簽發，Master B/L由船公司或航空公司簽發。"}}, {"@type": "Question", "name": "Master B/L和House B/L有什麼不同？", "acceptedAnswer": {"@type": "Answer", "text": "Master B/L由運送人簽發給貨代，House B/L由貨代簽發給出貨人。大多數出貨人用House B/L查詢。"}}, {"@type": "Question", "name": "為什麼查不到結果？", "acceptedAnswer": {"@type": "Answer", "text": "貨物可能尚未到達，或提單類型、年份不同。請去掉連字號和空格後輸入，並確認提單年份。"}}, {"@type": "Question", "name": "「進口申報受理」是什麼意思？", "acceptedAnswer": {"@type": "Answer", "text": "表示韓國海關已受理進口申報，通關完成。貨物出倉後即離開保稅倉庫。"}}, {"@type": "Question", "name": "通關好像卡住了，怎麼辦？", "acceptedAnswer": {"@type": "Answer", "text": "可能海關要求補充文件或查驗，或者食品、化妝品、KC等要求尚未完成。請把提單號和看到的狀態傳給我們，由關稅士為您確認。"}}]}]}</script>
+<style>
+.trk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:28px}
+.tcard{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:24px}
+.tcard h3{font-size:19px}.tcard .hint{font-size:14px;color:var(--mute);margin-top:10px}
+.tf{display:grid;gap:10px;margin-top:16px}.tf label{font-size:14px;font-weight:600}
+.trow{display:flex;gap:8px}.trow input{flex:1;min-width:0}
+.tf input,.tf select{font:inherit;font-size:16px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);min-height:48px}
+.tf .btn{min-height:48px;white-space:nowrap}.tsel{display:flex;gap:8px}.tsel select{flex:1;min-width:0}.tsel select+select{flex:0 0 112px}
+.tout{margin-top:14px;padding:14px 16px;border-radius:12px;background:var(--soft);font-size:15px}.tout[hidden]{display:none}
+.tout ol{margin:8px 0 0 18px;padding:0}.tout li{margin:4px 0}.tout .err{color:#B3261E;font-weight:600}
+.tsrc{margin-top:16px;font-size:13px;color:var(--mute)}
+.tl2{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-top:24px;counter-reset:s}
+.tl2 div{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:16px;position:relative}
+.tl2 div::before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#2FBF9C;color:#0F1211;font-weight:700;font-size:14px}
+.tl2 h3{font-size:16px;margin-top:10px}.tl2 p{font-size:14px;color:var(--mute);margin-top:4px}
+@media(max-width:900px){.trk{grid-template-columns:minmax(0,1fr)}.tl2{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header>
+  <div class="in">
+    <a class="logo" href="zh-tw.html"><i></i>柳韓娜 關稅士</a>
+    <nav aria-label="menu"><a href="zh-tw.html">首頁</a><a href="#lookup">查詢</a><a href="#steps">狀態</a><a href="#faq">常見問題</a><a href="zh-tw-food.html">食品</a><a href="zh-tw-kbeauty.html">化妝品</a></nav>
+    <a class="btn" href="#contact">聯絡我們</a>
+  </div>
+</header>
+<main>
+  <section id="main" class="band dk dhero" style="--ph:url(img/d-import.webp);--phm:url(img/d-import-m.webp)">
+    <div class="in">
+      <span class="tag">貨物追蹤 · 韓國關稅廳 UNI-PASS</span>
+      <h1>您的貨物<br>在韓國海關到哪一步了？</h1>
+      <p class="sub">用提單號（B/L）、貨物管理號或國際郵件號，查詢到達韓國的貨物通關進度。</p>
+      <div class="cta"><a class="btn" href="#lookup">立即查詢</a><a class="btn ghost" href="#contact">諮詢關稅士</a></div>
+    </div>
+  </section>
+  <section id="lookup" class="band">
+    <div class="in" style="display:block">
+      <p class="kick num" data-en="TRACK">查詢</p>
+      <h2>請輸入單號</h2>
+      <div class="trk">
+        <div class="tcard">
+          <h3>進口貨物（海運·空運）</h3>
+          <form id="tf-bl" class="tf" novalidate>
+            <label for="t-kind">單號類型</label>
+            <div class="tsel"><select id="t-kind" name="kind"><option value="hbl">House B/L</option><option value="mbl">Master B/L</option><option value="cargo">貨物管理號</option></select><select id="t-year" name="year" aria-label="提單年份"><option value="2026">2026</option><option value="2025">2025</option></select></div>
+            <label for="t-bl">單號</label>
+            <div class="trow"><input id="t-bl" name="no" inputmode="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="例：ABCD1234567890" required><button class="btn" type="submit">查詢</button></div>
+          </form>
+          <p class="hint">快遞（DHL·FedEx·UPS）通常用運單號查詢。連字號和空格會自動去除。</p>
+          <div id="to-bl" class="tout" role="status" aria-live="polite" hidden></div>
+        </div>
+        <div class="tcard">
+          <h3>國際郵件（EMS·包裹）</h3>
+          <form id="tf-post" class="tf" novalidate>
+            <label for="t-post">郵件號</label>
+            <div class="trow"><input id="t-post" name="no" inputmode="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="EE123456789KR" required><button class="btn" type="submit">查詢</button></div>
+          </form>
+          <p class="hint">郵件號通常為2個英文字母、9位數字、2個英文字母。</p>
+          <div id="to-post" class="tout" role="status" aria-live="polite" hidden></div>
+        </div>
+      </div>
+      <p class="tsrc">資料來源：韓國關稅廳 UNI-PASS 貨物通關進度資訊。本網站不保存您輸入的單號。</p>
+    </div>
+  </section>
+  <section id="steps" class="band alt">
+    <div class="in" style="display:block">
+      <p class="kick num" data-en="STEPS">狀態</p>
+      <h2>各個狀態的意思</h2>
+      <div class="tl2"><div><h3>進港·艙單</h3><p>船舶或飛機到達，運送人提交艙單，並分配貨物管理號。</p></div><div><h3>卸貨</h3><p>貨物卸下並移至指定的保稅區域。</p></div><div><h3>進倉</h3><p>貨物進入保稅倉庫，通常之後進行進口申報。</p></div><div><h3>進口申報</h3><p>關稅士進行進口申報。海關可能要求補充文件或查驗。</p></div><div><h3>申報受理</h3><p>海關受理申報，繳納關稅和加值稅，通關完成。</p></div><div><h3>出倉</h3><p>貨物離開保稅倉庫，開始配送。</p></div></div>
+      <p style="margin-top:20px">要出口食品或化妝品到韓國？請參閱<a href="zh-tw-food.html" style="text-decoration:underline">出口食品到韓國</a>和<a href="zh-tw-kbeauty.html" style="text-decoration:underline">韓國化妝品出口</a>。</p>
+    </div>
+  </section>
+  <section id="faq" class="band">
+    <div class="in" style="display:block">
+      <p class="kick num" data-en="FAQ">常見問題</p>
+      <h2>查詢相關問題</h2>
+      <div class="faq"><details><summary>提單號在哪裡？</summary><p>在運送人或貨代簽發的海運提單或空運提單上。House B/L由貨代簽發，Master B/L由船公司或航空公司簽發。</p></details><details><summary>Master B/L和House B/L有什麼不同？</summary><p>Master B/L由運送人簽發給貨代，House B/L由貨代簽發給出貨人。大多數出貨人用House B/L查詢。</p></details><details><summary>為什麼查不到結果？</summary><p>貨物可能尚未到達，或提單類型、年份不同。請去掉連字號和空格後輸入，並確認提單年份。</p></details><details><summary>「進口申報受理」是什麼意思？</summary><p>表示韓國海關已受理進口申報，通關完成。貨物出倉後即離開保稅倉庫。</p></details><details><summary>通關好像卡住了，怎麼辦？</summary><p>可能海關要求補充文件或查驗，或者食品、化妝品、KC等要求尚未完成。請把提單號和看到的狀態傳給我們，由關稅士為您確認。</p></details></div>
+    </div>
+  </section>
+  <section id="contact" class="band contact dk">
+  <div class="in">
+    <div>
+      <p class="kick num" data-en="CONTACT">聯絡我們</p>
+      <h2>貨物在韓國海關卡住了？</h2>
+      <p class="lead">請以電子郵件傳送產品名稱、HS編碼(如已知)與原產國,持證關稅士將為您審核。</p>
+      <a class="call" href="mailto:hny0409@cacustoms.co.kr?subject=Food%20export%20inquiry%20(zh-Hant)"><small>電子郵件</small><b style="font-size:clamp(18px,2.2vw,22px);overflow-wrap:anywhere">hny0409@cacustoms.co.kr</b></a>
+      <a class="call" style="margin-top:10px" href="tel:+82312877457"><small>電話</small><b>+82-31-287-7457 <span style="font-size:.7em;color:var(--mute)">(203)</span></b></a>
+      <a class="call kcall" style="margin-top:10px" href="https://pf.kakao.com/_cinkX" target="_blank" rel="noopener"><small>KakaoTalk</small><b lang="ko">유한나 관세사</b></a>
+      <p class="fnote" style="margin-top:14px">時間 · 平日 9:00–20:00(韓國時間)</p>
+    </div>
+    <form id="f" novalidate data-lang="zh-Hant">
+      <h3>免費諮詢</h3>
+      <div class="fr">
+        <label>公司名稱<input id="co" autocomplete="organization" required></label>
+        <label>姓名<input id="nm" autocomplete="name" required></label>
+      </div>
+      <div class="fr">
+        <label>電子郵件<input id="em" type="email" autocomplete="email" required></label>
+        <label>國家/地區<input id="cn" autocomplete="country-name"></label>
+      </div>
+      <label>產品與問題 <textarea id="msg" placeholder="例:我們計畫出口零食到韓國,需要哪些要件?"></textarea></label>
+      <input type="text" id="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
+      <div class="agree">
+        <label class="chkline"><input type="checkbox" id="ag"><span>同意為回覆本諮詢而使用我的資料(必填)</span></label>
+        <details><summary>+</summary><p>蒐集項目:公司名稱、姓名、電子郵件、國家/地區、諮詢內容 · 用途:審核與回覆諮詢 · 保存期間:回覆完成後立即刪除</p></details>
+      </div>
+      <button class="btn" type="submit" id="sb" data-busy="傳送中…">送出諮詢</button>
+      <div id="ok" role="status"><b>諮詢已送出。</b><p>我們將回覆到您填寫的電子郵件。</p></div>
+      <p id="err" class="fnote" role="alert" hidden>傳送失敗,請再試一次或寄信至 hny0409@cacustoms.co.kr。</p>
+    </form>
+  </div>
+</section>
+<script>
+(function(){var f=document.getElementById('f');if(!f)return;var $=function(i){return document.getElementById(i)};
+var c=new URLSearchParams(location.search).get('c');
+f.addEventListener('submit',async function(e){e.preventDefault();if($('hp').value)return;
+var need=['co','nm','em'].find(function(i){return !$(i).value.trim()});if(need){$(need).focus();$(need).style.borderColor='#0B7A62';return}
+if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test($('em').value.trim())){$('em').focus();$('em').style.borderColor='#0B7A62';return}
+if(!$('ag').checked){$('ag').focus();$('ag').closest('.agree').style.outline='2px solid #0B7A62';return}
+var sb=$('sb'),lbl=sb.textContent;sb.disabled=true;sb.textContent=sb.dataset.busy;$('ok').style.display='none';$('err').hidden=true;
+try{var r=await fetch('https://formsubmit.co/ajax/hny0409@cacustoms.co.kr',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+body:JSON.stringify({'Language':f.dataset.lang,'Company':$('co').value,'Name':$('nm').value,'Email':$('em').value,'Country':$('cn').value||'-','Message':$('msg').value||'-',_replyto:$('em').value,_cc:'hny04094@gmail.com',_subject:'[Website inquiry '+f.dataset.lang+'] '+$('co').value+' · '+($('cn').value||'-'),_template:'table'})});
+var j=await r.json().catch(function(){return{}});if(!r.ok||String(j.success)==='false')throw 0;
+$('ok').style.display='block';if(window.gtag)gtag('event','generate_lead',{method:'form',language:f.dataset.lang});
+f.querySelectorAll('input:not([type=checkbox]),textarea').forEach(function(x){x.value=''});$('ag').checked=false;
+}catch(_){$('err').hidden=false}finally{sb.disabled=false;sb.textContent=lbl}});
+f.addEventListener('input',function(e){e.target.style.borderColor=''});})();
+</script>
+</main>
+<footer class="band" style="padding-block:28px;background:var(--soft)">
+  <div class="in" style="display:block">
+    <p><b>柳韓娜 · 韓國持證關稅士</b> · 所屬：천안관세법인（韓國關稅法人）</p>
+    <p style="margin-top:4px">地址:<span lang="ko">경기 수원시 영통구 반달로 110 남일빌딩 4층 402호, 403호</span>(4F (Rooms 402–403), Namil Building, 110 Bandal-ro, Yeongtong-gu, Suwon-si, Gyeonggi-do, Korea) · <a href="https://naver.me/F6QrWlhT" target="_blank" rel="noopener">地圖</a></p>
+    <p style="margin-top:4px">hny0409@cacustoms.co.kr · +82-31-287-7457 · <a href="https://www.youtube.com/@%EC%9C%A0%EA%B4%80%EC%84%B8%EC%82%ACTV" target="_blank" rel="noopener">YouTube 유관세사TV</a></p>
+    <p class="langsw" style="margin-top:6px"><a href="tracking.html" lang="ko">한국어</a> · <a href="en-tracking.html" lang="en">English</a> · <a href="zh-cn-tracking.html" lang="zh-Hans">简体中文</a> · <a href="zh-tw-tracking.html" lang="zh-Hant">繁體中文</a> · <a href="ja-tracking.html" lang="ja">日本語</a></p>
+  </div>
+</footer>
+<aside aria-label="Quick contact"><a class="float kfab" id="fl" href="https://pf.kakao.com/_cinkX" target="_blank" rel="noopener"><svg class="ki" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.48 3 2 6.58 2 11c0 2.84 1.86 5.33 4.66 6.75l-.95 3.48c-.08.3.26.54.52.37l4.13-2.73c.54.07 1.08.13 1.64.13 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>聯絡我們</a></aside>
+<script>(function(){var f=document.getElementById('fl');if(!f||!('IntersectionObserver' in window))return;var on=[];var io=new IntersectionObserver(function(es){es.forEach(function(e){var i=on.indexOf(e.target);if(e.isIntersecting&&i<0)on.push(e.target);if(!e.isIntersecting&&i>-1)on.splice(i,1)});f.classList.toggle('off',on.length>0)});[].forEach.call(document.querySelectorAll('#contact,.endcta,footer'),function(x){io.observe(x)})})();</script>
+<script src="tools.js" defer></script>
+<script id="errfb">(function(){var f=document.getElementById('f'),e=document.getElementById('err');if(!f||!e)return;
+var L=(document.documentElement.lang||'ko').toLowerCase(),M='hny0409@cacustoms.co.kr';
+var T={ko:['전송이 잠시 안 되고 있습니다. 작성하신 내용은 그대로 있으니 아래 버튼으로 바로 보내 주세요.','이메일로 이 내용 보내기','카카오톡으로 상담하기','전화 031-287-7457 (내선 203)','[홈페이지 문의] '],
+en:['The form could not be sent right now. Your message is kept. Send it with one tap:','Send by email','KakaoTalk','Call +82-31-287-7457','[Website inquiry] '],
+ja:['ただいま送信できません。入力内容はそのまま残っています。下のボタンからメールで送ってください。','メールで送る','KakaoTalk','電話 +82-31-287-7457','[Website inquiry] '],
+'zh-hans':['暂时无法提交。您填写的内容仍保留，请点击下方按钮通过邮件发送。','通过邮件发送','KakaoTalk','电话 +82-31-287-7457','[Website inquiry] '],
+'zh-hant':['暫時無法送出。您填寫的內容仍保留，請點擊下方按鈕以電子郵件寄出。','以電子郵件寄出','KakaoTalk','電話 +82-31-287-7457','[Website inquiry] ']};
+var t=T[L]||T[L.split('-')[0]]||(L.indexOf('zh')==0?T['zh-hans']:T.en);
+function lab(x){var l=x.id&&f.querySelector('label[for="'+x.id+'"]');l=l||x.closest('label');return l?l.textContent.replace(/\s+/g,' ').trim():(x.placeholder||x.name||x.id)}
+function body(){var out=[];[].forEach.call(f.querySelectorAll('input,textarea,select'),function(x){if(x.id==='hp'||x.type==='hidden'||x.type==='submit')return;if(x.type==='checkbox'||x.type==='radio'){if(x.checked&&x.id!=='ag'&&x.id!=='mk')out.push('- '+lab(x));return}if(x.value&&x.value.trim())out.push(lab(x)+': '+x.value.trim())});return out.join('\n').slice(0,1500)}
+var W3='',busy=false,retried=false;
+function w3(cb){if(!W3||retried)return cb(false);retried=true;var fd={access_key:W3,subject:t[4]+(((f.querySelector('#co')||{}).value)||((f.querySelector('#nm')||f.querySelector('#cn')||{}).value)||''),from_name:'유한나 관세사 홈페이지',message:body(),page:location.pathname};var em=f.querySelector('input[type=email]');if(em&&em.value)fd.replyto=em.value;
+fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(fd)}).then(function(r){return r.json()}).then(function(j){cb(!!(j&&j.success))}).catch(function(){cb(false)})}
+new MutationObserver(function(){if(e.hidden||busy)return;busy=true;
+if(W3&&!retried){e.textContent='…';w3(function(ok){if(ok){e.hidden=true;var k=document.getElementById('ok');if(k)k.style.display='block';if(window.gtag)gtag('event','generate_lead',{method:'form_backup',language:L});busy=false;return}busy=false;e.hidden=true;e.hidden=false});return}var co=(f.querySelector('#co')||{}).value||'',nm=(f.querySelector('#nm')||f.querySelector('#cn')||{}).value||'';
+var href='mailto:'+M+'?subject='+encodeURIComponent(t[4]+(co||nm||''))+'&body='+encodeURIComponent(body());
+var Q='"',H='hr'+'ef=';e.innerHTML=t[0]+'<span style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px"><a class="btn" '+H+Q+href+Q+'>'+t[1]+'</a><a class="btn ghost" href="https://pf.kakao.com/_cinkX" target="_blank" rel="noopener">'+t[2]+'</a><a class="btn ghost" href="tel:+82312877457">'+t[3]+'</a></span>';
+if(window.gtag)gtag('event','form_fail',{language:L});setTimeout(function(){busy=false},50)}).observe(e,{attributes:true,attributeFilter:['hidden']})})();</script>
+<script>(function(){var UP='https://unipass.customs.go.kr/';var API='';var J={"copied": "單號已複製。", "opened": "已在新分頁開啟UNI-PASS，查詢 <b>{no}</b>。", "find": "在UNI-PASS首頁找到 <b>{m}</b>。", "paste": "貼上單號（Ctrl+V，手機長按）並查詢。", "notab": "如果沒有開啟新分頁，請點這裡 →", "kr": "UNI-PASS主要為韓文。把單號傳給我們，我們可以代為查詢。", "menu_cargo": "貨物進度資訊（화물진행정보）", "menu_post": "郵件通關（우편물통관）", "choose_cargo": "選擇<b>貨物管理號</b>。", "choose_bl": "選擇<b>{k}</b>和年份<b>{y}</b>。", "bad": "請檢查單號。", "bad2": "請輸入4至35位英文字母和數字。", "searching": "查詢中…", "none": "暫無結果。貨物可能尚未到達，或提單類型、年份不同。", "up": "在UNI-PASS查詢 →", "multi": "筆貨物被找到。", "multi2": "請附上單號聯絡我們。", "last": "最近更新", "status": "狀態", "item": "品名", "arr": "到達", "pkg": "件數", "wt": "重量", "stuck": "卡住了？", "ask": "諮詢關稅士 →"};
+function f(t,o){return t.replace(/\{(\w+)\}/g,function(_,k){return o[k]})}
+var LK='<a target="_blank" rel="noopener" style="text-decoration:underline" hr'+'ef="'+UP+'">';
+function clean(v){return (v||'').toUpperCase().replace(/[\s-]/g,'')}
+function esc(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function copy(t){try{navigator.clipboard&&navigator.clipboard.writeText(t).catch(function(){})}catch(e){}}
+function guide(out,no,menu,extra){out.hidden=false;out.innerHTML='<p style="margin-bottom:6px;color:var(--mute);font-size:14px">'+J.copied+'</p>'+f(J.opened,{no:esc(no)})+'<ol><li>'+f(J.find,{m:menu})+'</li>'+(extra||'')+'<li>'+J.paste+'</li></ol><p style="margin-top:8px">'+LK+J.notab+'</a></p><p style="margin-top:6px;font-size:14px;color:var(--mute)">'+J.kr+'</p>'}
+function row(k,v){return v?'<li><span style="color:var(--mute)">'+k+'</span> '+esc(v)+'</li>':''}
+function show(out,j){if(j.multiple){out.innerHTML='<b>'+j.multiple.length+J.multi+'</b> '+J.multi2;return}
+out.innerHTML='<p style="font-size:13px;color:var(--mute)">UNI-PASS'+(j.updated?' · '+J.last+' '+esc(j.updated):'')+'</p><p style="font-size:18px;font-weight:700;margin-top:4px">'+esc(j.status||J.status)+'</p><ul style="list-style:none;padding:0;margin:8px 0 0">'+row(J.item,j.product)+row(J.arr,[j.arrival,j.port].filter(Boolean).join(' · '))+row(J.pkg,j.packages)+row(J.wt,j.weight)+row('B/L · Cargo',j.cargo)+'</ul>'+(j.steps&&j.steps.length?'<ol style="margin-top:12px">'+j.steps.map(function(s){return '<li><b>'+esc(s.name)+'</b><br><span style="color:var(--mute);font-size:14px">'+esc(s.time)+(s.place?' · '+esc(s.place):'')+'</span></li>'}).join('')+'</ol>':'')+'<p style="margin-top:10px;font-size:14px">'+J.stuck+' <a href="#contact" style="text-decoration:underline">'+J.ask+'</a></p>'}
+function run(form,out,type){form.addEventListener('submit',function(e){e.preventDefault();var inp=form.querySelector('input[name=no]');var no=clean(inp.value);inp.value=no;
+if(!/^[A-Z0-9]{4,35}$/.test(no)){out.hidden=false;out.innerHTML='<span class="err">'+J.bad+'</span> '+J.bad2;inp.focus();return}
+if(window.gtag)gtag('event','track_lookup',{kind:type,language:'zh-tw',mode:(API&&type!=='post')?'live':'link'});
+if(API&&type!=='post'){out.hidden=false;out.textContent=J.searching;fetch(API+'?'+new URLSearchParams({type:form.kind.value,no:no,year:form.year.value})).then(function(r){return r.json()}).then(function(j){if(j&&j.ok)show(out,j);else{copy(no);out.innerHTML=J.none+'<p style="margin-top:8px">'+LK+J.up+'</a></p>'}}).catch(function(){copy(no);out.innerHTML=LK+J.up+'</a>'});return}
+window.open(UP,'_blank','noopener');copy(no);
+if(type==='post')guide(out,no,J.menu_post);else{var k=form.kind.value;guide(out,no,J.menu_cargo,'<li>'+(k==='cargo'?J.choose_cargo:f(J.choose_bl,{k:k==='mbl'?'M B/L':'H B/L',y:form.year.value}))+'</li>')}})}
+var a=document.getElementById('tf-bl'),b=document.getElementById('tf-post');if(a)run(a,document.getElementById('to-bl'),'bl');if(b)run(b,document.getElementById('to-post'),'post');})();</script>
+</body>
+</html>

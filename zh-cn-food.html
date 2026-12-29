@@ -2,7 +2,7 @@
 <html lang="zh-Hans">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src 'self' https://cdn.jsdelivr.net; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com https://*.g.doubleclick.net https://www.google.com https://www.google.co.kr; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://*.g.doubleclick.net https://www.google.com https://www.google.co.kr https://formsubmit.co https://api.web3forms.com https://yu-track.yucustoms.workers.dev; form-action 'self' https://formsubmit.co https://api.web3forms.com; base-uri 'self'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src 'self' https://cdn.jsdelivr.net; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com https://*.g.doubleclick.net https://www.google.com https://www.google.co.kr; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://*.g.doubleclick.net https://www.google.com https://www.google.co.kr https://api.web3forms.com https://yu-track.yucustoms.workers.dev; form-action 'self'; base-uri 'self'; object-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- Google 애널리틱스 (G-6E7DW7782F) · 실제 홈페이지 주소에서만 작동합니다 -->
 <script>
@@ -131,7 +131,7 @@
         <label class="chkline"><input type="checkbox" id="ag"><span>同意为答复本咨询而使用我的信息(必填)</span></label>
         <details><summary>+</summary><p>收集项目:公司名称、姓名、邮箱、国家、咨询内容 · 用途:审核与答复咨询 · 保存期限:答复完成后立即删除</p></details>
       </div>
-      <button class="btn" type="submit" id="sb" data-busy="发送中…">提交咨询</button>
+      <button class="btn" type="submit" id="sb" data-busy="发送中…">通过邮件发送</button>
       <div id="ok" role="status"><b>咨询已提交。</b><p>我们将回复到您填写的邮箱。</p></div>
       <p id="err" class="fnote" role="alert" hidden>发送失败,请重试或发送邮件至 hny0409@cacustoms.co.kr。</p>
     </form>
@@ -145,9 +145,7 @@ var need=['co','nm','em'].find(function(i){return !$(i).value.trim()});if(need){
 if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test($('em').value.trim())){$('em').focus();$('em').style.borderColor='#0B7A62';return}
 if(!$('ag').checked){$('ag').focus();$('ag').closest('.agree').style.outline='2px solid #0B7A62';return}
 var sb=$('sb'),lbl=sb.textContent;sb.disabled=true;sb.textContent=sb.dataset.busy;$('ok').style.display='none';$('err').hidden=true;
-try{var r=await fetch('https://formsubmit.co/ajax/hny0409@cacustoms.co.kr',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
-body:JSON.stringify({'Language':f.dataset.lang,'Company':$('co').value,'Name':$('nm').value,'Email':$('em').value,'Country':$('cn').value||'-','Message':$('msg').value||'-',_replyto:$('em').value,_cc:'hny04094@gmail.com',_subject:'[Website inquiry '+f.dataset.lang+'] '+$('co').value+' · '+($('cn').value||'-'),_template:'table'})});
-var j=await r.json().catch(function(){return{}});if(!r.ok||String(j.success)==='false')throw 0;
+try{if(!(await window.yuSend()))throw 0;
 $('ok').style.display='block';if(window.gtag)gtag('event','generate_lead',{method:'form',language:f.dataset.lang});
 f.querySelectorAll('input:not([type=checkbox]),textarea').forEach(function(x){x.value=''});$('ag').checked=false;
 }catch(_){$('err').hidden=false}finally{sb.disabled=false;sb.textContent=lbl}});
@@ -166,24 +164,27 @@ f.addEventListener('input',function(e){e.target.style.borderColor=''});})();
 <aside aria-label="Quick contact"><a class="float kfab" id="fl" href="https://pf.kakao.com/_cinkX/chat" target="_blank" rel="noopener"><svg class="ki" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.48 3 2 6.58 2 11c0 2.84 1.86 5.33 4.66 6.75l-.95 3.48c-.08.3.26.54.52.37l4.13-2.73c.54.07 1.08.13 1.64.13 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>联系我们</a></aside>
 <script>(function(){var f=document.getElementById('fl');if(!f||!('IntersectionObserver' in window))return;var on=[];var io=new IntersectionObserver(function(es){es.forEach(function(e){var i=on.indexOf(e.target);if(e.isIntersecting&&i<0)on.push(e.target);if(!e.isIntersecting&&i>-1)on.splice(i,1)});f.classList.toggle('off',on.length>0)});[].forEach.call(document.querySelectorAll('#contact,.endcta,footer'),function(x){io.observe(x)})})();</script>
 <script src="tools.js" defer></script>
-<script id="errfb">(function(){var f=document.getElementById('f'),e=document.getElementById('err');if(!f||!e)return;
-var L=(document.documentElement.lang||'ko').toLowerCase(),M='hny0409@cacustoms.co.kr';
-var T={ko:['전송이 잠시 안 되고 있습니다. 작성하신 내용은 그대로 있으니 아래 버튼으로 바로 보내 주세요.','이메일로 이 내용 보내기','카카오톡으로 상담하기','전화 031-287-7457 (내선 203)','[홈페이지 문의] '],
-en:['The form could not be sent right now. Your message is kept. Send it with one tap:','Send by email','KakaoTalk','Call +82-31-287-7457','[Website inquiry] '],
-ja:['ただいま送信できません。入力内容はそのまま残っています。下のボタンからメールで送ってください。','メールで送る','KakaoTalk','電話 +82-31-287-7457','[Website inquiry] '],
-'zh-hans':['暂时无法提交。您填写的内容仍保留，请点击下方按钮通过邮件发送。','通过邮件发送','KakaoTalk','电话 +82-31-287-7457','[Website inquiry] '],
-'zh-hant':['暫時無法送出。您填寫的內容仍保留，請點擊下方按鈕以電子郵件寄出。','以電子郵件寄出','KakaoTalk','電話 +82-31-287-7457','[Website inquiry] ']};
-var t=T[L]||T[L.split('-')[0]]||(L.indexOf('zh')==0?T['zh-hans']:T.en);
-function lab(x){var l=x.id&&f.querySelector('label[for="'+x.id+'"]');l=l||x.closest('label');return l?l.textContent.replace(/\s+/g,' ').trim():(x.placeholder||x.name||x.id)}
-function body(){var out=[];[].forEach.call(f.querySelectorAll('input,textarea,select'),function(x){if(x.id==='hp'||x.type==='hidden'||x.type==='submit')return;if(x.type==='checkbox'||x.type==='radio'){if(x.checked&&x.id!=='ag'&&x.id!=='mk')out.push('- '+lab(x));return}if(x.value&&x.value.trim())out.push(lab(x)+': '+x.value.trim())});return out.join('\n').slice(0,1500)}
-var W3='',busy=false,retried=false;
-function w3(cb){if(!W3||retried)return cb(false);retried=true;var fd={access_key:W3,subject:t[4]+(((f.querySelector('#co')||{}).value)||((f.querySelector('#nm')||f.querySelector('#cn')||{}).value)||''),from_name:'유한나 관세사 홈페이지',message:body(),page:location.pathname};var em=f.querySelector('input[type=email]');if(em&&em.value)fd.replyto=em.value;
-fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(fd)}).then(function(r){return r.json()}).then(function(j){cb(!!(j&&j.success))}).catch(function(){cb(false)})}
-new MutationObserver(function(){if(e.hidden||busy)return;busy=true;
-if(W3&&!retried){e.textContent='…';w3(function(ok){if(ok){e.hidden=true;var k=document.getElementById('ok');if(k)k.style.display='block';if(window.gtag)gtag('event','generate_lead',{method:'form_backup',language:L});busy=false;return}busy=false;e.hidden=true;e.hidden=false});return}var co=(f.querySelector('#co')||{}).value||'',nm=(f.querySelector('#nm')||f.querySelector('#cn')||{}).value||'';
-var href='mailto:'+M+'?subject='+encodeURIComponent(t[4]+(co||nm||''))+'&body='+encodeURIComponent(body());
-var Q='"',H='hr'+'ef=';e.innerHTML=t[0]+'<span style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px"><a class="btn" '+H+Q+href+Q+'>'+t[1]+'</a><a class="btn ghost" href="https://pf.kakao.com/_cinkX/chat" target="_blank" rel="noopener">'+t[2]+'</a><a class="btn ghost" href="tel:+82312877457">'+t[3]+'</a></span>';
-if(window.gtag)gtag('event','form_fail',{language:L});setTimeout(function(){busy=false},50)}).observe(e,{attributes:true,attributeFilter:['hidden']})})();</script>
 <script src="protect.js" defer></script>
+<script id="errfb">(function(){var f=document.getElementById('f'),e=document.getElementById('err');if(!f||!e)return;
+var L=(document.documentElement.lang||'ko').toLowerCase(),M='hny0409@cacustoms.co.kr',W3='';
+var T={ko:['메일 창에 적으신 내용을 옮겨 두었습니다. 보내기를 누르시면 관세사에게 바로 도착합니다. 메일 창이 열리지 않으면 아래에서 편한 방법을 골라 주세요.','전송이 잠시 안 되고 있습니다. 적으신 내용은 그대로 있으니 아래 버튼으로 보내 주세요.','메일 창 열기','내용 복사','복사했습니다','카카오톡으로 물어보기','전화 031-287-7457 (내선 203)','[홈페이지 문의] '],
+en:['Your message is ready in your email app. Press send to reach us. If no email window opened, use one of these:','The form could not be sent right now. Your message is kept. Send it one of these ways:','Open email','Copy message','Copied','KakaoTalk','Call +82-31-287-7457','[Website inquiry] '],
+ja:['入力内容をメール画面に移しました。送信を押すと届きます。メール画面が開かない場合は、下からお選びください。','ただいま送信できません。入力内容は残っています。下のボタンから送ってください。','メールを開く','内容をコピー','コピーしました','KakaoTalk','電話 +82-31-287-7457','[Website inquiry] '],
+'zh-hans':['您填写的内容已放入邮件窗口,点击发送即可送达。如果邮件窗口没有打开,请选择以下方式:','暂时无法提交,您填写的内容仍保留。请用以下方式发送:','打开邮件','复制内容','已复制','KakaoTalk','电话 +82-31-287-7457','[Website inquiry] '],
+'zh-hant':['您填寫的內容已放入郵件視窗,按下傳送即可送達。如果郵件視窗沒有開啟,請選擇以下方式:','暫時無法送出,您填寫的內容仍保留。請用以下方式寄出:','開啟郵件','複製內容','已複製','KakaoTalk','電話 +82-31-287-7457','[Website inquiry] ']};
+var t=T[L]||T[L.split('-')[0]]||(L.indexOf('zh')==0?T['zh-hans']:T.en);
+function v(q){var x=f.querySelector(q);return x&&x.value?x.value.trim():''}
+function lab(x){var l=x.id&&f.querySelector('label[for="'+x.id+'"]');l=l||x.closest('label');return l?l.textContent.replace(/\s+/g,' ').replace(' (선택)','').trim():(x.placeholder||x.name||x.id)}
+function body(){var out=[],c=[];[].forEach.call(f.querySelectorAll('input,textarea,select'),function(x){if(x.id==='hp'||x.type==='hidden'||x.type==='submit')return;if(x.type==='checkbox'||x.type==='radio'){if(x.checked&&x.id!=='ag')c.push(lab(x));return}if(x.value&&x.value.trim())out.push(lab(x)+': '+x.value.trim())});if(c.length)out.push((L==='ko'?'궁금한 업무: ':'')+c.join(', '));return out.join('\n').slice(0,1500)}
+function subj(){return t[7]+(v('#co')||v('#nm')||v('#cn'))}
+function href(){return 'mailto:'+M+'?subject='+encodeURIComponent(subj())+'&body='+encodeURIComponent(body())}
+// 신청 버튼이 부르는 함수: 보냈으면 true
+window.yuSend=function(){if(!W3)return Promise.resolve(false);var ac=new AbortController(),tm=setTimeout(function(){ac.abort()},12000);
+var fd={access_key:W3,subject:subj(),from_name:'유한나 관세사 홈페이지',message:body(),page:location.pathname};var em=v('input[type=email]')||(/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v('#ph'))?v('#ph'):'');if(em)fd.replyto=em;
+return fetch('https://api.web3forms.com/submit',{method:'POST',signal:ac.signal,headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(fd)}).then(function(r){return r.json().then(function(j){return r.ok&&!!(j&&j.success)})}).catch(function(){return false}).then(function(ok){clearTimeout(tm);return ok})};
+function show(){var Q='"',H='hr'+'ef=',A='<a class="btn ghost" ';e.innerHTML=t[W3?1:0]+'<span class="fbb"><a class="btn" '+H+Q+href()+Q+'>'+t[2]+'</a><button type="button" class="btn ghost" data-cp>'+t[3]+'</button>'+A+H+'"https://pf.kakao.com/_cinkX/chat" target="_blank" rel="noopener">'+t[5]+'</a>'+A+H+'"tel:+82312877457">'+t[6]+'</a></span>';
+e.querySelector('[data-cp]').onclick=function(){var b=this;if(navigator.clipboard)navigator.clipboard.writeText(body()+'\n\n'+M).then(function(){b.textContent=t[4]})};
+if(window.gtag)gtag('event',W3?'form_fail':'form_email_open',{language:L});if(!W3)location.href=href()}
+new MutationObserver(function(){if(!e.hidden)show()}).observe(e,{attributes:true,attributeFilter:['hidden']})})();</script>
 </body>
 </html>

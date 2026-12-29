@@ -656,3 +656,4 @@ h1,h2{text-wrap:balance}
 @media(max-width:1180px){.asknow{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:560px){.asknow{padding:20px 18px}.asknow>div{display:grid;grid-template-columns:minmax(0,1fr)}}
 @media(max-width:380px){.float.kfab{right:4px;width:52px;height:52px}}
+/* formfb */.fbb{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}#err .btn{min-height:44px}

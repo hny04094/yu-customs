@@ -41,7 +41,7 @@
   /* 공유 버튼 */
   [].forEach.call(document.querySelectorAll('[data-share]'), function (b) {
     b.addEventListener('click', function () {
-      var u = location.href.split('?')[0].split('#')[0], t = document.title;
+      var u = location.href.split('?')[0].split('#')[0] + '?utm_source=share&utm_medium=social', t = document.title;
       track('share', { page: location.pathname });
       if (navigator.share) { navigator.share({ title: t, url: u }).catch(function () {}); return; }
       var done = function () { b.textContent = '링크가 복사되었습니다'; setTimeout(function () { b.textContent = '이 글 공유하기'; }, 2500); };

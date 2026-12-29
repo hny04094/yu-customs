@@ -2,6 +2,7 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src 'self' https://cdn.jsdelivr.net; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com https://*.g.doubleclick.net https://www.google.com https://www.google.co.kr; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://*.g.doubleclick.net https://www.google.com https://www.google.co.kr https://formsubmit.co https://api.web3forms.com https://yu-track.yucustoms.workers.dev; form-action 'self' https://formsubmit.co https://api.web3forms.com; base-uri 'self'; object-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- Google 애널리틱스 (G-6E7DW7782F) · 실제 홈페이지 주소에서만 작동합니다 -->
 <script>
@@ -36,6 +37,8 @@
 <title>통관 진행 상태 뜻 정리 · 반입신고, 수입신고수리, 반출신고 | 유한나 관세사</title>
 <meta name="description" content="UNI-PASS 화물진행정보에 나오는 입항, 하선신고, 반입신고, 수입신고, 수입신고수리, 반출신고가 무슨 뜻인지, 각 단계에서 화주가 할 일과 멈췄을 때 확인할 점을 정리했습니다.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="tdm-reservation" content="1">
+<meta name="tdm-policy" content="https://hny04094.github.io/yu-customs/content-policy.html">
 <link rel="canonical" href="https://hny04094.github.io/yu-customs/guide-cargo-status.html">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="article">
@@ -49,7 +52,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <!-- 네이버·구글 소유 확인 코드는 이 아래에 넣습니다 -->
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://hny04094.github.io/yu-customs/guide-cargo-status.html#article", "headline": "통관 진행 상태, 지금 어느 단계일까요?", "description": "UNI-PASS 화물진행정보에 나오는 입항, 하선신고, 반입신고, 수입신고, 수입신고수리, 반출신고가 무슨 뜻인지, 각 단계에서 화주가 할 일과 멈췄을 때 확인할 점을 정리했습니다.", "url": "https://hny04094.github.io/yu-customs/guide-cargo-status.html", "mainEntityOfPage": "https://hny04094.github.io/yu-customs/guide-cargo-status.html", "inLanguage": "ko-KR", "datePublished": "2026-12-29", "dateModified": "2026-12-29", "image": "https://hny04094.github.io/yu-customs/img/og-guide-cargo-status.jpg", "author": {"@type": "Person", "@id": "https://hny04094.github.io/yu-customs/#founder", "name": "유한나", "jobTitle": "관세사", "url": "https://hny04094.github.io/yu-customs/about.html"}, "publisher": {"@id": "https://hny04094.github.io/yu-customs/#org"}, "isPartOf": {"@id": "https://hny04094.github.io/yu-customs/#website"}, "about": "통관 진행 상태", "citation": ["https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EC%84%B8%EB%B2%95", "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%A0%9C157%EC%A1%B0", "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%A0%9C241%EC%A1%B0", "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%A0%9C248%EC%A1%B0"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://hny04094.github.io/yu-customs/"}, {"@type": "ListItem", "position": 2, "name": "통관 안내", "item": "https://hny04094.github.io/yu-customs/guide.html"}, {"@type": "ListItem", "position": 3, "name": "통관 진행 상태 뜻", "item": "https://hny04094.github.io/yu-customs/guide-cargo-status.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "반입신고 후 며칠째 그대로예요. 왜 그런가요?", "acceptedAnswer": {"@type": "Answer", "text": "반입 뒤에는 수입신고가 들어가야 다음 단계로 넘어갑니다. 수입신고를 맡긴 곳이 있는지, 서류나 요건(식품·화장품 등) 확인이 남아 있는지 먼저 확인하세요."}}, {"@type": "Question", "name": "수입신고수리가 됐는데 아직 물건이 안 와요.", "acceptedAnswer": {"@type": "Answer", "text": "수리는 통관이 끝났다는 뜻이고, 반출신고가 되어야 창고를 나옵니다. 반출 뒤 배송은 운송사·포워더 일정에 따라 달라집니다."}}, {"@type": "Question", "name": "검사대상으로 바뀌었다는 건 무슨 뜻인가요?", "acceptedAnswer": {"@type": "Answer", "text": "세관이 서류 제출이나 물품 검사를 지정했다는 뜻입니다. 요청한 서류를 내거나 검사를 마치면 다음 단계로 진행됩니다."}}, {"@type": "Question", "name": "특송 화물은 화면이 다르던데요?", "acceptedAnswer": {"@type": "Answer", "text": "특송은 목록통관이나 간이신고로 진행되는 경우가 많아 진행 문구가 조금 다릅니다. 운송장 번호로 조회하고, 통관이 멈추면 특송사 안내를 먼저 확인하세요."}}, {"@type": "Question", "name": "조회해도 아무것도 안 나와요.", "acceptedAnswer": {"@type": "Answer", "text": "아직 입항 전이거나, B/L 번호 종류(Master·House)나 연도가 다를 수 있습니다. 하이픈과 공백 없이 다시 넣어 보세요."}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://hny04094.github.io/yu-customs/guide-cargo-status.html#article", "headline": "반입신고부터 반출까지 통관 진행 상태 뜻", "description": "UNI-PASS 화물진행정보에 나오는 입항, 하선신고, 반입신고, 수입신고, 수입신고수리, 반출신고가 무슨 뜻인지, 각 단계에서 화주가 할 일과 멈췄을 때 확인할 점을 정리했습니다.", "url": "https://hny04094.github.io/yu-customs/guide-cargo-status.html", "mainEntityOfPage": "https://hny04094.github.io/yu-customs/guide-cargo-status.html", "inLanguage": "ko-KR", "datePublished": "2026-12-29", "dateModified": "2026-12-29", "image": "https://hny04094.github.io/yu-customs/img/og-guide-cargo-status.jpg", "author": {"@type": "Person", "@id": "https://hny04094.github.io/yu-customs/#founder", "name": "유한나", "jobTitle": "관세사", "url": "https://hny04094.github.io/yu-customs/about.html"}, "publisher": {"@id": "https://hny04094.github.io/yu-customs/#org"}, "isPartOf": {"@id": "https://hny04094.github.io/yu-customs/#website"}, "about": "통관 진행 상태", "citation": ["https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EC%84%B8%EB%B2%95", "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%A0%9C157%EC%A1%B0", "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%A0%9C241%EC%A1%B0", "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%A0%9C248%EC%A1%B0"], "usageInfo": "https://hny04094.github.io/yu-customs/content-policy.html", "copyrightHolder": {"@type": "Person", "name": "유한나"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://hny04094.github.io/yu-customs/"}, {"@type": "ListItem", "position": 2, "name": "통관 안내", "item": "https://hny04094.github.io/yu-customs/guide.html"}, {"@type": "ListItem", "position": 3, "name": "통관 진행 상태 뜻", "item": "https://hny04094.github.io/yu-customs/guide-cargo-status.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "반입신고 후 며칠째 그대로예요. 왜 그런가요?", "acceptedAnswer": {"@type": "Answer", "text": "반입 뒤에는 수입신고가 들어가야 다음 단계로 넘어갑니다. 수입신고를 맡긴 곳이 있는지, 서류나 요건(식품·화장품 등) 확인이 남아 있는지 먼저 확인하세요."}}, {"@type": "Question", "name": "수입신고수리가 됐는데 아직 물건이 안 와요.", "acceptedAnswer": {"@type": "Answer", "text": "수리는 통관이 끝났다는 뜻이고, 반출신고가 되어야 창고를 나옵니다. 반출 뒤 배송은 운송사·포워더 일정에 따라 달라집니다."}}, {"@type": "Question", "name": "검사대상으로 바뀌었다는 건 무슨 뜻인가요?", "acceptedAnswer": {"@type": "Answer", "text": "세관이 서류 제출이나 물품 검사를 지정했다는 뜻입니다. 요청한 서류를 내거나 검사를 마치면 다음 단계로 진행됩니다."}}, {"@type": "Question", "name": "특송 화물은 화면이 다르던데요?", "acceptedAnswer": {"@type": "Answer", "text": "특송은 목록통관이나 간이신고로 진행되는 경우가 많아 진행 문구가 조금 다릅니다. 운송장 번호로 조회하고, 통관이 멈추면 특송사 안내를 먼저 확인하세요."}}, {"@type": "Question", "name": "조회해도 아무것도 안 나와요.", "acceptedAnswer": {"@type": "Answer", "text": "아직 입항 전이거나, B/L 번호 종류(Master·House)나 연도가 다를 수 있습니다. 하이픈과 공백 없이 다시 넣어 보세요."}}], "usageInfo": "https://hny04094.github.io/yu-customs/content-policy.html", "copyrightHolder": {"@type": "Person", "name": "유한나"}}]}</script>
 <link rel="preload" as="image" href="img/d-import-m.webp" media="(max-width:700px)" fetchpriority="high">
 <link rel="preload" as="image" href="img/d-import.webp" media="(min-width:701px)" fetchpriority="high">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
@@ -81,7 +84,7 @@
   <div class="in">
     <p class="crumb"><a href="index.html">홈</a> › <a href="guide.html">통관 안내</a> › 통관 진행 상태 뜻</p>
     <span class="tag">화물추적</span>
-    <h1>통관 진행 상태,<br>지금 어느 단계일까요?</h1>
+    <h1>반입신고부터 반출까지 통관 진행 상태 뜻</h1>
     <p class="sub">UNI-PASS 화물진행정보에 나오는 말을 화주 입장에서 쉽게 풀었습니다.</p>
     <div class="cta"><a class="btn" href="index.html#contact">무료 상담 신청</a><a class="btn ghost" href="pricing.html">비용 안내 보기</a></div>
   </div>
@@ -89,7 +92,6 @@
 <div class="band tocband"><div class="in"><nav class="toc" aria-label="이 페이지 순서"><b>이 글의 순서</b><a href="#sum">핵심 답변</a><a href="#steps">진행 순서</a><a href="#fees">수수료</a><a href="#faq">자주 묻는 질문</a></nav></div></div>
 <section id="sum" class="band">
   <div class="in">
-    <p class="kick num" data-en="SUMMARY">한눈에 보기</p>
     <h2>수입신고수리는 무슨 뜻인가요?</h2>
     <div class="dl" style="grid-template-columns:minmax(0,1fr)"><div><span><h3>핵심 답변</h3><p>수입신고수리는 세관이 수입신고를 받아들여 통관이 끝났다는 뜻입니다. 이후 <a class="gl" href="glossary.html#t-보세창고">보세창고</a>에서 반출신고가 되면 화물이 창고를 나와 배송됩니다. 화물은 일반적으로 입항, 하선(항공은 하기)신고, 반입신고, 수입신고, 수입신고수리, 반출신고 순서로 진행되며, 진행 상태는 관세청 UNI-PASS 화물진행정보에서 B/L 번호나 화물관리번호로 확인할 수 있습니다.</p></span></div></div>
     <div class="dcols" style="margin-top:20px"><div class="dbox"><h3>통관 전 (물류 단계)</h3><ul><li>입항: 배·비행기 도착</li><li>하선·하기신고: 내릴 창고 지정</li><li>반입신고: 보세창고에 들어옴</li></ul></div><div class="dbox" style="background:var(--orbg)"><h3>통관 단계</h3><ul><li>수입신고: 관세사가 신고 제출</li><li>수입신고수리: 통관 완료</li><li>반출신고: 창고에서 나감</li></ul><small>화면에 보이는 문구는 운송 방식과 화물 종류에 따라 조금 다를 수 있습니다.</small></div></div>
@@ -97,15 +99,13 @@
 </section>
 <section id="steps" class="band alt">
   <div class="in">
-    <p class="kick num" data-en="STEPS">단계별 뜻</p>
-    <h2>이 순서로 진행됩니다</h2>
+    <h2>통관 진행 상태 단계별 뜻</h2>
     <ol class="dsteps"><li><div><h3>입항과 적하목록</h3><p>배나 비행기가 도착하고, 운송사가 싣고 온 화물 목록(적하목록)을 세관에 냅니다. 이때 화물관리번호가 정해집니다.</p></div></li><li><div><h3>하선·하기와 반입</h3><p>화물을 내릴 장소를 신고하고(하선신고·하기신고), 보세창고에 들어오면 반입신고가 됩니다. 수입신고는 보통 이 뒤에 합니다.</p></div></li><li><div><h3>수입신고와 수리</h3><p>관세사가 수입신고를 하면 세관이 서류나 물품을 확인합니다. 문제가 없으면 수입신고수리가 되고 세금을 냅니다.</p></div></li><li><div><h3>반출</h3><p>보세창고에서 반출신고가 되면 화물이 창고를 나와 운송사를 통해 배송됩니다.</p></div></li></ol>
     
   </div>
 </section>
 <section id="fees" class="band">
   <div class="in">
-    <p class="kick num" data-en="FEES">수수료</p>
     <h2>통관을 맡기면 비용은 얼마인가요?</h2>
     <div class="ptw"><table class="ptb pt3"><thead><tr><th>업무</th><th>수수료</th><th>기준</th></tr></thead><tbody><tr><th scope="row">수입통관</th><td data-l="수수료" class="pr">30,000원부터</td><td data-l="기준">과세가격(CIF)의 0.2% · 최소 30,000원</td></tr><tr><th scope="row">수입신고 정정</th><td data-l="수수료" class="pr">20,000원부터</td><td data-l="기준">세액 변동이 있으면 30,000원부터</td></tr><tr><th scope="row">반송통관</th><td data-l="수수료" class="pr">30,000원부터</td><td data-l="기준">들어온 화물을 다시 내보낼 때</td></tr></tbody></table></div>
     <p class="src">부가세 별도 · 2026년 12월 기준 · 관세·부가세 등 세금과 운송·검사기관 비용은 따로입니다. <a href="pricing.html#detail">전체 수수료 보기 →</a></p>
@@ -113,8 +113,7 @@
 </section>
 <section id="faq" class="band alt">
   <div class="in">
-    <p class="kick num" data-en="FAQ">자주 묻는 질문</p>
-    <h2>진행 상태, 이런 점을 많이 물어보십니다</h2>
+    <h2>진행 상태 자주 묻는 질문</h2>
     <div class="faq"><details><summary>반입신고 후 며칠째 그대로예요. 왜 그런가요?</summary><p>반입 뒤에는 수입신고가 들어가야 다음 단계로 넘어갑니다. 수입신고를 맡긴 곳이 있는지, 서류나 요건(식품·화장품 등) 확인이 남아 있는지 먼저 확인하세요.</p></details><details><summary>수입신고수리가 됐는데 아직 물건이 안 와요.</summary><p>수리는 통관이 끝났다는 뜻이고, 반출신고가 되어야 창고를 나옵니다. 반출 뒤 배송은 운송사·포워더 일정에 따라 달라집니다.</p></details><details><summary>검사대상으로 바뀌었다는 건 무슨 뜻인가요?</summary><p>세관이 서류 제출이나 물품 검사를 지정했다는 뜻입니다. 요청한 서류를 내거나 검사를 마치면 다음 단계로 진행됩니다.</p></details><details><summary>특송 화물은 화면이 다르던데요?</summary><p>특송은 목록통관이나 간이신고로 진행되는 경우가 많아 진행 문구가 조금 다릅니다. 운송장 번호로 조회하고, 통관이 멈추면 특송사 안내를 먼저 확인하세요.</p></details><details><summary>조회해도 아무것도 안 나와요.</summary><p>아직 입항 전이거나, B/L 번호 종류(Master·House)나 연도가 다를 수 있습니다. 하이픈과 공백 없이 다시 넣어 보세요.</p></details></div>
     <p class="src" style="margin-top:20px">근거: <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EC%84%B8%EB%B2%95" target="_blank" rel="noopener">「관세법」</a> <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%A0%9C157%EC%A1%B0" target="_blank" rel="noopener">제157조</a>(물품의 반입), <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%A0%9C241%EC%A1%B0" target="_blank" rel="noopener">제241조</a>(수출·수입 또는 반송의 신고), <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%A0%9C248%EC%A1%B0" target="_blank" rel="noopener">제248조</a>(신고의 수리) · 개별 사안은 품목과 거래 조건에 따라 달라질 수 있습니다.</p>
     <p style="margin-top:28px;font-weight:600">함께 보면 좋은 업무</p>
@@ -137,6 +136,7 @@
     <p style="margin-top:4px"><a href="suwon.html">천안관세법인 수원사무소</a> · 경기 수원시 영통구 반달로 110 남일빌딩 4층 402호, 403호 · <a href="https://naver.me/F6QrWlhT" target="_blank" rel="noopener">네이버 지도</a></p>
     <p style="margin-top:4px"><a href="https://pf.kakao.com/_cinkX" target="_blank" rel="noopener">카카오톡 상담</a> · <a href="https://www.youtube.com/@%EC%9C%A0%EA%B4%80%EC%84%B8%EC%82%ACTV" target="_blank" rel="noopener">유튜브 유관세사TV</a> · <a href="https://blog.naver.com/hnhn9449" target="_blank" rel="noopener">네이버 블로그</a></p>
     <p style="margin-top:4px">작성·감수 <a href="about.html" rel="author">유한나 관세사</a> · 최종 업데이트 2026년 12월 29일</p>
+    <p class="cr" style="margin-top:4px">© 유한나 관세사. 이 홈페이지의 글과 표를 허락 없이 옮기거나 AI 학습에 쓰는 것을 금합니다. <a href="content-policy.html">콘텐츠 이용 안내</a></p>
     <p class="langsw" style="margin-top:6px"><a href="index.html" lang="ko">한국어</a> · <a href="en.html" lang="en">English</a> · <a href="zh-cn.html" lang="zh-Hans">简体中文</a> · <a href="zh-tw.html" lang="zh-Hant">繁體中文</a> · <a href="ja.html" lang="ja">日本語</a></p>
   </div>
 </footer>
@@ -144,5 +144,6 @@
 <script>(function(){var f=document.getElementById('fl');if(!f||!('IntersectionObserver' in window))return;var on=[];var io=new IntersectionObserver(function(es){es.forEach(function(e){var i=on.indexOf(e.target);if(e.isIntersecting&&i<0)on.push(e.target);if(!e.isIntersecting&&i>-1)on.splice(i,1)});f.classList.toggle('off',on.length>0)});[].forEach.call(document.querySelectorAll('#contact,.endcta,footer'),function(x){io.observe(x)})})();</script>
 <script src="tools.js" defer></script>
 <script src="tools.js" defer></script>
+<script src="protect.js" defer></script>
 </body>
 </html>

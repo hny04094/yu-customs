@@ -2,6 +2,7 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src 'self' https://cdn.jsdelivr.net; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com https://*.g.doubleclick.net https://www.google.com https://www.google.co.kr; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://*.g.doubleclick.net https://www.google.com https://www.google.co.kr https://formsubmit.co https://api.web3forms.com https://yu-track.yucustoms.workers.dev; form-action 'self' https://formsubmit.co https://api.web3forms.com; base-uri 'self'; object-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- Google 애널리틱스 (G-6E7DW7782F) · 실제 홈페이지 주소에서만 작동합니다 -->
 <script>
@@ -36,6 +37,8 @@
 <title>수입 서류 읽는 법 · 상업송장·포장명세서·선하증권(B/L) | 유한나 관세사</title>
 <meta name="description" content="수입통관에는 상업송장(Invoice), 포장명세서(Packing List), 선하증권(B/L)이 기본입니다. 각 서류에서 꼭 확인할 항목과 통관이 늦어지는 흔한 실수, 수수료를 정리했습니다.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="tdm-reservation" content="1">
+<meta name="tdm-policy" content="https://hny04094.github.io/yu-customs/content-policy.html">
 <link rel="canonical" href="https://hny04094.github.io/yu-customs/guide-import-documents.html">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="article">
@@ -49,7 +52,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <!-- 네이버·구글 소유 확인 코드는 이 아래에 넣습니다 -->
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://hny04094.github.io/yu-customs/guide-import-documents.html#article", "headline": "수입 서류 3종, 여기만 확인하면 됩니다", "description": "수입통관에는 상업송장(Invoice), 포장명세서(Packing List), 선하증권(B/L)이 기본입니다. 각 서류에서 꼭 확인할 항목과 통관이 늦어지는 흔한 실수, 수수료를 정리했습니다.", "url": "https://hny04094.github.io/yu-customs/guide-import-documents.html", "mainEntityOfPage": "https://hny04094.github.io/yu-customs/guide-import-documents.html", "inLanguage": "ko-KR", "datePublished": "2026-12-29", "dateModified": "2026-12-29", "image": "https://hny04094.github.io/yu-customs/img/og-guide-import-documents.jpg", "author": {"@type": "Person", "@id": "https://hny04094.github.io/yu-customs/#founder", "name": "유한나", "jobTitle": "관세사", "url": "https://hny04094.github.io/yu-customs/about.html"}, "publisher": {"@id": "https://hny04094.github.io/yu-customs/#org"}, "isPartOf": {"@id": "https://hny04094.github.io/yu-customs/#website"}, "about": "수입통관 서류", "citation": ["https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EC%84%B8%EB%B2%95"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://hny04094.github.io/yu-customs/"}, {"@type": "ListItem", "position": 2, "name": "통관 안내", "item": "https://hny04094.github.io/yu-customs/guide.html"}, {"@type": "ListItem", "position": 3, "name": "수입 서류 3종 읽는 법", "item": "https://hny04094.github.io/yu-customs/guide-import-documents.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "인보이스 금액과 실제로 보낸 돈이 다르면요?", "acceptedAnswer": {"@type": "Answer", "text": "세금은 실제로 지급했거나 지급할 금액을 기준으로 계산합니다. 금액이 다르면 신고 전에 이유를 확인하고 서류를 맞춰야 합니다."}}, {"@type": "Question", "name": "서렌더 B/L은 무엇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "선하증권 원본 없이 화물을 찾을 수 있도록 처리한 것입니다. 수출자가 운송사에 요청해 처리합니다."}}, {"@type": "Question", "name": "품명은 얼마나 자세히 적어야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "재질, 용도, 모델을 알 수 있을 만큼 구체적으로 적어야 합니다. \"부품\"처럼 넓게 적으면 세관에서 보완을 요청할 수 있습니다."}}, {"@type": "Question", "name": "서류가 맞는지 미리 봐 줄 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 서류를 보내 주시면 신고 전에 무료로 먼저 검토해 드립니다."}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://hny04094.github.io/yu-customs/guide-import-documents.html#article", "headline": "상업송장, 포장명세서, B/L 읽는 법", "description": "수입통관에는 상업송장(Invoice), 포장명세서(Packing List), 선하증권(B/L)이 기본입니다. 각 서류에서 꼭 확인할 항목과 통관이 늦어지는 흔한 실수, 수수료를 정리했습니다.", "url": "https://hny04094.github.io/yu-customs/guide-import-documents.html", "mainEntityOfPage": "https://hny04094.github.io/yu-customs/guide-import-documents.html", "inLanguage": "ko-KR", "datePublished": "2026-12-29", "dateModified": "2026-12-29", "image": "https://hny04094.github.io/yu-customs/img/og-guide-import-documents.jpg", "author": {"@type": "Person", "@id": "https://hny04094.github.io/yu-customs/#founder", "name": "유한나", "jobTitle": "관세사", "url": "https://hny04094.github.io/yu-customs/about.html"}, "publisher": {"@id": "https://hny04094.github.io/yu-customs/#org"}, "isPartOf": {"@id": "https://hny04094.github.io/yu-customs/#website"}, "about": "수입통관 서류", "citation": ["https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EC%84%B8%EB%B2%95"], "usageInfo": "https://hny04094.github.io/yu-customs/content-policy.html", "copyrightHolder": {"@type": "Person", "name": "유한나"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://hny04094.github.io/yu-customs/"}, {"@type": "ListItem", "position": 2, "name": "통관 안내", "item": "https://hny04094.github.io/yu-customs/guide.html"}, {"@type": "ListItem", "position": 3, "name": "수입 서류 3종 읽는 법", "item": "https://hny04094.github.io/yu-customs/guide-import-documents.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "인보이스 금액과 실제로 보낸 돈이 다르면요?", "acceptedAnswer": {"@type": "Answer", "text": "세금은 실제로 지급했거나 지급할 금액을 기준으로 계산합니다. 금액이 다르면 신고 전에 이유를 확인하고 서류를 맞춰야 합니다."}}, {"@type": "Question", "name": "서렌더 B/L은 무엇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "선하증권 원본 없이 화물을 찾을 수 있도록 처리한 것입니다. 수출자가 운송사에 요청해 처리합니다."}}, {"@type": "Question", "name": "품명은 얼마나 자세히 적어야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "재질, 용도, 모델을 알 수 있을 만큼 구체적으로 적어야 합니다. \"부품\"처럼 넓게 적으면 세관에서 보완을 요청할 수 있습니다."}}, {"@type": "Question", "name": "서류가 맞는지 미리 봐 줄 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 서류를 보내 주시면 신고 전에 무료로 먼저 검토해 드립니다."}}], "usageInfo": "https://hny04094.github.io/yu-customs/content-policy.html", "copyrightHolder": {"@type": "Person", "name": "유한나"}}]}</script>
 <link rel="preload" as="image" href="img/d-import-m.webp" media="(max-width:700px)" fetchpriority="high">
 <link rel="preload" as="image" href="img/d-import.webp" media="(min-width:701px)" fetchpriority="high">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
@@ -81,7 +84,7 @@
   <div class="in">
     <p class="crumb"><a href="index.html">홈</a> › <a href="guide.html">통관 안내</a> › 수입 서류 3종 읽는 법</p>
     <span class="tag">인보이스·패킹리스트·B/L</span>
-    <h1>수입 서류 3종,<br>여기만 확인하면 됩니다</h1>
+    <h1>상업송장, 포장명세서, B/L 읽는 법</h1>
     <p class="sub">인보이스, 패킹리스트, B/L에서 통관에 바로 쓰이는 항목과 자주 틀리는 부분을 정리했습니다.</p>
     <div class="cta"><a class="btn" href="index.html#contact">무료 상담 신청</a><a class="btn ghost" href="pricing.html">비용 안내 보기</a></div>
   </div>
@@ -89,7 +92,6 @@
 <div class="band tocband"><div class="in"><nav class="toc" aria-label="이 페이지 순서"><b>이 글의 순서</b><a href="#sum">핵심 답변</a><a href="#steps">진행 순서</a><a href="#fees">수수료</a><a href="#faq">자주 묻는 질문</a></nav></div></div>
 <section id="sum" class="band">
   <div class="in">
-    <p class="kick num" data-en="SUMMARY">한눈에 보기</p>
     <h2>수입통관에는 어떤 서류가 필요한가요?</h2>
     <div class="dl" style="grid-template-columns:minmax(0,1fr)"><div><span><h3>핵심 답변</h3><p>기본은 상업송장(Invoice), 포장명세서(Packing List), <a class="gl" href="glossary.html#t-선하증권BL">선하증권</a>(B/L) 세 가지입니다. 상업송장은 세금을 계산하는 금액과 거래 조건의 근거, 포장명세서는 수량·중량과 포장 확인, 선하증권은 화물을 찾을 권리와 운송 정보를 보여 줍니다. 품목에 따라 원산지증명서나 검역·인증 서류가 더해집니다.</p></span></div></div>
     <div class="dcols" style="margin-top:20px"><div class="dbox"><h3>서류별 역할</h3><ul><li>상업송장: 품명, 수량, 단가, 총액, 거래 조건(인코텀즈)</li><li>포장명세서: 포장 수, 순중량·총중량, 부피</li><li>선하증권(B/L): 운송인, 선적·도착 항구, 화물 인도 근거</li></ul></div><div class="dbox" style="background:var(--orbg)"><h3>함께 필요할 수 있는 서류</h3><ul><li>원산지증명서 (FTA 적용 시)</li><li>검역·인증 서류 (요건 대상 품목)</li><li>운임·보험료 증빙 (거래 조건에 따라)</li><li>제품 사양서와 사진</li></ul><small>없는 자료는 상담 때 함께 확인해 드립니다.</small></div></div>
@@ -97,7 +99,6 @@
 </section>
 <section id="steps" class="band alt">
   <div class="in">
-    <p class="kick num" data-en="STEPS">확인 순서</p>
     <h2>서류를 받으면 이 순서로 확인하세요</h2>
     <ol class="dsteps"><li><div><h3>상업송장 금액과 조건</h3><p>총액과 통화, 거래 조건(FOB·CIF 등)이 실제 계약·송금 내용과 같은지 확인합니다.</p></div></li><li><div><h3>품명과 수량</h3><p>품명이 "부품", "샘플"처럼 넓게 적혀 있지 않은지, 수량이 계약과 같은지 봅니다.</p></div></li><li><div><h3>포장명세서와 대조</h3><p>포장 수, 중량, 수량이 상업송장과 맞는지 대조합니다.</p></div></li><li><div><h3>선하증권 확인</h3><p>수하인, 화물 수량, 도착 항구가 맞는지 보고, 원본이 필요한지 <a class="gl" href="glossary.html#t-서렌더BL">서렌더</a>(Surrender) 처리인지 확인합니다.</p></div></li><li><div><h3>추가 서류 확인</h3><p>FTA를 적용하거나 요건 대상 품목이면 원산지증명서와 요건 서류를 챙깁니다.</p></div></li></ol>
     <div class="dl" style="grid-template-columns:minmax(0,1fr);margin-top:24px"><div><span><h3>항공 화물이라면</h3><p>항공 화물은 선하증권 대신 <a class="gl" href="glossary.html#t-항공화물운송장AWB">항공화물운송장</a>(AWB)을 씁니다. 화물을 찾을 때 원본이 필요하지 않아 해상보다 절차가 간단합니다.</p></span></div></div>
@@ -105,7 +106,6 @@
 </section>
 <section id="fees" class="band">
   <div class="in">
-    <p class="kick num" data-en="FEES">수수료</p>
     <h2>수입통관 수수료는 얼마인가요?</h2>
     <div class="ptw"><table class="ptb pt3"><thead><tr><th>업무</th><th>수수료</th><th>기준</th></tr></thead><tbody><tr><th scope="row">수입통관</th><td data-l="수수료" class="pr">30,000원부터</td><td data-l="기준">과세가격(CIF)의 0.2% · 과세가격 1,500만 원까지는 최소 30,000원</td></tr><tr><th scope="row">수입신고 정정</th><td data-l="수수료" class="pr">20,000원부터</td><td data-l="기준">세액 변동 없음 20,000원 · 세액 변동 30,000원부터 · 사무소 착오로 인한 정정은 청구하지 않음</td></tr><tr><th scope="row">다품목 신고</th><td data-l="수수료" class="pr">협의</td><td data-l="기준">신고서 란이 15개 이상이거나 규격 행이 많은 경우</td></tr></tbody></table></div>
     <p class="src">부가세 별도 · 2026년 12월 기준 · 관세·부가세 등 세금과 운송·검사기관 비용은 따로입니다. <a href="pricing.html#detail">전체 수수료 보기 →</a></p>
@@ -113,8 +113,7 @@
 </section>
 <section id="faq" class="band alt">
   <div class="in">
-    <p class="kick num" data-en="FAQ">자주 묻는 질문</p>
-    <h2>수입 서류, 이런 점을 많이 물어보십니다</h2>
+    <h2>수입 서류 자주 묻는 질문</h2>
     <div class="faq"><details><summary>인보이스 금액과 실제로 보낸 돈이 다르면요?</summary><p>세금은 실제로 지급했거나 지급할 금액을 기준으로 계산합니다. 금액이 다르면 신고 전에 이유를 확인하고 서류를 맞춰야 합니다.</p></details><details><summary>서렌더 B/L은 무엇인가요?</summary><p>선하증권 원본 없이 화물을 찾을 수 있도록 처리한 것입니다. 수출자가 운송사에 요청해 처리합니다.</p></details><details><summary>품명은 얼마나 자세히 적어야 하나요?</summary><p>재질, 용도, 모델을 알 수 있을 만큼 구체적으로 적어야 합니다. "부품"처럼 넓게 적으면 세관에서 보완을 요청할 수 있습니다.</p></details><details><summary>서류가 맞는지 미리 봐 줄 수 있나요?</summary><p>네. 서류를 보내 주시면 신고 전에 무료로 먼저 검토해 드립니다.</p></details></div>
     <p class="src" style="margin-top:20px">근거: <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EC%84%B8%EB%B2%95" target="_blank" rel="noopener">「관세법」</a> · 개별 사안은 품목과 거래 조건에 따라 달라질 수 있습니다.</p>
     <p style="margin-top:28px;font-weight:600">함께 보면 좋은 업무</p>
@@ -124,8 +123,8 @@
 </section>
 <section class="band dk endcta">
   <div class="in">
-    <h2>서류, 신고 전에 무료로 검토받으세요</h2>
-    <p class="lead" style="margin-inline:auto">상업송장, 포장명세서, 선하증권을 보내 주시면 관세사가 신고 전에 직접 확인해 드립니다.</p>
+    <h2>신고 전에 서류를 무료로 검토해 드립니다</h2>
+    <p class="lead" style="margin-inline:auto">상업송장, 포장명세서, 선하증권을 보내 주시면 관세사가 신고 전에 확인해 드립니다.</p>
     <div class="cta" style="justify-content:center"><a class="btn" href="index.html#contact">무료 상담 신청</a><a class="btn ghost" href="https://pf.kakao.com/_cinkX" target="_blank" rel="noopener">카카오톡으로 문의</a></div>
   </div>
 </section>
@@ -137,11 +136,13 @@
     <p style="margin-top:4px"><a href="suwon.html">천안관세법인 수원사무소</a> · 경기 수원시 영통구 반달로 110 남일빌딩 4층 402호, 403호 · <a href="https://naver.me/F6QrWlhT" target="_blank" rel="noopener">네이버 지도</a></p>
     <p style="margin-top:4px"><a href="https://pf.kakao.com/_cinkX" target="_blank" rel="noopener">카카오톡 상담</a> · <a href="https://www.youtube.com/@%EC%9C%A0%EA%B4%80%EC%84%B8%EC%82%ACTV" target="_blank" rel="noopener">유튜브 유관세사TV</a> · <a href="https://blog.naver.com/hnhn9449" target="_blank" rel="noopener">네이버 블로그</a></p>
     <p style="margin-top:4px">작성·감수 <a href="about.html" rel="author">유한나 관세사</a> · 최종 업데이트 2026년 12월 29일</p>
+    <p class="cr" style="margin-top:4px">© 유한나 관세사. 이 홈페이지의 글과 표를 허락 없이 옮기거나 AI 학습에 쓰는 것을 금합니다. <a href="content-policy.html">콘텐츠 이용 안내</a></p>
     <p class="langsw" style="margin-top:6px"><a href="index.html" lang="ko">한국어</a> · <a href="en.html" lang="en">English</a> · <a href="zh-cn.html" lang="zh-Hans">简体中文</a> · <a href="zh-tw.html" lang="zh-Hant">繁體中文</a> · <a href="ja.html" lang="ja">日本語</a></p>
   </div>
 </footer>
 <aside aria-label="빠른 문의"><a class="float kfab" id="fl" href="https://pf.kakao.com/_cinkX" target="_blank" rel="noopener"><svg class="ki" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.48 3 2 6.58 2 11c0 2.84 1.86 5.33 4.66 6.75l-.95 3.48c-.08.3.26.54.52.37l4.13-2.73c.54.07 1.08.13 1.64.13 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>문의하기</a></aside>
 <script>(function(){var f=document.getElementById('fl');if(!f||!('IntersectionObserver' in window))return;var on=[];var io=new IntersectionObserver(function(es){es.forEach(function(e){var i=on.indexOf(e.target);if(e.isIntersecting&&i<0)on.push(e.target);if(!e.isIntersecting&&i>-1)on.splice(i,1)});f.classList.toggle('off',on.length>0)});[].forEach.call(document.querySelectorAll('#contact,.endcta,footer'),function(x){io.observe(x)})})();</script>
 <script src="tools.js" defer></script>
+<script src="protect.js" defer></script>
 </body>
 </html>

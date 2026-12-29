@@ -633,3 +633,18 @@ input[type=checkbox],input[type=radio]{width:22px;height:22px;accent-color:#1F8F
 .gtopics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 28px;margin-top:32px}.gtopics h3{font-size:15px;font-weight:700;margin-bottom:10px;color:var(--mute)}.gtopics a{display:inline-block;padding:8px 13px;margin:0 6px 8px 0;border:1px solid var(--line);border-radius:999px;font-size:14px;line-height:1.3;text-decoration:none;color:inherit;background:var(--bg)}.gtopics a:hover{border-color:#2FBF9C}@media(max-width:900px){.gtopics{grid-template-columns:minmax(0,1fr)}}
 .tabs button{font:inherit;font-size:13px;min-height:30px;padding:4px 12px;border:0;border-radius:6px;background:var(--soft2);white-space:nowrap;color:var(--mute);cursor:pointer}.tabs button:hover{color:var(--ink)}.tabs button.on{background:var(--or);color:var(--onor);font-weight:700}.tabs button:focus-visible{outline:2px solid #2FBF9C;outline-offset:2px}
 /* mid-nav */@media(min-width:901px) and (max-width:1240px){header nav a{padding-inline:7px;font-size:14px}header nav{gap:0}.hlg{display:none}header .btn{padding-inline:14px}}@media(min-width:901px) and (max-width:1020px){header nav a{padding-inline:5px;font-size:13px}.logo{font-size:17px}}
+/* human */
+.float.kfab{flex-direction:column;justify-content:center;gap:3px;width:72px;height:72px;padding:0;right:max(16px,calc((100vw - 1312px)/2));bottom:24px;font-size:13px;line-height:1.2;text-align:center;border-radius:50%}
+.float.kfab .ki{width:22px;height:22px}
+.float.kfab:focus-visible{outline:3px solid #0B7A5F;outline-offset:3px}
+:lang(ja) .float.kfab{font-size:12px;width:78px;height:78px}
+@media(max-width:900px){.float.kfab{width:64px;height:64px;padding:0;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));font-size:12px}.float.kfab .ki{width:20px;height:20px}:lang(ja) .float.kfab{width:72px;height:72px;font-size:11.5px}footer{padding-bottom:88px}}
+footer dd a,footer p a{display:inline-block;padding:4px 0}
+.vs table{width:100%}
+.vs caption{text-align:left;font-weight:700;font-size:17px;color:var(--ink);padding:14px 0 12px}
+@media(max-width:760px){.vs caption{display:block}}
+.vs td{color:var(--ink)}
+.band .in>h2:first-child{margin-top:0}
+h1,h2{text-wrap:balance}
+.info li a+a{grid-column:2}
+.card-me .who{margin-top:16px;font-size:16px;line-height:1.75;color:var(--mute)}

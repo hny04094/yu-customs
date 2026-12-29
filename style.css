@@ -621,3 +621,6 @@ nav a[aria-current="page"]{color:var(--ink);background:var(--soft)}
 
 /* 세금 계산기 */
 .tx-pre{display:flex;flex-wrap:wrap;gap:8px;margin-top:-4px}.tx-pre button{font:inherit;font-size:14px;font-weight:600;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--soft);color:inherit;cursor:pointer}.tx-pre button:hover{border-color:#2FBF9C}
+
+/* 대상별 4칸 */
+@media(min-width:901px){#who .gcards{grid-template-columns:repeat(4,minmax(0,1fr))}}

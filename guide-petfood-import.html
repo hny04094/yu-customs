@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src 'self' https://cdn.jsdelivr.net; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com https://*.g.doubleclick.net https://www.google.com https://www.google.co.kr; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://*.g.doubleclick.net https://www.google.com https://www.google.co.kr https://api.web3forms.com https://yu-track.yucustoms.workers.dev; form-action 'self'; base-uri 'self'; object-src 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google 애널리틱스 (G-6E7DW7782F) · 실제 홈페이지 주소에서만 작동합니다 -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  try{if(/[?&]me=1/.test(location.search))localStorage.setItem('yu_me','1');if(/[?&]me=0/.test(location.search))localStorage.removeItem('yu_me')}catch(e){}
+  var yuMe=false;try{yuMe=localStorage.getItem('yu_me')==='1'}catch(e){}
+  if (location.hostname === 'hny04094.github.io' && !yuMe) {
+    var gs = document.createElement('script'); gs.async = true;
+    gs.src = 'https://www.googletagmanager.com/gtag/js?id=G-6E7DW7782F';
+    document.head.appendChild(gs);
+    gtag('js', new Date());
+    gtag('config', 'G-6E7DW7782F');
+    // 문의 버튼 클릭 집계: 전화, 카카오톡, 이메일
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
+      var h = a.getAttribute('href');
+      var t = h.indexOf('tel:') === 0 ? 'phone' : h.indexOf('pf.kakao.com') > -1 ? 'kakao' : h.indexOf('mailto:') === 0 ? 'email' : '';
+      if (t) gtag('event', 'contact_click', { method: t });
+      // 상담 버튼, 메뉴 클릭: 어느 페이지 어느 위치에서 눌렀는지
+      var sec = a.closest('section,header,footer,.kfab'); var pos = sec ? (sec.id || sec.className.split(' ').pop() || sec.tagName.toLowerCase()) : '';
+      if (/#contact$/.test(h)) gtag('event', 'cta_click', { from_page: location.pathname.split('/').pop() || 'index.html', position: pos });
+      else if (a.closest('#qgrid,#start,#who')) gtag('event', 'menu_click', { target: h, position: pos });
+    });
+    // 상담 신청서: 쓰기 시작
+    document.addEventListener('focusin', function (e) {
+      var f = e.target.closest && e.target.closest('form#f'); if (!f || f.dataset.started) return;
+      f.dataset.started = '1'; gtag('event', 'form_start', { form_lang: f.dataset.lang || 'ko' });
+    });
+  }
+</script>
+<title>반려동물 사료·간식 수입 절차 · 성분등록과 수입신고 | 유한나 관세사</title>
+<meta name="description" content="강아지·고양이 사료와 간식을 수입해 팔려면 시·도에 성분등록을 하고, 통관 전까지 신고단체에 사료 수입신고를 합니다. 첨부 서류, 한글 표시, 동물성 원료 검역을 안내합니다.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="tdm-reservation" content="1">
+<meta name="tdm-policy" content="https://hny04094.github.io/yu-customs/content-policy.html">
+<link rel="canonical" href="https://hny04094.github.io/yu-customs/guide-petfood-import.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="유한나 관세사">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="반려동물 사료·간식 수입 절차 · 성분등록과 수입신고 | 유한나 관세사">
+<meta property="og:description" content="강아지·고양이 사료와 간식을 수입해 팔려면 시·도에 성분등록을 하고, 통관 전까지 신고단체에 사료 수입신고를 합니다. 첨부 서류, 한글 표시, 동물성 원료 검역을 안내합니다.">
+<meta property="og:url" content="https://hny04094.github.io/yu-customs/guide-petfood-import.html">
+<meta property="og:image" content="https://hny04094.github.io/yu-customs/img/og-guide-petfood-import.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- 네이버·구글 소유 확인 코드는 이 아래에 넣습니다 -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://hny04094.github.io/yu-customs/guide-petfood-import.html#article", "headline": "반려동물 사료·간식 수입 절차", "description": "강아지·고양이 사료와 간식을 수입해 팔려면 시·도에 성분등록을 하고, 통관 전까지 신고단체에 사료 수입신고를 합니다. 첨부 서류, 한글 표시, 동물성 원료 검역을 안내합니다.", "url": "https://hny04094.github.io/yu-customs/guide-petfood-import.html", "mainEntityOfPage": "https://hny04094.github.io/yu-customs/guide-petfood-import.html", "inLanguage": "ko-KR", "datePublished": "2026-12-30", "dateModified": "2026-12-30", "image": "https://hny04094.github.io/yu-customs/img/og-guide-petfood-import.jpg", "author": {"@type": "Person", "@id": "https://hny04094.github.io/yu-customs/#founder", "name": "유한나", "jobTitle": "관세사", "url": "https://hny04094.github.io/yu-customs/about.html"}, "publisher": {"@id": "https://hny04094.github.io/yu-customs/#org"}, "isPartOf": {"@id": "https://hny04094.github.io/yu-customs/#website"}, "about": "반려동물 사료·간식 수입", "citation": ["https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%82%AC%EB%A3%8C%EA%B4%80%EB%A6%AC%EB%B2%95", "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%82%AC%EB%A3%8C%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%A0%9C12%EC%A1%B0", "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%82%AC%EB%A3%8C%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%A0%9C13%EC%A1%B0", "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%82%AC%EB%A3%8C%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%A0%9C19%EC%A1%B0", "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%82%AC%EB%A3%8C%EA%B4%80%EB%A6%AC%EB%B2%95%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99", "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%82%AC%EB%A3%8C%EA%B4%80%EB%A6%AC%EB%B2%95%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99/%EC%A0%9C20%EC%A1%B0"], "usageInfo": "https://hny04094.github.io/yu-customs/content-policy.html", "copyrightHolder": {"@type": "Person", "name": "유한나"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://hny04094.github.io/yu-customs/"}, {"@type": "ListItem", "position": 2, "name": "통관 안내", "item": "https://hny04094.github.io/yu-customs/guide.html"}, {"@type": "ListItem", "position": 3, "name": "반려동물 사료·간식 수입", "item": "https://hny04094.github.io/yu-customs/guide-petfood-import.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "간식도 사료로 보나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 동물이 먹는 제품이므로 간식도 사료관리법에 따라 준비합니다. 제품 종류에 따라 등록 구분이 달라집니다."}}, {"@type": "Question", "name": "성분등록은 제품마다 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "수입하려는 사료의 종류와 성분을 등록하는 절차입니다. 성분이 다른 제품이 여러 개면 제품 목록을 먼저 보내 주세요. 몇 건으로 나눌지 확인해 드립니다."}}, {"@type": "Question", "name": "한 번 등록하면 계속 쓸 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "등록한 사료를 정당한 이유 없이 1년 이상 수입하지 않으면 등록이 취소될 수 있습니다. 다음 수입 일정과 함께 관리하세요."}}, {"@type": "Question", "name": "포장에는 무엇을 표시하나요?", "acceptedAnswer": {"@type": "Answer", "text": "성분등록 사항, 유통기한, 사용할 때 주의사항 등 농림축산식품부령으로 정한 항목을 표시합니다."}}], "usageInfo": "https://hny04094.github.io/yu-customs/content-policy.html", "copyrightHolder": {"@type": "Person", "name": "유한나"}}]}</script>
+<link rel="preload" as="image" href="img/d-import-m.webp" media="(max-width:700px)" fetchpriority="high">
+<link rel="preload" as="image" href="img/d-import.webp" media="(min-width:701px)" fetchpriority="high">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"></noscript>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-topic="검역·요건 확인">
+<a class="skip" href="#main">본문 바로가기</a>
+<header>
+  <div class="in">
+    <a class="logo" href="index.html"><i></i>유한나 관세사</a>
+    <nav aria-label="주요 메뉴">
+      <a href="index.html#service">서비스</a>
+      <a href="pricing.html">비용</a>
+      <a href="refund.html">관세환급</a>
+      <a href="guide.html" aria-current="page">통관 안내</a>
+      <a href="tracking.html">화물추적</a>
+      <a href="faq.html">자주 묻는 질문</a>
+      <a href="about.html">관세사 소개</a>
+    </nav>
+    <a class="hlang" href="en.html" lang="en" aria-label="English and other languages">EN<span class="hlg"> · Global</span></a>
+    <a class="btn" href="index.html#contact">무료 상담 신청</a>
+  </div>
+</header>
+<main>
+
+<section id="main" class="band dk dhero" style="--ph:url(img/d-check.webp);--phm:url(img/d-check-m.webp)">
+  <div class="in">
+    <p class="crumb"><a href="index.html">홈</a> › <a href="guide.html">통관 안내</a> › 반려동물 사료·간식 수입</p>
+    <span class="tag">강아지·고양이 사료</span>
+    <h1>반려동물 사료·간식 수입 절차</h1>
+    <p class="sub">성분등록을 먼저 하고, 통관 전까지 사료 수입신고를 마칩니다.</p>
+    <div class="cta"><a class="btn" href="https://pf.kakao.com/_cinkX/chat" target="_blank" rel="noopener">카카오톡으로 물어보기</a><a class="btn ghost" href="tel:0312877457">전화 031-287-7457 <small>(내선 203)</small></a></div>
+  </div>
+</section>
+<div class="band tocband"><div class="in"><nav class="toc" aria-label="이 페이지 순서"><b>이 글의 순서</b><a href="#sum">핵심 답변</a><a href="#steps">진행 순서</a><a href="#fees">수수료</a><a href="#faq">자주 묻는 질문</a></nav></div></div>
+<section id="sum" class="band">
+  <div class="in">
+    <h2>강아지 간식을 수입해 팔려면 어떤 절차를 거치나요?</h2>
+    <div class="dl" style="grid-template-columns:minmax(0,1fr)"><div><span><h3>핵심 답변</h3><p>반려동물 사료와 간식에는 사료관리법이 적용됩니다. 수입업자는 시·도지사에게 제품의 종류와 성분을 등록하고, 고시에서 정한 사료는 통관 전까지 농림축산식품부가 위탁한 신고단체에 수입신고를 합니다. 판매할 포장에는 성분등록 사항, 유통기한, 주의사항을 표시합니다. 고기나 유제품 같은 동물성 원료가 들어 있으면 동물검역 대상인지 계약 전에 확인하세요.</p></span></div></div>
+    <div class="dcols" style="margin-top:20px"><div class="dbox"><h3>공급처에서 받을 자료</h3><ul><li>원료 목록과 배합 비율</li><li>성분 분석표 (조단백, 조지방, 수분 등)</li><li>동물성 원료의 종류와 원산지</li><li>제조공장 이름과 주소, 제조 공정</li><li>포장 사진과 유통기한</li></ul></div><div class="dbox" style="background:var(--orbg)"><h3>사료 수입신고에 내는 서류</h3><ul><li>사료성분등록증 사본</li><li>한글로 표시된 포장지 또는 내용 설명서</li><li>상업송장 (인보이스)</li><li>질병 예방을 위해 고시로 정한 서류</li></ul><small>검정 항목 일부를 면제받으려면 사료검정증명서도 함께 냅니다.</small></div></div>
+<aside class="asknow" aria-label="바로 문의"><p><b>우리 물품은 어떤지 궁금하신가요?</b>제품 원료와 제조국을 알려 주시면 성분등록과 검역에 필요한 자료를 알려 드립니다. 첫 상담은 무료입니다.</p><div><a class="btn" href="https://pf.kakao.com/_cinkX/chat" target="_blank" rel="noopener">카카오톡으로 물어보기</a><a class="btn ghost" href="tel:0312877457">전화 031-287-7457 <small>(내선 203)</small></a><a class="btn ghost" href="mailto:hny0409@cacustoms.co.kr?subject=%5B%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80%20%EB%AC%B8%EC%9D%98%5D%20%EB%B0%98%EB%A0%A4%EB%8F%99%EB%AC%BC%20%EC%82%AC%EB%A3%8C%C2%B7%EA%B0%84%EC%8B%9D%20%EC%88%98%EC%9E%85%20%EC%A0%88%EC%B0%A8&amp;body=%ED%9A%8C%EC%82%AC%EB%AA%85%20%EB%98%90%EB%8A%94%20%EC%84%B1%ED%95%A8%3A%0A%EC%97%B0%EB%9D%BD%EC%B2%98%3A%0A%ED%92%88%EB%AA%A9%3A%0A%EC%88%98%EC%9E%85%C2%B7%EC%88%98%EC%B6%9C%20%EA%B5%AD%EA%B0%80%3A%0A%EA%B6%81%EA%B8%88%ED%95%9C%20%EC%A0%90%3A%0A">이메일 쓰기</a></div></aside>
+  </div>
+</section>
+<section id="steps" class="band alt">
+  <div class="in">
+    <h2>반려동물 사료·간식 수입 진행 순서</h2>
+    <ol class="dsteps"><li><div><h3>원료와 제조국 확인</h3><p>원료 목록과 제조국을 받아 수입할 수 있는 제품인지 먼저 확인합니다.</p></div></li><li><div><h3>검역 대상 확인</h3><p>동물성 원료가 들어 있으면 수출국에서 받아야 할 검역증명서가 있는지 확인합니다.</p></div></li><li><div><h3>성분등록</h3><p>시·도지사에게 사료의 종류와 성분을 등록합니다.</p></div></li><li><div><h3>한글 표시 준비</h3><p>성분등록 사항, 유통기한, 주의사항을 넣어 포장이나 스티커 문안을 만듭니다.</p></div></li><li><div><h3>사료 수입신고</h3><p>통관 전까지 신고단체에 신고하고 사료수입신고필증을 받습니다.</p></div></li><li><div><h3>세관 수입신고</h3><p>요건 서류를 갖춰 세관에 수입신고를 하고 관세와 부가세를 냅니다.</p></div></li></ol>
+    <div class="dl" style="grid-template-columns:minmax(0,1fr);margin-top:24px"><div><span><h3>샘플을 보내기 전에 원료 목록부터 받으세요</h3><p>같은 간식이라도 닭고기, 우유, 곡물 중 무엇이 들어 있는지에 따라 필요한 서류가 달라집니다. 원료 목록과 제조국만 있어도 먼저 확인할 수 있습니다.</p></span></div></div>
+  </div>
+</section>
+<section id="fees" class="band">
+  <div class="in">
+    <h2>사료 수입 수수료는 얼마인가요?</h2>
+    
+    <div class="ptw"><table class="ptb pt3"><thead><tr><th>업무</th><th>수수료</th><th>기준</th></tr></thead><tbody><tr><th scope="row">수입통관</th><td data-l="수수료" class="pr">30,000원부터</td><td data-l="기준">과세가격(CIF)의 0.2% · 과세가격 1,500만 원까지는 최소 30,000원</td></tr><tr><th scope="row">성분등록, 사료 수입신고, 검역 확인</th><td data-l="수수료" class="pr">상담 후 안내</td><td data-l="기준">원료와 품목 수에 따라</td></tr><tr><th scope="row">세관 검사 입회</th><td data-l="수수료" class="pr">50,000원부터</td><td data-l="기준">검사 대상으로 선별된 경우, 검사 1회</td></tr></tbody></table></div>
+    <p class="src">부가세 별도 · 2026년 12월 기준 · 관세·부가세 등 세금과 운송·검사기관 비용은 따로입니다. <a href="pricing.html#detail">전체 수수료 보기 →</a></p>
+  </div>
+</section>
+<section id="faq" class="band alt">
+  <div class="in">
+    <h2>반려동물 사료·간식 수입 자주 묻는 질문</h2>
+    <div class="faq"><details><summary>간식도 사료로 보나요?</summary><p>네. 동물이 먹는 제품이므로 간식도 사료관리법에 따라 준비합니다. 제품 종류에 따라 등록 구분이 달라집니다.</p></details><details><summary>성분등록은 제품마다 하나요?</summary><p>수입하려는 사료의 종류와 성분을 등록하는 절차입니다. 성분이 다른 제품이 여러 개면 제품 목록을 먼저 보내 주세요. 몇 건으로 나눌지 확인해 드립니다.</p></details><details><summary>한 번 등록하면 계속 쓸 수 있나요?</summary><p>등록한 사료를 정당한 이유 없이 1년 이상 수입하지 않으면 등록이 취소될 수 있습니다. 다음 수입 일정과 함께 관리하세요.</p></details><details><summary>포장에는 무엇을 표시하나요?</summary><p>성분등록 사항, 유통기한, 사용할 때 주의사항 등 농림축산식품부령으로 정한 항목을 표시합니다.</p></details></div>
+    <p class="src" style="margin-top:20px">근거: <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%82%AC%EB%A3%8C%EA%B4%80%EB%A6%AC%EB%B2%95" target="_blank" rel="noopener">「사료관리법」</a> <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%82%AC%EB%A3%8C%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%A0%9C12%EC%A1%B0" target="_blank" rel="noopener">제12조</a>(사료의 성분등록 및 취소), <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%82%AC%EB%A3%8C%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%A0%9C13%EC%A1%B0" target="_blank" rel="noopener">제13조</a>(사료의 표시사항), <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%82%AC%EB%A3%8C%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%A0%9C19%EC%A1%B0" target="_blank" rel="noopener">제19조</a>(사료의 수입신고 등) · <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%82%AC%EB%A3%8C%EA%B4%80%EB%A6%AC%EB%B2%95%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99" target="_blank" rel="noopener">「사료관리법 시행규칙」</a> <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%82%AC%EB%A3%8C%EA%B4%80%EB%A6%AC%EB%B2%95%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99/%EC%A0%9C20%EC%A1%B0" target="_blank" rel="noopener">제20조</a>(사료의 수입신고) · 개별 사안은 품목과 거래 조건에 따라 달라질 수 있습니다.</p>
+    <p style="margin-top:28px;font-weight:600">함께 보면 좋은 업무</p>
+    <div class="related"><a href="check.html">검역·요건 확인</a><a href="guide-first-import.html">처음 수입할 때 절차</a><a href="guide-small-business-import.html">개인사업자 수입통관</a><a href="guide-customs-hold.html">통관 보류 대응</a><a href="guide-customs-cost.html">통관 비용</a></div>
+    <p style="margin-top:20px"><button type="button" class="rq-chip" data-share>이 글 공유하기</button></p>
+  </div>
+</section>
+<section class="band dk endcta">
+  <div class="in">
+    <h2>원료 목록을 먼저 보내 주세요</h2>
+    <p class="lead" style="margin-inline:auto">제조국과 원료를 알려 주시면 필요한 등록과 검역, 통관 비용을 관세사가 확인해 드립니다.</p>
+    <div class="cta" style="justify-content:center"><a class="btn" href="https://pf.kakao.com/_cinkX/chat" target="_blank" rel="noopener">카카오톡으로 물어보기</a><a class="btn ghost" href="tel:0312877457">전화 031-287-7457 <small>(내선 203)</small></a></div>
+  </div>
+</section>
+</main>
+<footer class="band" style="padding-block:28px;background:var(--soft)">
+  <div class="in" style="display:block">
+    <p><b>유한나 관세사</b> · 우리 회사 통관 전담팀</p>
+    <p style="margin-top:4px">관세사 유한나 (천안관세법인 소속) · 031-287-7457 (내선 203) · hny0409@cacustoms.co.kr</p>
+    <p style="margin-top:4px"><a href="suwon.html">천안관세법인 수원사무소</a> · 경기 수원시 영통구 반달로 110 남일빌딩 4층 402호, 403호 · <a href="https://naver.me/F6QrWlhT" target="_blank" rel="noopener">네이버 지도</a></p>
+    <p style="margin-top:4px"><a href="https://pf.kakao.com/_cinkX" target="_blank" rel="noopener">카카오톡 상담</a> · <a href="https://www.youtube.com/@%EC%9C%A0%EA%B4%80%EC%84%B8%EC%82%ACTV" target="_blank" rel="noopener">유튜브 유관세사TV</a> · <a href="https://blog.naver.com/hnhn9449" target="_blank" rel="noopener">네이버 블로그</a></p>
+    <p style="margin-top:4px">작성·감수 <a href="about.html" rel="author">유한나 관세사</a> · 최종 업데이트 2026년 12월 30일</p>
+    <p class="cr" style="margin-top:4px">© 유한나 관세사. 이 홈페이지의 글과 표를 허락 없이 옮기거나 AI 학습에 쓰는 것을 금합니다. <a href="content-policy.html">콘텐츠 이용 안내</a></p>
+    <p class="langsw" style="margin-top:6px"><a href="index.html" lang="ko">한국어</a> · <a href="en.html" lang="en">English</a> · <a href="zh-cn.html" lang="zh-Hans">简体中文</a> · <a href="zh-tw.html" lang="zh-Hant">繁體中文</a> · <a href="ja.html" lang="ja">日本語</a></p>
+  </div>
+</footer>
+<aside aria-label="빠른 문의"><a class="float kfab" id="fl" href="https://pf.kakao.com/_cinkX/chat" target="_blank" rel="noopener"><svg class="ki" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.48 3 2 6.58 2 11c0 2.84 1.86 5.33 4.66 6.75l-.95 3.48c-.08.3.26.54.52.37l4.13-2.73c.54.07 1.08.13 1.64.13 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>문의하기</a></aside>
+<script>(function(){var f=document.getElementById('fl');if(!f||!('IntersectionObserver' in window))return;var on=[];var io=new IntersectionObserver(function(es){es.forEach(function(e){var i=on.indexOf(e.target);if(e.isIntersecting&&i<0)on.push(e.target);if(!e.isIntersecting&&i>-1)on.splice(i,1)});f.classList.toggle('off',on.length>0)});[].forEach.call(document.querySelectorAll('#contact,.endcta,footer'),function(x){io.observe(x)})})();</script>
+<script src="tools.js" defer></script>
+<script src="protect.js" defer></script>
+</body>
+</html>

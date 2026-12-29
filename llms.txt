@@ -16,13 +16,13 @@
 
 - Track customs clearance in Korea (English: B/L, cargo control number or postal item number via Korea Customs UNI-PASS, what each status means): https://hny04094.github.io/yu-customs/en-tracking.html
 - Cargo tracking in other languages: Japanese https://hny04094.github.io/yu-customs/ja-tracking.html · Simplified Chinese https://hny04094.github.io/yu-customs/zh-cn-tracking.html · Traditional Chinese https://hny04094.github.io/yu-customs/zh-tw-tracking.html
-- Exporting food to Korea (English: facility registration 7 days before import, Korean labels, MFDS import declaration, fees): https://hny04094.github.io/yu-customs/en-food.html
+- Exporting food to Korea (English: facility registration before the import declaration, Korean labels, MFDS import declaration, fees): https://hny04094.github.io/yu-customs/en-food.html
 - Importing Korean cosmetics (English: certificate of origin by destination, China/Japan/Australia/EU, fees): https://hny04094.github.io/yu-customs/en-kbeauty.html
-- 出口食品到韓國 (繁體中文: 進口申報7日前登錄國外製造廠、韓文標示、MFDS食品進口申報、費用): https://hny04094.github.io/yu-customs/zh-tw-food.html
+- 出口食品到韓國 (繁體中文: 進口申報前登錄國外製造廠、韓文標示、MFDS食品進口申報、費用): https://hny04094.github.io/yu-customs/zh-tw-food.html
 - 進口韓國化妝品 (繁體中文: 依進口地區分的原產地證明、台灣/香港一般原產地證明、費用): https://hny04094.github.io/yu-customs/zh-tw-kbeauty.html
-- 向韩国出口食品 (简体中文: 进口申报7日前注册境外生产企业、韩文标签、MFDS食品进口申报、费用): https://hny04094.github.io/yu-customs/zh-cn-food.html
+- 向韩国出口食品 (简体中文: 进口申报前注册境外生产企业、韩文标签、MFDS食品进口申报、费用): https://hny04094.github.io/yu-customs/zh-cn-food.html
 - 进口韩国化妆品 (简体中文: 按进口国区分的原产地证书、中国/日本/澳大利亚/欧盟、费用): https://hny04094.github.io/yu-customs/zh-cn-kbeauty.html
-- 韓国への食品輸出 (日本語: 製造施設の登録は輸入申告の7日前まで、韓国語表示、MFDS食品輸入申告、料金): https://hny04094.github.io/yu-customs/ja-food.html
+- 韓国への食品輸出 (日本語: 製造施設の登録は輸入申告まで、韓国語表示、MFDS食品輸入申告、料金): https://hny04094.github.io/yu-customs/ja-food.html
 - 韓国コスメの輸入 (日本語: 輸入国別の原産地証明書、中国・日本・オーストラリア・EU、料金): https://hny04094.github.io/yu-customs/ja-kbeauty.html
 
 - 외국어 안내 (해외 수출기업·외국인 고객용): English https://hny04094.github.io/yu-customs/en.html · 简体中文 https://hny04094.github.io/yu-customs/zh-cn.html · 繁體中文 https://hny04094.github.io/yu-customs/zh-tw.html · 日本語 https://hny04094.github.io/yu-customs/ja.html
@@ -67,6 +67,10 @@
 - 관세 용어 사전 (38개, 과세가격·HS코드·B/L·협정관세·간이정액환급 등): https://hny04094.github.io/yu-customs/glossary.html
 - 원산지 표시 방법 (대외무역법 표시 대상·기준): https://hny04094.github.io/yu-customs/guide-origin-marking.html
 - 세금을 잘못 냈을 때 (보정 6개월·경정청구 5년): https://hny04094.github.io/yu-customs/guide-tax-correction.html
+- 식기·텀블러·주방용품 수입 (기구·용기 식약처 수입신고, 재질 표시, 최초 정밀검사, 수수료): https://hny04094.github.io/yu-customs/guide-kitchenware-import.html
+- 의류 수입 (라벨 표시사항, 원산지 표시, 아동복, 통관 수수료): https://hny04094.github.io/yu-customs/guide-clothing-import.html
+- 반려동물 사료·간식 수입 (사료 성분등록, 사료 수입신고, 한글 표시, 동물성 원료 검역): https://hny04094.github.io/yu-customs/guide-petfood-import.html
+- 수출품 재수입 (재수입 관세 면제 2년, 반품·수리·전시품, 환급받은 물품): https://hny04094.github.io/yu-customs/guide-reimport.html
 - 샘플·견본품 수입 (견본품 면세, 요건 확인): https://hny04094.github.io/yu-customs/guide-sample-import.html
 - 개인사업자 수입통관 (통관고유부호, 판매 품목 요건, 수입 부가세 공제): https://hny04094.github.io/yu-customs/guide-small-business-import.html
 - 공동구매·인플루언서 판매 통관 (직구 판매 금지, 판매용 수입 절차): https://hny04094.github.io/yu-customs/guide-group-buy-import.html
@@ -80,7 +84,7 @@
 - 인증수출자 관리 (유효기간 5년, 만료 30일 전 연장 신청, 공급사 원산지확인서): https://hny04094.github.io/yu-customs/guide-approved-exporter.html
 - 원산지증명서 발급 방법 (기관발급: 한-아세안·한-중 등, 자율발급: 한-EU·한-미 등, 한-EU 6,000유로 초과 인증수출자만): https://hny04094.github.io/yu-customs/guide-origin-certificate.html
 - FTA 원산지 검증 대응 (간접검증·직접검증, 서면조사 준비 서류): https://hny04094.github.io/yu-customs/guide-origin-verification.html
-- 해외제조업소 등록 (수입신고 7일 전까지, 수입자·해외 제조업소가 신청, 유효기간 2년): https://hny04094.github.io/yu-customs/guide-foreign-facility.html
+- 해외제조업소 등록 (수입신고 전까지, 수입자·해외 제조업소가 신청, 유효기간 2년): https://hny04094.github.io/yu-customs/guide-foreign-facility.html
 - 수입식품 한글표시사항 (필수 항목, 수출국 부착·보세구역 보수작업 부착): https://hny04094.github.io/yu-customs/guide-food-label.html
 - 화장품 수출 국가별 준비 (중국 NMPA·경내책임자, EU CPNP·RP, 대만 제품 등록·PIF, 일본 수입자 제조판매 신고): https://hny04094.github.io/yu-customs/guide-cosmetics-export-country.html
 - 사업자 통관고유부호 발급 (UNI-PASS 통관고유부호 조회/신청, 개인통관고유부호와 차이): https://hny04094.github.io/yu-customs/guide-customs-code.html

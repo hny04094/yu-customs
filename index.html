@@ -494,5 +494,19 @@
 }
 </script>
 <script>/* ux: 메뉴 끝 표시 */(function(){var n=document.querySelector('header nav');if(!n)return;function u(){n.classList.toggle('end',n.scrollLeft+n.clientWidth>=n.scrollWidth-4)}n.addEventListener('scroll',u,{passive:true});window.addEventListener('resize',u);u()})();</script>
+<script id="errfb">(function(){var f=document.getElementById('f'),e=document.getElementById('err');if(!f||!e)return;
+var L=(document.documentElement.lang||'ko').toLowerCase(),M='hny0409@cacustoms.co.kr';
+var T={ko:['전송이 잠시 안 되고 있습니다. 작성하신 내용은 그대로 있으니 아래 버튼으로 바로 보내 주세요.','이메일로 이 내용 보내기','카카오톡으로 상담하기','전화 031-287-7457 (내선 203)','[홈페이지 문의] '],
+en:['The form could not be sent right now. Your message is kept. Send it with one tap:','Send by email','KakaoTalk','Call +82-31-287-7457','[Website inquiry] '],
+ja:['ただいま送信できません。入力内容はそのまま残っています。下のボタンからメールで送ってください。','メールで送る','KakaoTalk','電話 +82-31-287-7457','[Website inquiry] '],
+'zh-hans':['暂时无法提交。您填写的内容仍保留，请点击下方按钮通过邮件发送。','通过邮件发送','KakaoTalk','电话 +82-31-287-7457','[Website inquiry] '],
+'zh-hant':['暫時無法送出。您填寫的內容仍保留，請點擊下方按鈕以電子郵件寄出。','以電子郵件寄出','KakaoTalk','電話 +82-31-287-7457','[Website inquiry] ']};
+var t=T[L]||T[L.split('-')[0]]||(L.indexOf('zh')==0?T['zh-hans']:T.en);
+function lab(x){var l=x.id&&f.querySelector('label[for="'+x.id+'"]');l=l||x.closest('label');return l?l.textContent.replace(/\s+/g,' ').trim():(x.placeholder||x.name||x.id)}
+function body(){var out=[];[].forEach.call(f.querySelectorAll('input,textarea,select'),function(x){if(x.id==='hp'||x.type==='hidden'||x.type==='submit')return;if(x.type==='checkbox'||x.type==='radio'){if(x.checked&&x.id!=='ag'&&x.id!=='mk')out.push('- '+lab(x));return}if(x.value&&x.value.trim())out.push(lab(x)+': '+x.value.trim())});return out.join('\n').slice(0,1500)}
+var busy=false;new MutationObserver(function(){if(e.hidden||busy)return;busy=true;var co=(f.querySelector('#co')||{}).value||'',nm=(f.querySelector('#nm')||f.querySelector('#cn')||{}).value||'';
+var href='mailto:'+M+'?subject='+encodeURIComponent(t[4]+(co||nm||''))+'&body='+encodeURIComponent(body());
+var Q='"',H='hr'+'ef=';e.innerHTML=t[0]+'<span style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px"><a class="btn" '+H+Q+href+Q+'>'+t[1]+'</a><a class="btn ghost" href="https://pf.kakao.com/_cinkX" target="_blank" rel="noopener">'+t[2]+'</a><a class="btn ghost" href="tel:+82312877457">'+t[3]+'</a></span>';
+if(window.gtag)gtag('event','form_fail',{language:L});setTimeout(function(){busy=false},50)}).observe(e,{attributes:true,attributeFilter:['hidden']})})();</script>
 </body>
 </html>

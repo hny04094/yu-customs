@@ -32,6 +32,7 @@
 
 
 
+- Track customs clearance in Korea (English: B/L, cargo control number or postal item number via Korea Customs UNI-PASS, what each status means): https://hny04094.github.io/yu-customs/en-tracking.html
 - Exporting food to Korea (English: facility registration 7 days before import, Korean labels, MFDS import declaration, fees): https://hny04094.github.io/yu-customs/en-food.html
 - Importing Korean cosmetics (English: certificate of origin by destination, China/Japan/Australia/EU, fees): https://hny04094.github.io/yu-customs/en-kbeauty.html
 - 出口食品到韓國 (繁體中文: 進口申報7日前登錄國外製造廠、韓文標示、MFDS食品進口申報、費用): https://hny04094.github.io/yu-customs/zh-tw-food.html

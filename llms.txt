@@ -49,6 +49,7 @@
 
 
 
+
 - 외국어 안내 (해외 수출기업·외국인 고객용): English https://hny04094.github.io/yu-customs/en.html · 简体中文 https://hny04094.github.io/yu-customs/zh-cn.html · 繁體中文 https://hny04094.github.io/yu-customs/zh-tw.html · 日本語 https://hny04094.github.io/yu-customs/ja.html
 
 ## 업무 안내
@@ -87,7 +88,7 @@
 - 인코텀즈와 과세가격 (FOB·CIF 계약별 관세 계산): https://hny04094.github.io/yu-customs/guide-incoterms-value.html
 
 ## 자주 묻는 질문
-- 관세·통관 자주 묻는 질문 160개 모음: https://hny04094.github.io/yu-customs/faq.html
+- 관세·통관 자주 묻는 질문 163개 모음: https://hny04094.github.io/yu-customs/faq.html
 - 관세 용어 사전 (38개, 과세가격·HS코드·B/L·협정관세·간이정액환급 등): https://hny04094.github.io/yu-customs/glossary.html
 - 원산지 표시 방법 (대외무역법 표시 대상·기준): https://hny04094.github.io/yu-customs/guide-origin-marking.html
 - 세금을 잘못 냈을 때 (보정 6개월·경정청구 5년): https://hny04094.github.io/yu-customs/guide-tax-correction.html
@@ -112,6 +113,7 @@
 - 건강기능식품 수입 (수입판매업 영업등록, 고시형·개별인정형 원료, 정밀검사, 한글표시): https://hny04094.github.io/yu-customs/guide-health-food-import.html
 - 관세사에게 통관 대행 맡기는 방법 (보낼 자료, 진행 순서, 포워더와 차이, 비용): https://hny04094.github.io/yu-customs/guide-hire-broker.html
 - 관세·부가세 납부 방법 (수입신고 수리일부터 15일 이내, 수리 전 납부, 세관장 발급 수입세금계산서와 매입세액 공제): https://hny04094.github.io/yu-customs/guide-tax-payment.html
+- 커피 원두 수입 (생두는 식물검역+식약처 수입신고, 볶은 원두는 식약처 수입신고와 해외제조업소 등록): https://hny04094.github.io/yu-customs/guide-coffee-import.html
 
 ## 바로 쓰는 도구
 - 수입 요건 자가진단 (물품 종류별 대표 요건): https://hny04094.github.io/yu-customs/check.html#rq

@@ -79,7 +79,7 @@
 - 처음 수입할 때 (사업자등록·통관고유부호부터 통관까지 7단계): https://hny04094.github.io/yu-customs/guide-first-import.html
 - 수입 관세 계산 방법 (관세=과세가격×관세율, 부가세=(과세가격+관세)×10%, 계산 예시): https://hny04094.github.io/yu-customs/guide-import-tax.html
 - 해외 전자상거래 수출 제도 변화 2026~2028 (EU 품목당 €3 관세 2026.7, 미국 소액면세 폐지 2027.7, 일본 해외 판매자 소비세 2028.4): https://hny04094.github.io/yu-customs/guide-ecommerce-export-rules.html
-- 인증수출자 관리 (유효기간 5년, 만료 30일 전 연장 신청, 협력사 원산지확인서): https://hny04094.github.io/yu-customs/guide-approved-exporter.html
+- 인증수출자 관리 (유효기간 5년, 만료 30일 전 연장 신청, 공급사 원산지확인서): https://hny04094.github.io/yu-customs/guide-approved-exporter.html
 
 ## 바로 쓰는 도구
 - 수입 요건 자가진단 (물품 종류별 대표 요건): https://hny04094.github.io/yu-customs/check.html#rq

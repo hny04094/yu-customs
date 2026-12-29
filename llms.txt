@@ -45,6 +45,8 @@
 
 
 
+
+
 - 외국어 안내 (해외 수출기업·외국인 고객용): English https://hny04094.github.io/yu-customs/en.html · 简体中文 https://hny04094.github.io/yu-customs/zh-cn.html · 繁體中文 https://hny04094.github.io/yu-customs/zh-tw.html · 日本語 https://hny04094.github.io/yu-customs/ja.html
 
 ## 업무 안내
@@ -83,7 +85,7 @@
 - 인코텀즈와 과세가격 (FOB·CIF 계약별 관세 계산): https://hny04094.github.io/yu-customs/guide-incoterms-value.html
 
 ## 자주 묻는 질문
-- 관세·통관 자주 묻는 질문 142개 모음: https://hny04094.github.io/yu-customs/faq.html
+- 관세·통관 자주 묻는 질문 154개 모음: https://hny04094.github.io/yu-customs/faq.html
 - 관세 용어 사전 (38개, 과세가격·HS코드·B/L·협정관세·간이정액환급 등): https://hny04094.github.io/yu-customs/glossary.html
 - 원산지 표시 방법 (대외무역법 표시 대상·기준): https://hny04094.github.io/yu-customs/guide-origin-marking.html
 - 세금을 잘못 냈을 때 (보정 6개월·경정청구 5년): https://hny04094.github.io/yu-customs/guide-tax-correction.html
@@ -103,6 +105,9 @@
 - 해외제조업소 등록 (수입신고 7일 전까지, 수입자·해외 제조업소가 신청, 유효기간 2년): https://hny04094.github.io/yu-customs/guide-foreign-facility.html
 - 수입식품 한글표시사항 (필수 항목, 수출국 부착·보세구역 보수작업 부착): https://hny04094.github.io/yu-customs/guide-food-label.html
 - 화장품 수출 국가별 준비 (중국 NMPA·경내책임자, EU CPNP·RP, 대만 제품 등록·PIF, 일본 수입자 제조판매 신고): https://hny04094.github.io/yu-customs/guide-cosmetics-export-country.html
+- 사업자 통관고유부호 발급 (UNI-PASS 통관고유부호 조회/신청, 개인통관고유부호와 차이): https://hny04094.github.io/yu-customs/guide-customs-code.html
+- 수입신고필증·수출신고필증 발급과 쓰임 (UNI-PASS 출력, 보관 수입 5년·수출 3년): https://hny04094.github.io/yu-customs/guide-declaration-certificate.html
+- 건강기능식품 수입 (수입판매업 영업등록, 고시형·개별인정형 원료, 정밀검사, 한글표시): https://hny04094.github.io/yu-customs/guide-health-food-import.html
 
 ## 바로 쓰는 도구
 - 수입 요건 자가진단 (물품 종류별 대표 요건): https://hny04094.github.io/yu-customs/check.html#rq

@@ -30,6 +30,8 @@
 
 
 
+- Exporting food to Korea (English: facility registration 7 days before import, Korean labels, MFDS import declaration, fees): https://hny04094.github.io/yu-customs/en-food.html
+
 - 외국어 안내 (해외 수출기업·외국인 고객용): English https://hny04094.github.io/yu-customs/en.html · 简体中文 https://hny04094.github.io/yu-customs/zh-cn.html · 繁體中文 https://hny04094.github.io/yu-customs/zh-tw.html · 日本語 https://hny04094.github.io/yu-customs/ja.html
 
 ## 업무 안내
@@ -68,7 +70,7 @@
 - 인코텀즈와 과세가격 (FOB·CIF 계약별 관세 계산): https://hny04094.github.io/yu-customs/guide-incoterms-value.html
 
 ## 자주 묻는 질문
-- 관세·통관 자주 묻는 질문 137개 모음: https://hny04094.github.io/yu-customs/faq.html
+- 관세·통관 자주 묻는 질문 138개 모음: https://hny04094.github.io/yu-customs/faq.html
 - 관세 용어 사전 (38개, 과세가격·HS코드·B/L·협정관세·간이정액환급 등): https://hny04094.github.io/yu-customs/glossary.html
 - 원산지 표시 방법 (대외무역법 표시 대상·기준): https://hny04094.github.io/yu-customs/guide-origin-marking.html
 - 세금을 잘못 냈을 때 (보정 6개월·경정청구 5년): https://hny04094.github.io/yu-customs/guide-tax-correction.html
@@ -85,7 +87,7 @@
 - 인증수출자 관리 (유효기간 5년, 만료 30일 전 연장 신청, 공급사 원산지확인서): https://hny04094.github.io/yu-customs/guide-approved-exporter.html
 - 원산지증명서 발급 방법 (기관발급: 한-아세안·한-중 등, 자율발급: 한-EU·한-미 등, 한-EU 6,000유로 초과 인증수출자만): https://hny04094.github.io/yu-customs/guide-origin-certificate.html
 - FTA 원산지 검증 대응 (간접검증·직접검증, 서면조사 준비 서류): https://hny04094.github.io/yu-customs/guide-origin-verification.html
-- 해외제조업소 등록 (수입식품 수입신고 전, 유효기간 2년, 만료 180일 전부터 연장 신청): https://hny04094.github.io/yu-customs/guide-foreign-facility.html
+- 해외제조업소 등록 (수입신고 7일 전까지, 수입자·해외 제조업소가 신청, 유효기간 2년): https://hny04094.github.io/yu-customs/guide-foreign-facility.html
 - 수입식품 한글표시사항 (필수 항목, 수출국 부착·보세구역 보수작업 부착): https://hny04094.github.io/yu-customs/guide-food-label.html
 
 ## 바로 쓰는 도구

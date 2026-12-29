@@ -638,7 +638,7 @@ input[type=checkbox],input[type=radio]{width:22px;height:22px;accent-color:#1F8F
 .float.kfab .ki{width:22px;height:22px}
 .float.kfab:focus-visible{outline:3px solid #0B7A5F;outline-offset:3px}
 :lang(ja) .float.kfab{font-size:12px;width:78px;height:78px}
-@media(max-width:900px){.float.kfab{width:64px;height:64px;padding:0;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));font-size:12px}.float.kfab .ki{width:20px;height:20px}:lang(ja) .float.kfab{width:72px;height:72px;font-size:11.5px}footer{padding-bottom:88px}}
+@media(max-width:900px){.float.kfab{width:56px;height:56px;gap:2px;padding:0;right:8px;bottom:calc(12px + env(safe-area-inset-bottom,0px));font-size:11px}.float.kfab .ki{width:18px;height:18px}:lang(ja) .float.kfab{width:68px;height:68px;font-size:10.5px}footer{padding-bottom:88px}}
 footer dd a,footer p a{display:inline-block;padding:4px 0}
 .vs table{width:100%}
 .vs caption{text-align:left;font-weight:700;font-size:17px;color:var(--ink);padding:14px 0 12px}

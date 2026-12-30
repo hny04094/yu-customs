@@ -63,7 +63,7 @@
 - 인코텀즈와 과세가격 (FOB·CIF 계약별 관세 계산): https://hny04094.github.io/yu-customs/guide-incoterms-value.html
 
 ## 자주 묻는 질문
-- 관세·통관 자주 묻는 질문 178개 모음: https://hny04094.github.io/yu-customs/faq.html
+- 관세·통관 자주 묻는 질문 186개 모음: https://hny04094.github.io/yu-customs/faq.html
 - 관세 용어 사전 (38개, 과세가격·HS코드·B/L·협정관세·간이정액환급 등): https://hny04094.github.io/yu-customs/glossary.html
 - 원산지 표시 방법 (대외무역법 표시 대상·기준): https://hny04094.github.io/yu-customs/guide-origin-marking.html
 - 세금을 잘못 냈을 때 (보정 6개월·경정청구 5년): https://hny04094.github.io/yu-customs/guide-tax-correction.html

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src 'self' https://cdn.jsdelivr.net; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com https://*.g.doubleclick.net https://www.google.com https://www.google.co.kr; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://*.g.doubleclick.net https://www.google.com https://www.google.co.kr https://api.web3forms.com https://yu-track.yucustoms.workers.dev; form-action 'self'; base-uri 'self'; object-src 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google 애널리틱스 (G-6E7DW7782F) · 실제 홈페이지 주소에서만 작동합니다 -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  try{if(/[?&]me=1/.test(location.search))localStorage.setItem('yu_me','1');if(/[?&]me=0/.test(location.search))localStorage.removeItem('yu_me')}catch(e){}
+  var yuMe=false;try{yuMe=localStorage.getItem('yu_me')==='1'}catch(e){}
+  if (location.hostname === 'hny04094.github.io' && !yuMe) {
+    var gs = document.createElement('script'); gs.async = true;
+    gs.src = 'https://www.googletagmanager.com/gtag/js?id=G-6E7DW7782F';
+    document.head.appendChild(gs);
+    gtag('js', new Date());
+    gtag('config', 'G-6E7DW7782F');
+    // 문의 버튼 클릭 집계: 전화, 카카오톡, 이메일
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
+      var h = a.getAttribute('href');
+      var t = h.indexOf('tel:') === 0 ? 'phone' : h.indexOf('pf.kakao.com') > -1 ? 'kakao' : h.indexOf('mailto:') === 0 ? 'email' : '';
+      if (t) gtag('event', 'contact_click', { method: t });
+      // 상담 버튼, 메뉴 클릭: 어느 페이지 어느 위치에서 눌렀는지
+      var sec = a.closest('section,header,footer,.kfab'); var pos = sec ? (sec.id || sec.className.split(' ').pop() || sec.tagName.toLowerCase()) : '';
+      if (/#contact$/.test(h)) gtag('event', 'cta_click', { from_page: location.pathname.split('/').pop() || 'index.html', position: pos });
+      else if (a.closest('#qgrid,#start,#who')) gtag('event', 'menu_click', { target: h, position: pos });
+    });
+    // 상담 신청서: 쓰기 시작
+    document.addEventListener('focusin', function (e) {
+      var f = e.target.closest && e.target.closest('form#f'); if (!f || f.dataset.started) return;
+      f.dataset.started = '1'; gtag('event', 'form_start', { form_lang: f.dataset.lang || 'ko' });
+    });
+  }
+</script>
+<title>중고차 수출 통관 절차 · 말소등록, 수출신고, 서류와 비용 | 유한나 관세사</title>
+<meta name="description" content="컨테이너로 보내는 중고차는 항만 보세구역에 넣은 뒤 수출신고합니다. 말소등록 서류, 수리 후 30일 안 선적, 말소 후 1년 안 수출 이행 신고, 통관 수수료(15,000원부터)를 안내합니다.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="tdm-reservation" content="1">
+<meta name="tdm-policy" content="https://hny04094.github.io/yu-customs/content-policy.html">
+<link rel="canonical" href="https://hny04094.github.io/yu-customs/guide-car-export.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="유한나 관세사">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="중고차 수출 통관 절차 · 말소등록, 수출신고, 서류와 비용 | 유한나 관세사">
+<meta property="og:description" content="컨테이너로 보내는 중고차는 항만 보세구역에 넣은 뒤 수출신고합니다. 말소등록 서류, 수리 후 30일 안 선적, 말소 후 1년 안 수출 이행 신고, 통관 수수료(15,000원부터)를 안내합니다.">
+<meta property="og:url" content="https://hny04094.github.io/yu-customs/guide-car-export.html">
+<meta property="og:image" content="https://hny04094.github.io/yu-customs/img/og-guide-car-export.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- 네이버·구글 소유 확인 코드는 이 아래에 넣습니다 -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://hny04094.github.io/yu-customs/guide-car-export.html#article", "headline": "중고차 수출 통관 절차와 서류", "description": "컨테이너로 보내는 중고차는 항만 보세구역에 넣은 뒤 수출신고합니다. 말소등록 서류, 수리 후 30일 안 선적, 말소 후 1년 안 수출 이행 신고, 통관 수수료(15,000원부터)를 안내합니다.", "url": "https://hny04094.github.io/yu-customs/guide-car-export.html", "mainEntityOfPage": "https://hny04094.github.io/yu-customs/guide-car-export.html", "inLanguage": "ko-KR", "datePublished": "2026-12-30", "dateModified": "2026-12-30", "image": "https://hny04094.github.io/yu-customs/img/og-guide-car-export.jpg", "author": {"@type": "Person", "@id": "https://hny04094.github.io/yu-customs/#founder", "name": "유한나", "jobTitle": "관세사", "url": "https://hny04094.github.io/yu-customs/about.html"}, "publisher": {"@id": "https://hny04094.github.io/yu-customs/#org"}, "isPartOf": {"@id": "https://hny04094.github.io/yu-customs/#website"}, "about": "중고차 수출 통관", "citation": ["https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%9E%90%EB%8F%99%EC%B0%A8%EA%B4%80%EB%A6%AC%EB%B2%95", "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%9E%90%EB%8F%99%EC%B0%A8%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%A0%9C13%EC%A1%B0", "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%9E%90%EB%8F%99%EC%B0%A8%EB%93%B1%EB%A1%9D%EB%A0%B9", "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%9E%90%EB%8F%99%EC%B0%A8%EB%93%B1%EB%A1%9D%EB%A0%B9/%EC%A0%9C31%EC%A1%B0", "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%9E%90%EB%8F%99%EC%B0%A8%EB%93%B1%EB%A1%9D%EB%A0%B9/%EC%A0%9C32%EC%A1%B0", "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%9E%90%EB%8F%99%EC%B0%A8%EB%93%B1%EB%A1%9D%EA%B7%9C%EC%B9%99", "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%9E%90%EB%8F%99%EC%B0%A8%EB%93%B1%EB%A1%9D%EA%B7%9C%EC%B9%99/%EC%A0%9C37%EC%A1%B0", "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%9E%90%EB%8F%99%EC%B0%A8%EB%93%B1%EB%A1%9D%EA%B7%9C%EC%B9%99/%EC%A0%9C41%EC%A1%B0", "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EC%84%B8%EB%B2%95", "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%A0%9C241%EC%A1%B0", "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%A0%9C243%EC%A1%B0", "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%A0%9C251%EC%A1%B0"], "usageInfo": "https://hny04094.github.io/yu-customs/content-policy.html", "copyrightHolder": {"@type": "Person", "name": "유한나"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://hny04094.github.io/yu-customs/"}, {"@type": "ListItem", "position": 2, "name": "통관 안내", "item": "https://hny04094.github.io/yu-customs/guide.html"}, {"@type": "ListItem", "position": 3, "name": "중고차 수출 통관", "item": "https://hny04094.github.io/yu-customs/guide-car-export.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "말소등록만 하고 수출을 못 하게 되면 어떻게 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "자동차해체재활용업자에게 폐차를 요청하거나, 신규등록을 신청해 다시 등록할 수 있습니다."}}, {"@type": "Question", "name": "중고차를 자동차운반선에 실은 뒤에 신고해도 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "배에 실은 뒤 신고할 수 있는 자동차는 자동차운반전용선박에 싣는 새 차로 정해져 있습니다. 중고차는 싣기 전에 수출신고를 마치세요."}}, {"@type": "Question", "name": "수출신고필증은 어디에 쓰나요?", "acceptedAnswer": {"@type": "Answer", "text": "수출 실적을 증명하고 부가세 영세율을 신고할 때 씁니다. 출항이 끝나면 수출이행으로 표시된 필증을 받을 수 있습니다. 받는 방법은 신고필증 발급에 정리했습니다."}}, {"@type": "Question", "name": "중고차를 수출할 때 관세를 내나요?", "acceptedAnswer": {"@type": "Answer", "text": "우리나라에서 수출할 때는 관세가 붙지 않습니다. 도착한 나라에서 내는 관세와 수입 조건은 나라마다 다르므로 계약 전에 바이어에게 확인하세요."}}, {"@type": "Question", "name": "세관에서 차를 검사하나요?", "acceptedAnswer": {"@type": "Answer", "text": "수출물품 검사는 생략하는 것이 원칙이고, 검사 대상으로 선별되면 주로 배에 싣는 곳의 보세구역에서 확인합니다. 서류의 차대번호와 실제 차량이 같은지 미리 맞춰 두세요."}}], "usageInfo": "https://hny04094.github.io/yu-customs/content-policy.html", "copyrightHolder": {"@type": "Person", "name": "유한나"}}]}</script>
+<link rel="preload" as="image" href="img/d-import-m.webp" media="(max-width:700px)" fetchpriority="high">
+<link rel="preload" as="image" href="img/d-import.webp" media="(min-width:701px)" fetchpriority="high">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"></noscript>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-topic="수출통관">
+<a class="skip" href="#main">본문 바로가기</a>
+<header>
+  <div class="in">
+    <a class="logo" href="index.html"><i></i>유한나 관세사</a>
+    <nav aria-label="주요 메뉴">
+      <a href="index.html#service">서비스</a>
+      <a href="pricing.html">비용</a>
+      <a href="refund.html">관세환급</a>
+      <a href="guide.html" aria-current="page">통관 안내</a>
+      <a href="tracking.html">화물추적</a>
+      <a href="faq.html">자주 묻는 질문</a>
+      <a href="about.html">관세사 소개</a>
+    </nav>
+    <a class="hlang" href="en.html" lang="en" aria-label="English and other languages">EN<span class="hlg"> · Global</span></a>
+    <a class="btn" href="index.html#contact">무료 상담 신청</a>
+  </div>
+</header>
+<main>
+
+<section id="main" class="band dk dhero" style="--ph:url(img/d-export.webp);--phm:url(img/d-export-m.webp)">
+  <div class="in">
+    <p class="crumb"><a href="index.html">홈</a> › <a href="guide.html">통관 안내</a> › 중고차 수출 통관</p>
+    <span class="tag">수출 말소등록·수출신고</span>
+    <h1>중고차 수출 통관 절차와 서류</h1>
+    <p class="sub">말소등록부터 수출신고, 선적, 수출 이행 신고까지 순서대로 정리했습니다.</p>
+    <div class="cta"><a class="btn" href="https://pf.kakao.com/_cinkX/chat" target="_blank" rel="noopener">카카오톡으로 물어보기</a><a class="btn ghost" href="tel:0312877457">전화 031-287-7457 <small>(내선 203)</small></a></div>
+  </div>
+</section>
+<div class="band tocband"><div class="in"><nav class="toc" aria-label="이 페이지 순서"><b>이 글의 순서</b><a href="#sum">핵심 답변</a><a href="#when">기한표</a><a href="#steps">진행 순서</a><a href="#fees">수수료</a><a href="#faq">자주 묻는 질문</a></nav></div></div>
+<section id="sum" class="band">
+  <div class="in">
+    <h2>중고차를 수출하려면 어떤 절차를 거치나요?</h2>
+    <div class="dl" style="grid-template-columns:minmax(0,1fr)"><div><span><h3>핵심 답변</h3><p>중고차 수출은 수출 말소등록, 세관 수출신고, 선적, 수출 이행 신고 순서로 진행합니다. 말소등록은 자동차 등록관청에 자동차등록증과 번호판을 반납하고 수출계약서 등을 내서 신청합니다. 수출신고는 배에 싣기 전에 하고, 컨테이너로 보내는 중고차는 항만 보세구역에 넣은 뒤 신고합니다. 신고가 수리되면 30일 안에 실어야 합니다. 선적이 끝나면 말소등록일부터 1년 안에 수출했다는 사실을 말소등록한 등록관청에 신고합니다.</p></span></div></div>
+    <div class="dcols" style="margin-top:20px"><div class="dbox"><h3>말소등록할 때 내는 서류</h3><ul><li>자동차말소등록신청서</li><li>자동차등록증과 등록번호판</li><li>수출신용장이나 수출계약서처럼 수출 예정을 증명하는 서류</li><li>저당권자 등 등록원부에 이해관계인이 있으면 승낙서 등</li><li>대리인이 신청하면 위임장과 위임한 사람의 신분증명서 사본</li></ul><small>저당이나 압류가 남아 있는지 자동차등록원부에서 먼저 확인하세요.</small></div><div class="dbox" style="background:var(--orbg)"><h3>수출신고를 맡길 때 보내 주실 자료</h3><ul><li>상업송장 (차량별 금액과 거래 조건)</li><li>포장명세서</li><li>말소등록사실증명서</li><li>차명, 연식, 차대번호</li><li>선적 일정과 포워더 연락처, 컨테이너 번호</li></ul><small>없는 자료는 상담 때 함께 확인해 드립니다.</small></div></div>
+<aside class="asknow" aria-label="바로 문의"><p><b>우리 물품은 어떤지 궁금하신가요?</b>차량 목록과 선적 예정일을 보내 주시면 필요한 서류와 신고 시점을 알려 드립니다. 첫 상담은 무료입니다.</p><div><a class="btn" href="https://pf.kakao.com/_cinkX/chat" target="_blank" rel="noopener">카카오톡으로 물어보기</a><a class="btn ghost" href="tel:0312877457">전화 031-287-7457 <small>(내선 203)</small></a><a class="btn ghost" href="mailto:hny0409@cacustoms.co.kr?subject=%5B%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80%20%EB%AC%B8%EC%9D%98%5D%20%EC%A4%91%EA%B3%A0%EC%B0%A8%20%EC%88%98%EC%B6%9C%20%ED%86%B5%EA%B4%80%20%EC%A0%88%EC%B0%A8&amp;body=%ED%9A%8C%EC%82%AC%EB%AA%85%20%EB%98%90%EB%8A%94%20%EC%84%B1%ED%95%A8%3A%0A%EC%97%B0%EB%9D%BD%EC%B2%98%3A%0A%ED%92%88%EB%AA%A9%3A%0A%EC%88%98%EC%9E%85%C2%B7%EC%88%98%EC%B6%9C%20%EA%B5%AD%EA%B0%80%3A%0A%EA%B6%81%EA%B8%88%ED%95%9C%20%EC%A0%90%3A%0A">이메일 쓰기</a></div><p class="askcp">무엇을 적을지 고민되시면 <button type="button" class="askcopy" data-t="안녕하세요, 홈페이지 보고 문의드립니다. (중고차 수출 통관 절차와 서류)&#10;품목:&#10;수입·수출 국가:&#10;금액이나 수량:&#10;궁금한 점:" onclick="var b=this;navigator.clipboard.writeText(b.dataset.t).then(function(){b.textContent='복사했습니다. 채팅창에 붙여 넣으세요';window.gtag&amp;&amp;gtag('event','ask_copy')},function(){b.textContent='품목, 국가, 금액, 궁금한 점을 적어 주세요'})">문의 양식 복사하기</button></p></aside>
+  </div>
+</section>
+<section id="when" class="band alt">
+  <div class="in">
+    <h2>중고차 수출에서 기억할 기한</h2>
+    <p class="lead">기한마다 내는 곳이 다릅니다. 말소등록과 수출 이행 신고는 자동차 등록관청에, 수출신고는 세관에 합니다.</p>
+    <div class="ptw"><table class="ptb pt3"><caption>단계별 기한과 근거</caption><thead><tr><th scope="col">할 일</th><th scope="col">기한</th><th scope="col">근거</th></tr></thead><tbody><tr><th scope="row">수출신고</th><td data-l="기한">배에 싣기 전 (컨테이너에 싣는 중고차는 항만 보세구역에 넣은 뒤)</td><td data-l="근거">관세법 제241조, 제243조</td></tr><tr><th scope="row">선적</th><td data-l="기한">수출신고가 수리된 날부터 30일 안 (승인을 받으면 1년 범위에서 연장)</td><td data-l="근거">관세법 제251조</td></tr><tr><th scope="row">수출 이행 신고</th><td data-l="기한">말소등록일부터 1년 안</td><td data-l="근거">자동차등록령 제32조</td></tr></tbody></table></div>
+    <p class="src">수출 이행 신고 기한을 9개월로 적은 안내가 남아 있습니다. 현행 자동차등록령 제32조는 1년으로 정하고 있습니다.</p>
+  </div>
+</section>
+<section id="steps" class="band alt">
+  <div class="in">
+    <h2>중고차 수출 통관 진행 순서</h2>
+    <ol class="dsteps"><li><div><h3>계약과 차량 정보 정리</h3><p>수출계약서와 차량 목록을 맞춥니다. 차대번호와 금액이 서류마다 같은지 먼저 확인합니다.</p></div></li><li><div><h3>수출 말소등록</h3><p>등록관청에 자동차등록증과 번호판을 반납하고 말소등록을 신청합니다. 말소등록사실증명서도 함께 받아 두세요.</p></div></li><li><div><h3>수출신고</h3><p>송장 등 서류를 갖춰 세관에 수출신고를 합니다. 컨테이너로 보낼 때는 차를 컨테이너에 넣어 항만 보세구역에 반입한 다음 신고합니다. 신고는 배에 싣는 단위(B/L)별로 합니다.</p></div></li><li><div><h3>선적</h3><p>컨테이너나 자동차운반선에 싣습니다. 수출신고가 수리된 날부터 30일 안에 실어야 하고, 일정이 밀리면 기한 전에 연장을 신청합니다.</p></div></li><li><div><h3>수출 이행 신고</h3><p>수출이행여부신고서에 수출 사실을 증명하는 서류를 붙여 말소등록한 등록관청에 냅니다. 행정 전산망으로 수출이 확인되면 신고한 것으로 봅니다.</p></div></li></ol>
+    <div class="dl" style="grid-template-columns:minmax(0,1fr);margin-top:24px"><div><span><h3>컨테이너로 보낼 때는 반입 정보부터 받아 두세요</h3><p>컨테이너에 넣어 수출하는 중고차는 배에 싣는 항만의 보세창고 같은 보세구역에 반입한 뒤 수출신고를 합니다(관세법 제243조제4항, 「수출 및 반송통관에 관한 고시」 별표 7). 신고서에 컨테이너 번호, 장치 장소, 반입번호를 적으므로, 반입이 끝나면 이 정보를 보내 주세요. 선적 마감에 맞춰 신고 시점을 함께 잡아 드립니다.</p></span></div></div>
+  </div>
+</section>
+<section id="fees" class="band">
+  <div class="in">
+    <h2>중고차 수출 통관 수수료는 얼마인가요?</h2>
+    <p class="feesum">수출신고 금액(FOB)이 800만 원이면 15,000원, 3,000만 원어치를 한 건으로 신고하면 45,000원입니다. 부가세는 따로이고, 말소등록과 운송·선적에 드는 비용은 포함되지 않습니다.</p>
+    <div class="ptw"><table class="ptb pt3"><thead><tr><th>업무</th><th>수수료</th><th>기준</th></tr></thead><tbody><tr><th scope="row">수출통관</th><td data-l="수수료" class="pr">15,000원부터</td><td data-l="기준">수출금액(FOB)의 0.15%, 1,000만 원 이하 수출이면 15,000원</td></tr><tr><th scope="row">수출신고 정정</th><td data-l="수수료" class="pr">10,000원부터</td><td data-l="기준">바로 고쳐지면 10,000원, 세관 심사를 거치면 30,000원</td></tr><tr><th scope="row">다품목 신고</th><td data-l="수수료" class="pr">협의</td><td data-l="기준">품목이나 규격이 많아 신고서가 길어질 때. 목록을 보고 미리 금액을 알려 드립니다</td></tr></tbody></table></div>
+    <p class="src">부가세 별도 · 2026년 12월 기준 · 관세·부가세 등 세금과 운송·검사기관 비용은 따로입니다. <a href="pricing.html#detail">전체 수수료 보기 →</a></p>
+  </div>
+</section>
+<section id="faq" class="band alt">
+  <div class="in">
+    <h2>중고차 수출 통관 자주 묻는 질문</h2>
+    <div class="faq"><details><summary>말소등록만 하고 수출을 못 하게 되면 어떻게 하나요?</summary><p>자동차해체재활용업자에게 폐차를 요청하거나, 신규등록을 신청해 다시 등록할 수 있습니다.</p></details><details><summary>중고차를 자동차운반선에 실은 뒤에 신고해도 되나요?</summary><p>배에 실은 뒤 신고할 수 있는 자동차는 자동차운반전용선박에 싣는 새 차로 정해져 있습니다. 중고차는 싣기 전에 수출신고를 마치세요.</p></details><details><summary>수출신고필증은 어디에 쓰나요?</summary><p>수출 실적을 증명하고 부가세 영세율을 신고할 때 씁니다. 출항이 끝나면 수출이행으로 표시된 필증을 받을 수 있습니다. 받는 방법은 <a href="guide-declaration-certificate.html">신고필증 발급</a>에 정리했습니다.</p></details><details><summary>중고차를 수출할 때 관세를 내나요?</summary><p>우리나라에서 수출할 때는 관세가 붙지 않습니다. 도착한 나라에서 내는 관세와 수입 조건은 나라마다 다르므로 계약 전에 바이어에게 확인하세요.</p></details><details><summary>세관에서 차를 검사하나요?</summary><p>수출물품 검사는 생략하는 것이 원칙이고, 검사 대상으로 선별되면 주로 배에 싣는 곳의 보세구역에서 확인합니다. 서류의 차대번호와 실제 차량이 같은지 미리 맞춰 두세요.</p></details></div>
+    <p class="src" style="margin-top:20px">근거: <a href="https://www.law.go.kr/%ED%96%89%EC%A0%95%EA%B7%9C%EC%B9%99/%EC%88%98%EC%B6%9C%EB%B0%8F%EB%B0%98%EC%86%A1%ED%86%B5%EA%B4%80%EC%97%90%EA%B4%80%ED%95%9C%EA%B3%A0%EC%8B%9C" target="_blank" rel="noopener">「수출 및 반송통관에 관한 고시」</a> 제6조~제8조, 별표 7, 제18조, 제27조, 제38조, 제65조 · <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%9E%90%EB%8F%99%EC%B0%A8%EA%B4%80%EB%A6%AC%EB%B2%95" target="_blank" rel="noopener">「자동차관리법」</a> <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%9E%90%EB%8F%99%EC%B0%A8%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%A0%9C13%EC%A1%B0" target="_blank" rel="noopener">제13조</a>(말소등록) · <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%9E%90%EB%8F%99%EC%B0%A8%EB%93%B1%EB%A1%9D%EB%A0%B9" target="_blank" rel="noopener">「자동차등록령」</a> <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%9E%90%EB%8F%99%EC%B0%A8%EB%93%B1%EB%A1%9D%EB%A0%B9/%EC%A0%9C31%EC%A1%B0" target="_blank" rel="noopener">제31조</a>(말소등록 신청), <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%9E%90%EB%8F%99%EC%B0%A8%EB%93%B1%EB%A1%9D%EB%A0%B9/%EC%A0%9C32%EC%A1%B0" target="_blank" rel="noopener">제32조</a>(수출 이행 여부의 신고) · <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%9E%90%EB%8F%99%EC%B0%A8%EB%93%B1%EB%A1%9D%EA%B7%9C%EC%B9%99" target="_blank" rel="noopener">「자동차등록규칙」</a> <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%9E%90%EB%8F%99%EC%B0%A8%EB%93%B1%EB%A1%9D%EA%B7%9C%EC%B9%99/%EC%A0%9C37%EC%A1%B0" target="_blank" rel="noopener">제37조</a>(말소등록 신청), <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%9E%90%EB%8F%99%EC%B0%A8%EB%93%B1%EB%A1%9D%EA%B7%9C%EC%B9%99/%EC%A0%9C41%EC%A1%B0" target="_blank" rel="noopener">제41조</a>(수출 이행 여부의 신고) · <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EC%84%B8%EB%B2%95" target="_blank" rel="noopener">「관세법」</a> <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%A0%9C241%EC%A1%B0" target="_blank" rel="noopener">제241조</a>(수출·수입 또는 반송의 신고), <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%A0%9C243%EC%A1%B0" target="_blank" rel="noopener">제243조</a>(신고의 요건), <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%A0%9C251%EC%A1%B0" target="_blank" rel="noopener">제251조</a>(수출신고수리물품의 적재 등) · 개별 사안은 품목과 거래 조건에 따라 달라질 수 있습니다.</p>
+    <p style="margin-top:28px;font-weight:600">함께 보면 좋은 업무</p>
+    <div class="related"><a href="guide-first-export.html">처음 수출할 때 절차</a><a href="export.html">수출통관</a><a href="guide-declaration-certificate.html">신고필증 발급</a><a href="guide-incoterms-value.html">인코텀즈와 과세가격</a><a href="guide-customs-code.html">통관고유부호 발급</a></div>
+    <p style="margin-top:20px"><button type="button" class="rq-chip" data-share>이 글 공유하기</button></p>
+  </div>
+</section>
+<section class="band dk endcta">
+  <div class="in">
+    <h2>선적 일정이 잡혔다면 먼저 보내 주세요</h2>
+    <p class="lead" style="margin-inline:auto">차량 목록과 선적 예정일을 알려 주시면 필요한 서류와 신고 시점, 수수료를 관세사가 확인해 드립니다.</p>
+    <div class="cta" style="justify-content:center"><a class="btn" href="https://pf.kakao.com/_cinkX/chat" target="_blank" rel="noopener">카카오톡으로 물어보기</a><a class="btn ghost" href="tel:0312877457">전화 031-287-7457 <small>(내선 203)</small></a></div>
+  </div>
+</section>
+</main>
+<footer class="band" style="padding-block:28px;background:var(--soft)">
+  <div class="in" style="display:block">
+    <p><b>유한나 관세사</b> · 우리 회사 통관 전담팀</p>
+    <p style="margin-top:4px">관세사 유한나 (천안관세법인 소속) · 031-287-7457 (내선 203) · hny0409@cacustoms.co.kr</p>
+    <p style="margin-top:4px"><a href="suwon.html">천안관세법인 수원사무소</a> · 경기 수원시 영통구 반달로 110 남일빌딩 4층 402호, 403호 · <a href="https://naver.me/F6QrWlhT" target="_blank" rel="noopener">네이버 지도</a></p>
+    <p style="margin-top:4px"><a href="https://pf.kakao.com/_cinkX" target="_blank" rel="noopener">카카오톡 상담</a> · <a href="https://www.youtube.com/@%EC%9C%A0%EA%B4%80%EC%84%B8%EC%82%ACTV" target="_blank" rel="noopener">유튜브 유관세사TV</a> · <a href="https://blog.naver.com/hnhn9449" target="_blank" rel="noopener">네이버 블로그</a></p>
+    <p style="margin-top:4px">작성·감수 <a href="about.html" rel="author">유한나 관세사</a> · 최종 업데이트 2026년 12월 30일</p>
+    <p class="cr" style="margin-top:4px">© 유한나 관세사. 이 홈페이지의 글과 표를 허락 없이 옮기거나 AI 학습에 쓰는 것을 금합니다. <a href="content-policy.html">콘텐츠 이용 안내</a></p>
+    <p class="langsw" style="margin-top:6px"><a href="index.html" lang="ko">한국어</a> · <a href="en.html" lang="en">English</a> · <a href="zh-cn.html" lang="zh-Hans">简体中文</a> · <a href="zh-tw.html" lang="zh-Hant">繁體中文</a> · <a href="ja.html" lang="ja">日本語</a></p>
+  </div>
+</footer>
+<aside aria-label="빠른 문의"><a class="float kfab" id="fl" href="https://pf.kakao.com/_cinkX/chat" target="_blank" rel="noopener"><svg class="ki" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.48 3 2 6.58 2 11c0 2.84 1.86 5.33 4.66 6.75l-.95 3.48c-.08.3.26.54.52.37l4.13-2.73c.54.07 1.08.13 1.64.13 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>문의하기</a></aside>
+<script>(function(){var f=document.getElementById('fl');if(!f||!('IntersectionObserver' in window))return;var on=[];var io=new IntersectionObserver(function(es){es.forEach(function(e){var i=on.indexOf(e.target);if(e.isIntersecting&&i<0)on.push(e.target);if(!e.isIntersecting&&i>-1)on.splice(i,1)});f.classList.toggle('off',on.length>0)});[].forEach.call(document.querySelectorAll('#contact,.endcta,footer'),function(x){io.observe(x)})})();</script>
+<script src="tools.js" defer></script>
+<script src="protect.js" defer></script>
+</body>
+</html>

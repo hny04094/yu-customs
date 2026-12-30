@@ -73,6 +73,9 @@
 - 수출품 재수입 (재수입 관세 면제 2년, 반품·수리·전시품, 환급받은 물품): https://hny04094.github.io/yu-customs/guide-reimport.html
 - 2027년 간이정액환급률표 (4,581개 품목 2026년·2027년 환급액 비교, 식품·화장품 표, 대상 기업 기준 8억 원): https://hny04094.github.io/yu-customs/guide-refund-rate.html
 - 한-에콰도르 협정 SECA (2026년 12월 28일 발효, 품목별 관세 철폐 시기, 원산지증명서 기관발급·자율발급, 운송 중 물품): https://hny04094.github.io/yu-customs/guide-ecuador-fta.html
+- 올리브유 수입 (HS 1509·1510 기본세율 5%, EU·튀르키예산 FTA 0%, 식약처 수입신고, 한글표시, 수수료): https://hny04094.github.io/yu-customs/guide-olive-oil-import.html
+- 중고차 수출 통관 (수출 말소등록 서류, 수출신고, 30일 안 선적, 말소 후 1년 안 수출 이행 신고, 수수료): https://hny04094.github.io/yu-customs/guide-car-export.html
+- 보세창고 (장치기간 6개월·2개월, 30일 안 수입신고, 가산세 대상, 화물 찾는 순서, 라벨 보수작업, 수수료): https://hny04094.github.io/yu-customs/guide-bonded-warehouse.html
 - 샘플·견본품 수입 (견본품 면세, 요건 확인): https://hny04094.github.io/yu-customs/guide-sample-import.html
 - 개인사업자 수입통관 (통관고유부호, 판매 품목 요건, 수입 부가세 공제): https://hny04094.github.io/yu-customs/guide-small-business-import.html
 - 공동구매·인플루언서 판매 통관 (직구 판매 금지, 판매용 수입 절차): https://hny04094.github.io/yu-customs/guide-group-buy-import.html

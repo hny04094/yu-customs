@@ -157,6 +157,12 @@
     <div class="faq"><details><summary>B/L 번호는 어디서 확인하나요?</summary><p>포워더나 선사·항공사에서 받은 B/L(선하증권)이나 AWB(항공화물운송장)에 적혀 있습니다. DHL·FedEx·UPS 같은 특송은 보통 운송장 번호로 조회합니다.</p></details><details><summary>Master B/L과 House B/L은 무엇이 다른가요?</summary><p>Master B/L은 선사·항공사가 포워더에게 발행하고, House B/L은 포워더가 화주에게 발행합니다. 화주는 보통 받은 House B/L 번호로 조회합니다.</p></details><details><summary>조회가 안 돼요.</summary><p>배나 비행기가 도착하기 전이면 정보가 아직 없을 수 있습니다. 번호에서 하이픈과 공백을 빼고, B/L 연도를 맞게 골랐는지 확인하세요. 그래도 안 되면 B/L 사본을 보내 주시면 확인해 드립니다.</p></details><details><summary>화물관리번호는 무엇인가요?</summary><p>세관이 화물마다 붙이는 관리 번호입니다. B/L 번호 대신 이 번호로도 같은 진행 정보를 조회할 수 있습니다.</p></details><details><summary>통관이 며칠째 멈춰 있어요.</summary><p>반입 뒤 진행이 멈췄다면 수입신고 서류나 검역·인증 같은 요건이 덜 갖춰졌을 수 있습니다. B/L 번호와 품목을 알려 주시면 관세사가 원인과 해결 순서를 확인해 드립니다.</p></details></div>
   </div>
 </section>
+<!-- phil:ask --><section class="band askmini" id="ask">
+  <div class="in">
+    <h2>더 궁금하신 점이 있으신가요?</h2>
+    <div class="ask" data-askbox><div class="ask-h"><b>평소 쓰는 말로 물어보세요</b><small>자주 묻는 질문과 안내 글에서 답을 찾아 드립니다</small></div><div class="ask-t" role="log" aria-label="질문과 답" tabindex="0"><div class="ask-c"><button type="button">B/L 번호는 어디서 확인하나요?</button><button type="button">Master B/L과 House B/L은 무엇이 다른가요?</button><button type="button">조회가 안 돼요.</button></div></div><form action="faq.html" aria-label="질문하기"><input type="text" name="q" maxlength="120" autocomplete="off" aria-label="궁금한 점" placeholder="예: 비용은 얼마예요?"><button class="btn" type="submit">물어보기</button></form><p class="ask-f">미리 써 둔 답에서 찾아 드립니다. 적으신 내용은 저장하지 않습니다. 우리 물건에 맞는 답은 유한나 관세사가 직접 드립니다.</p></div>
+  </div>
+</section><!-- /phil:ask -->
 <section class="band dk endcta">
   <div class="in">
     <h2>통관이 멈춰 있으면 물어보세요</h2>
@@ -210,6 +216,7 @@ if(a)run(a,document.getElementById('to-bl'),'bl');if(b)run(b,document.getElement
 <aside aria-label="빠른 문의"><a class="float kfab" id="fl" href="https://pf.kakao.com/_cinkX/chat" target="_blank" rel="noopener"><svg class="ki" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.48 3 2 6.58 2 11c0 2.84 1.86 5.33 4.66 6.75l-.95 3.48c-.08.3.26.54.52.37l4.13-2.73c.54.07 1.08.13 1.64.13 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>문의하기</a></aside>
 <script>(function(){var f=document.getElementById('fl');if(!f||!('IntersectionObserver' in window))return;var on=[];var io=new IntersectionObserver(function(es){es.forEach(function(e){var i=on.indexOf(e.target);if(e.isIntersecting&&i<0)on.push(e.target);if(!e.isIntersecting&&i>-1)on.splice(i,1)});f.classList.toggle('off',on.length>0)});[].forEach.call(document.querySelectorAll('#contact,.endcta,footer'),function(x){io.observe(x)})})();</script>
 <script src="tools.js" defer></script>
+<script src="ask.js" defer></script>
 <script src="protect.js" defer></script>
 </body>
 </html>

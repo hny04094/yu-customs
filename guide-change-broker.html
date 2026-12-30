@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src 'self' https://cdn.jsdelivr.net; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com https://*.g.doubleclick.net https://www.google.com https://www.google.co.kr; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://*.g.doubleclick.net https://www.google.com https://www.google.co.kr https://api.web3forms.com https://yu-track.yucustoms.workers.dev; form-action 'self'; base-uri 'self'; object-src 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google 애널리틱스 (G-6E7DW7782F) · 실제 홈페이지 주소에서만 작동합니다 -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  try{if(/[?&]me=1/.test(location.search))localStorage.setItem('yu_me','1');if(/[?&]me=0/.test(location.search))localStorage.removeItem('yu_me')}catch(e){}
+  var yuMe=false;try{yuMe=localStorage.getItem('yu_me')==='1'}catch(e){}
+  if (location.hostname === 'hny04094.github.io' && !yuMe) {
+    var gs = document.createElement('script'); gs.async = true;
+    gs.src = 'https://www.googletagmanager.com/gtag/js?id=G-6E7DW7782F';
+    document.head.appendChild(gs);
+    gtag('js', new Date());
+    gtag('config', 'G-6E7DW7782F');
+    // 문의 버튼 클릭 집계: 전화, 카카오톡, 이메일
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
+      var h = a.getAttribute('href');
+      var t = h.indexOf('tel:') === 0 ? 'phone' : h.indexOf('pf.kakao.com') > -1 ? 'kakao' : h.indexOf('mailto:') === 0 ? 'email' : '';
+      if (t) gtag('event', 'contact_click', { method: t });
+      // 상담 버튼, 메뉴 클릭: 어느 페이지 어느 위치에서 눌렀는지
+      var sec = a.closest('section,header,footer,.kfab'); var pos = sec ? (sec.id || sec.className.split(' ').pop() || sec.tagName.toLowerCase()) : '';
+      if (/#contact$/.test(h)) gtag('event', 'cta_click', { from_page: location.pathname.split('/').pop() || 'index.html', position: pos });
+      else if (a.closest('#qgrid,#start,#who')) gtag('event', 'menu_click', { target: h, position: pos });
+    });
+    // 상담 신청서: 쓰기 시작
+    document.addEventListener('focusin', function (e) {
+      var f = e.target.closest && e.target.closest('form#f'); if (!f || f.dataset.started) return;
+      f.dataset.started = '1'; gtag('event', 'form_start', { form_lang: f.dataset.lang || 'ko' });
+    });
+  }
+</script>
+<title>관세사 바꾸는 방법 · 옮기는 순서와 챙길 자료 | 유한나 관세사</title>
+<meta name="description" content="수입·수출신고는 건마다 맡기므로 다음 건부터 관세사를 바꿀 수 있습니다. 통관고유부호는 그대로 씁니다. 옮길 때 챙길 신고필증과 자료, 진행 중인 건을 다루는 순서, 수수료를 안내합니다.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="tdm-reservation" content="1">
+<meta name="tdm-policy" content="https://hny04094.github.io/yu-customs/content-policy.html">
+<link rel="canonical" href="https://hny04094.github.io/yu-customs/guide-change-broker.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="유한나 관세사">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="관세사 바꾸는 방법 · 옮기는 순서와 챙길 자료 | 유한나 관세사">
+<meta property="og:description" content="수입·수출신고는 건마다 맡기므로 다음 건부터 관세사를 바꿀 수 있습니다. 통관고유부호는 그대로 씁니다. 옮길 때 챙길 신고필증과 자료, 진행 중인 건을 다루는 순서, 수수료를 안내합니다.">
+<meta property="og:url" content="https://hny04094.github.io/yu-customs/guide-change-broker.html">
+<meta property="og:image" content="https://hny04094.github.io/yu-customs/img/og-guide-change-broker.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- 네이버·구글 소유 확인 코드는 이 아래에 넣습니다 -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://hny04094.github.io/yu-customs/guide-change-broker.html#article", "headline": "지금 맡기는 관세사를 바꾸고 싶을 때", "description": "수입·수출신고는 건마다 맡기므로 다음 건부터 관세사를 바꿀 수 있습니다. 통관고유부호는 그대로 씁니다. 옮길 때 챙길 신고필증과 자료, 진행 중인 건을 다루는 순서, 수수료를 안내합니다.", "url": "https://hny04094.github.io/yu-customs/guide-change-broker.html", "mainEntityOfPage": "https://hny04094.github.io/yu-customs/guide-change-broker.html", "inLanguage": "ko-KR", "datePublished": "2026-12-30", "dateModified": "2026-12-30", "image": "https://hny04094.github.io/yu-customs/img/og-guide-change-broker.jpg", "author": {"@type": "Person", "@id": "https://hny04094.github.io/yu-customs/#founder", "name": "유한나", "jobTitle": "관세사", "url": "https://hny04094.github.io/yu-customs/about.html"}, "publisher": {"@id": "https://hny04094.github.io/yu-customs/#org"}, "isPartOf": {"@id": "https://hny04094.github.io/yu-customs/#website"}, "about": "관세사 변경과 통관 위임", "citation": ["https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EC%84%B8%EB%B2%95", "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%A0%9C12%EC%A1%B0", "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%A0%9C38%EC%A1%B0%EC%9D%983", "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%A0%9C242%EC%A1%B0"], "usageInfo": "https://hny04094.github.io/yu-customs/content-policy.html", "copyrightHolder": {"@type": "Person", "name": "유한나"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://hny04094.github.io/yu-customs/"}, {"@type": "ListItem", "position": 2, "name": "통관 안내", "item": "https://hny04094.github.io/yu-customs/guide.html"}, {"@type": "ListItem", "position": 3, "name": "관세사 바꾸기", "item": "https://hny04094.github.io/yu-customs/guide-change-broker.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "통관고유부호도 새로 받아야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 통관고유부호는 회사에 부여된 번호라서 관세사를 바꿔도 그대로 씁니다. 번호를 모르시면 사업자등록증을 준비해 물어봐 주세요."}}, {"@type": "Question", "name": "지금 거래하는 곳에 미리 말해야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "정기 계약을 맺으셨다면 계약서의 해지 조건을 먼저 확인하세요. 건별로 맡기셨다면 진행 중인 건을 마무리한 뒤 신고필증과 원산지 서류를 받아 두시면 됩니다."}}, {"@type": "Question", "name": "다른 곳에서 신고한 건도 봐 주시나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 수입신고필증을 보내 주시면 더 낸 세금이나 놓친 FTA 세율이 있는지 무료로 먼저 확인해 드립니다."}}, {"@type": "Question", "name": "포워더가 연결해 준 관세사도 바꿀 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 운송은 포워더에게 그대로 맡기고 통관만 원하는 관세사에게 맡길 수 있습니다. 포워더에게 통관은 따로 맡긴다고 알려 주시면 됩니다."}}, {"@type": "Question", "name": "물건이 세관에 멈춰 있는데 지금 바꿔도 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "보류 통지와 신고 자료를 보내 주시면 상황부터 확인해 드립니다. 이미 신고한 건은 대응 기한이 있을 수 있으니 기한부터 봅니다."}}], "usageInfo": "https://hny04094.github.io/yu-customs/content-policy.html", "copyrightHolder": {"@type": "Person", "name": "유한나"}}]}</script>
+<link rel="preload" as="image" href="img/d-import-m.webp" media="(max-width:700px)" fetchpriority="high">
+<link rel="preload" as="image" href="img/d-import.webp" media="(min-width:701px)" fetchpriority="high">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"></noscript>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-topic="수입통관">
+<a class="skip" href="#main">본문 바로가기</a>
+<header>
+  <div class="in">
+    <a class="logo" href="index.html"><i></i>유한나 관세사</a>
+    <nav aria-label="주요 메뉴">
+      <a href="index.html#service">서비스</a>
+      <a href="pricing.html">비용</a>
+      <a href="refund.html">관세환급</a>
+      <a href="guide.html" aria-current="page">통관 안내</a>
+      <a href="tracking.html">화물추적</a>
+      <a href="faq.html">자주 묻는 질문</a>
+      <a href="about.html">관세사 소개</a>
+    </nav>
+    <a class="hlang" href="en.html" lang="en" aria-label="English and other languages">EN<span class="hlg"> · Global</span></a>
+    <a class="btn" href="index.html#contact">무료 상담 신청</a>
+  </div>
+</header>
+<main>
+
+<section id="main" class="band dk dhero" style="--ph:url(img/d-import.webp);--phm:url(img/d-import-m.webp)">
+  <div class="in">
+    <p class="crumb"><a href="index.html">홈</a> › <a href="guide.html">통관 안내</a> › 관세사 바꾸기</p>
+    <span class="tag">관세사 변경</span>
+    <h1>지금 맡기는 관세사를 바꾸고 싶을 때</h1>
+    <p class="sub">다음 수입이나 수출 한 건부터 옮겨 보실 수 있습니다. 최근 신고필증 한 장이면 시작됩니다.</p>
+    <div class="cta"><a class="btn" href="https://pf.kakao.com/_cinkX/chat" target="_blank" rel="noopener">카카오톡으로 물어보기</a><a class="btn ghost" href="tel:0312877457">전화 031-287-7457 <small>(내선 203)</small></a></div>
+  </div>
+</section>
+<div class="band tocband"><div class="in"><nav class="toc" aria-label="이 페이지 순서"><b>이 글의 순서</b><a href="#sum">핵심 답변</a><a href="#move">옮길 때 챙길 자료</a><a href="#steps">진행 순서</a><a href="#fees">수수료</a><a href="#faq">자주 묻는 질문</a></nav></div></div>
+<section id="sum" class="band">
+  <div class="in">
+    <h2>통관을 맡기던 관세사는 어떻게 바꾸나요?</h2>
+    <div class="dl" style="grid-template-columns:minmax(0,1fr)"><div><span><h3>핵심 답변</h3><p>수입신고와 수출신고는 건마다 맡기는 일이라 다음 건부터 다른 관세사에게 맡기시면 됩니다. 회사의 통관고유부호는 그대로 씁니다. 진행 중인 건은 지금 맡긴 곳에서 마무리하고, 최근 신고필증과 품목 자료를 새 관세사에게 보내면 이어서 진행할 수 있습니다.</p></span></div></div>
+    <div class="dcols" style="margin-top:20px"><div class="dbox"><h3>새 관세사에게 물어볼 것</h3><ul><li>누가 신고하고 누가 문의에 답하는지</li><li>비용을 신고 전에 알려 주는지</li><li>진행 상황을 언제 어떻게 알려 주는지</li><li>FTA와 환급도 함께 확인하는지</li></ul><small>유한나 관세사는 신고를 맡은 관세사가 문의도 직접 받고, 비용은 진행 전에 알려 드립니다.</small></div><div class="dbox" style="background:var(--orbg)"><h3>먼저 보내 주실 것</h3><ul><li>최근 수입신고필증이나 수출신고필증 한 장</li><li>자주 거래하는 품목과 나라</li><li>한 달에 몇 건쯤 들어오고 나가는지</li><li>지금 불편하신 점 한 줄</li></ul><small>신고필증 한 장만 보내 주셔도 됩니다. 나머지는 여쭤보며 정리하겠습니다.</small></div></div>
+<!-- phil:tm --><details class="tmb" open><summary>이 글에 나오는 말 6개, 쉬운 말로 보기</summary><dl><div><dt>신고필증</dt><dd>세관이 신고를 받아 주었다는 증명서입니다.</dd></div><div><dt>통관고유부호</dt><dd>회사가 수입하고 수출할 때 쓰는 고유 번호입니다.</dd></div><div><dt>경정청구</dt><dd>더 낸 세금을 돌려 달라고 신청하는 것입니다.</dd></div><div><dt>수리</dt><dd>세관이 신고를 받아 주어 통관이 끝났다는 뜻입니다.</dd></div><div><dt>원산지증명서</dt><dd>어느 나라에서 만들었는지 증명하는 서류입니다. FTA 세율을 받을 때 씁니다.</dd></div><div><dt>사후 적용</dt><dd>통관이 끝난 뒤에 FTA 세율을 신청해 차액을 돌려받는 것입니다.</dd></div></dl></details><!-- /phil:tm -->
+<aside class="asknow" aria-label="바로 문의"><p><b>우리 물품은 어떤지 궁금하신가요?</b>최근 신고필증 한 장을 보내 주시면 놓친 FTA나 환급이 있는지 보고 옮기는 순서를 알려 드립니다. 첫 상담은 무료입니다.</p><div><a class="btn" href="https://pf.kakao.com/_cinkX/chat" target="_blank" rel="noopener">카카오톡으로 물어보기</a><a class="btn ghost" href="tel:0312877457">전화 031-287-7457 <small>(내선 203)</small></a><a class="btn ghost" href="mailto:hny0409@cacustoms.co.kr?subject=%5B%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80%20%EB%AC%B8%EC%9D%98%5D%20%EA%B4%80%EC%84%B8%EC%82%AC%20%EB%B0%94%EA%BE%B8%EB%8A%94%20%EB%B0%A9%EB%B2%95&amp;body=%ED%9A%8C%EC%82%AC%EB%AA%85%20%EB%98%90%EB%8A%94%20%EC%84%B1%ED%95%A8%3A%0A%EC%97%B0%EB%9D%BD%EC%B2%98%3A%0A%ED%92%88%EB%AA%A9%3A%0A%EC%88%98%EC%9E%85%C2%B7%EC%88%98%EC%B6%9C%20%EA%B5%AD%EA%B0%80%3A%0A%EA%B6%81%EA%B8%88%ED%95%9C%20%EC%A0%90%3A%0A">이메일 쓰기</a></div><p class="askcp">무엇을 적을지 고민되시면 <button type="button" class="askcopy" data-t="안녕하세요, 홈페이지 보고 문의드립니다. (지금 맡기는 관세사를 바꾸고 싶을 때)&#10;품목:&#10;수입·수출 국가:&#10;금액이나 수량:&#10;궁금한 점:" onclick="var b=this;navigator.clipboard.writeText(b.dataset.t).then(function(){b.textContent='복사했습니다. 채팅창에 붙여 넣으세요';window.gtag&amp;&amp;gtag('event','ask_copy')},function(){b.textContent='품목, 국가, 금액, 궁금한 점을 적어 주세요'})">문의 양식 복사하기</button></p></aside>
+  </div>
+</section>
+<section id="move" class="band alt">
+  <div class="in">
+    <h2>옮길 때 어떤 자료를 챙기나요?</h2>
+    <p class="lead">지금 맡긴 곳에 아래 자료를 요청해 두시면 다음 관세사가 같은 내용을 다시 묻지 않아도 됩니다.</p>
+    <div class="ptw"><table class="ptb pt3"><caption>관세사를 바꿀 때 챙길 자료</caption><thead><tr><th scope="col">자료</th><th scope="col">어디에 쓰나요</th><th scope="col">기억할 기간</th></tr></thead><tbody><tr><th scope="row">수입신고필증</th><td data-l="쓰는 곳">품목번호와 세율 확인, 더 낸 세금 확인</td><td data-l="기간">5년 보관 · 경정청구는 납세신고일부터 5년</td></tr><tr><th scope="row">수출신고필증</th><td data-l="쓰는 곳">관세환급 신청</td><td data-l="기간">3년 보관 · 환급은 수출신고 수리일부터 5년</td></tr><tr><th scope="row">원산지증명서</th><td data-l="쓰는 곳">FTA 세율 적용, 늦게 받은 증명서의 사후 적용</td><td data-l="기간">사후 적용은 수입신고 수리일부터 1년</td></tr><tr><th scope="row">품목별 인증·검사 자료</th><td data-l="쓰는 곳">식품, 화장품, KC 제품의 다음 수입</td><td data-l="기간">인증서에 적힌 유효기간</td></tr></tbody></table></div>
+    <p class="src">환급까지 생각하신다면 수출신고필증도 5년은 보관해 두시는 편이 좋습니다. 필증을 잃어버리셨다면 <a href="guide-declaration-certificate.html">신고필증 다시 받는 방법</a>을 보세요.</p>
+  </div>
+</section>
+<section id="steps" class="band alt">
+  <div class="in">
+    <h2>관세사를 바꾸는 순서</h2>
+    <ol class="dsteps"><li><div><h3>최근 신고필증 보내기</h3><p>카카오톡이나 이메일로 최근 신고필증 한 장을 보내 주세요. 어떤 품목을 어떤 세율로 신고했는지 먼저 봅니다.</p></div></li><li><div><h3>놓친 것이 있는지 확인</h3><p>FTA 세율, 관세환급, <a href="guide-tax-correction.html">더 낸 세금</a> 가운데 챙길 것이 있는지 알려 드립니다. 이 확인은 무료입니다.</p></div></li><li><div><h3>비용 비교</h3><p><a href="pricing.html">수수료 표</a>를 보시고 지금 내시는 금액과 비교해 보세요. 맡기실 업무의 비용을 진행 전에 알려 드립니다.</p></div></li><li><div><h3>진행 중인 건 나누기</h3><p>이미 신고한 건은 지금 맡긴 곳에서 마무리하고, 아직 신고하지 않은 건부터 옮깁니다. 환급이나 인증수출자처럼 이어지는 업무는 진행 상태를 보고 옮길 시점을 정합니다.</p></div></li><li><div><h3>다음 한 건부터 맡기기</h3><p>한 건을 먼저 맡겨 보신 뒤 계속할지 정하셔도 됩니다. 정기 거래라면 품목 자료를 한 번 정리해 두고 다음 건부터 이어서 씁니다.</p></div></li></ol>
+    <div class="dl" style="grid-template-columns:minmax(0,1fr);margin-top:24px"><div><span><h3>한 건만 먼저 맡겨 보셔도 됩니다</h3><p>매달 다섯 건을 수입하는 회사라면 다음 달 첫 건만 옮겨 볼 수 있습니다. 그 한 건으로 답을 받는 방식, 비용 안내, 통관 뒤 정산 내역을 확인하고 나머지를 옮길지 정하시면 됩니다.</p></span></div></div>
+  </div>
+</section>
+<section id="fees" class="band">
+  <div class="in">
+    <h2>옮긴 뒤 통관 수수료는 얼마인가요?</h2>
+    <p class="feesum">과세가격 1,500만 원 이하인 물건의 수입통관은 30,000원, 수출금액 1,000만 원 이하인 수출통관은 15,000원입니다. 첫 상담과 지난 신고필증 확인은 무료이고, 부가세는 따로입니다.</p>
+    <div class="ptw"><table class="ptb pt3"><thead><tr><th>업무</th><th>수수료</th><th>기준</th></tr></thead><tbody><tr><th scope="row">수입통관</th><td data-l="수수료" class="pr">30,000원부터</td><td data-l="기준">과세가격(CIF)의 0.2%, 1,500만 원 이하 물건이면 30,000원</td></tr><tr><th scope="row">수출통관</th><td data-l="수수료" class="pr">15,000원부터</td><td data-l="기준">수출금액(FOB)의 0.15%, 1,000만 원 이하 수출이면 15,000원</td></tr><tr><th scope="row">FTA 협정관세 사후 적용 신청</th><td data-l="수수료" class="pr">30,000원</td><td data-l="기준">수입신고 수리 후, 건당</td></tr><tr><th scope="row">수입신고 정정</th><td data-l="수수료" class="pr">20,000원부터</td><td data-l="기준">세금이 그대로면 20,000원, 세금이 바뀌면 30,000원부터</td></tr></tbody></table></div>
+    <p class="src">부가세 별도 · 2026년 12월 기준 · 관세·부가세 등 세금과 운송·검사기관 비용은 따로입니다. <a href="pricing.html#detail">전체 수수료 보기 →</a></p>
+  </div>
+</section>
+<section id="faq" class="band alt">
+  <div class="in">
+    <h2>관세사 바꾸기 자주 묻는 질문</h2>
+    <div class="faq"><details><summary>통관고유부호도 새로 받아야 하나요?</summary><p>아니요. 통관고유부호는 회사에 부여된 번호라서 관세사를 바꿔도 그대로 씁니다. 번호를 모르시면 사업자등록증을 준비해 물어봐 주세요.</p></details><details><summary>지금 거래하는 곳에 미리 말해야 하나요?</summary><p>정기 계약을 맺으셨다면 계약서의 해지 조건을 먼저 확인하세요. 건별로 맡기셨다면 진행 중인 건을 마무리한 뒤 신고필증과 원산지 서류를 받아 두시면 됩니다.</p></details><details><summary>다른 곳에서 신고한 건도 봐 주시나요?</summary><p>네. 수입신고필증을 보내 주시면 더 낸 세금이나 놓친 FTA 세율이 있는지 무료로 먼저 확인해 드립니다.</p></details><details><summary>포워더가 연결해 준 관세사도 바꿀 수 있나요?</summary><p>네. 운송은 포워더에게 그대로 맡기고 통관만 원하는 관세사에게 맡길 수 있습니다. 포워더에게 통관은 따로 맡긴다고 알려 주시면 됩니다.</p></details><details><summary>물건이 세관에 멈춰 있는데 지금 바꿔도 되나요?</summary><p>보류 통지와 신고 자료를 보내 주시면 상황부터 확인해 드립니다. 이미 신고한 건은 대응 기한이 있을 수 있으니 기한부터 봅니다.</p></details></div>
+    <p class="src" style="margin-top:20px">근거: <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EC%84%B8%EB%B2%95" target="_blank" rel="noopener">「관세법」</a> <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%A0%9C12%EC%A1%B0" target="_blank" rel="noopener">제12조</a>(장부 등의 보관), <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%A0%9C38%EC%A1%B0%EC%9D%983" target="_blank" rel="noopener">제38조의3</a>(수정 및 경정), <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%A0%9C242%EC%A1%B0" target="_blank" rel="noopener">제242조</a>(수출·수입·반송 등의 신고인) · 개별 사안은 품목과 거래 조건에 따라 달라질 수 있습니다.</p>
+    <p style="margin-top:28px;font-weight:600">함께 보면 좋은 업무</p>
+    <div class="related"><a href="guide-hire-broker.html">처음 맡기는 방법</a><a href="guide-tax-correction.html">세액 정정</a><a href="guide-fta-late.html">원산지증명서 늦게 받았을 때</a><a href="guide-refund-method.html">관세환급 방법</a><a href="pricing.html">비용 안내</a></div>
+    <p style="margin-top:20px"><button type="button" class="rq-chip" data-share>이 글 공유하기</button></p>
+  </div>
+</section>
+<!-- phil:ask --><section class="band askmini" id="ask">
+  <div class="in">
+    <h2>이 글을 읽다가 막히셨나요?</h2>
+    <!-- phil:ps --><p class="pst"><b>이미 하고 있어요 · 5편 중 1번째</b><a href="guide-fta-late.html">다음 글: 원산지증명서를 늦게 받았을 때 →</a></p><!-- /phil:ps -->
+    <div class="ask" data-askbox><div class="ask-h"><b>평소 쓰는 말로 물어보세요</b><small>자주 묻는 질문과 안내 글에서 답을 찾아 드립니다</small></div><div class="ask-t" role="log" aria-label="질문과 답" tabindex="0"><div class="ask-c"><button type="button">통관고유부호도 새로 받아야 하나요?</button><button type="button">지금 거래하는 곳에 미리 말해야 하나요?</button><button type="button">다른 곳에서 신고한 건도 봐 주시나요?</button></div></div><form action="faq.html" aria-label="질문하기"><input type="text" name="q" maxlength="120" autocomplete="off" aria-label="궁금한 점" placeholder="예: 비용은 얼마예요?"><button class="btn" type="submit">물어보기</button></form><p class="ask-f">미리 써 둔 답에서 찾아 드립니다. 적으신 내용은 저장하지 않습니다. 우리 물건에 맞는 답은 유한나 관세사가 직접 드립니다.</p></div>
+  </div>
+</section><!-- /phil:ask -->
+<section class="band dk endcta">
+  <div class="in">
+    <h2>최근 신고필증 한 장부터 보내 주세요</h2>
+    <p class="lead" style="margin-inline:auto">지금 신고 내용에서 챙길 수 있는 FTA와 환급이 있는지 보고, 옮기는 순서와 비용을 알려 드립니다.</p>
+    <div class="cta" style="justify-content:center"><a class="btn" href="https://pf.kakao.com/_cinkX/chat" target="_blank" rel="noopener">카카오톡으로 물어보기</a><a class="btn ghost" href="tel:0312877457">전화 031-287-7457 <small>(내선 203)</small></a></div>
+  </div>
+</section>
+</main>
+<footer class="band" style="padding-block:28px;background:var(--soft)">
+  <div class="in" style="display:block">
+    <p><b>유한나 관세사</b> · 우리 회사 통관 전담팀</p>
+    <p style="margin-top:4px">관세사 유한나 (천안관세법인 소속) · 031-287-7457 (내선 203) · hny0409@cacustoms.co.kr</p>
+    <p style="margin-top:4px"><a href="suwon.html">천안관세법인 수원사무소</a> · 경기 수원시 영통구 반달로 110 남일빌딩 4층 402호, 403호 · <a href="https://naver.me/F6QrWlhT" target="_blank" rel="noopener">네이버 지도</a></p>
+    <p style="margin-top:4px"><a href="https://pf.kakao.com/_cinkX" target="_blank" rel="noopener">카카오톡 상담</a> · <a href="https://www.youtube.com/@%EC%9C%A0%EA%B4%80%EC%84%B8%EC%82%ACTV" target="_blank" rel="noopener">유튜브 유관세사TV</a> · <a href="https://blog.naver.com/hnhn9449" target="_blank" rel="noopener">네이버 블로그</a></p>
+    <p style="margin-top:4px">작성·감수 <a href="about.html" rel="author">유한나 관세사</a> · 최종 업데이트 2026년 12월 30일</p>
+    <p class="cr" style="margin-top:4px">© 유한나 관세사. 이 홈페이지의 글과 표를 허락 없이 옮기거나 AI 학습에 쓰는 것을 금합니다. <a href="content-policy.html">콘텐츠 이용 안내</a></p>
+    <p class="langsw" style="margin-top:6px"><a href="index.html" lang="ko">한국어</a> · <a href="en.html" lang="en">English</a> · <a href="zh-cn.html" lang="zh-Hans">简体中文</a> · <a href="zh-tw.html" lang="zh-Hant">繁體中文</a> · <a href="ja.html" lang="ja">日本語</a></p>
+  </div>
+</footer>
+<aside aria-label="빠른 문의"><a class="float kfab" id="fl" href="https://pf.kakao.com/_cinkX/chat" target="_blank" rel="noopener"><svg class="ki" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.48 3 2 6.58 2 11c0 2.84 1.86 5.33 4.66 6.75l-.95 3.48c-.08.3.26.54.52.37l4.13-2.73c.54.07 1.08.13 1.64.13 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>문의하기</a></aside>
+<script>(function(){var f=document.getElementById('fl');if(!f||!('IntersectionObserver' in window))return;var on=[];var io=new IntersectionObserver(function(es){es.forEach(function(e){var i=on.indexOf(e.target);if(e.isIntersecting&&i<0)on.push(e.target);if(!e.isIntersecting&&i>-1)on.splice(i,1)});f.classList.toggle('off',on.length>0)});[].forEach.call(document.querySelectorAll('#contact,.endcta,footer'),function(x){io.observe(x)})})();</script>
+<script src="tools.js" defer></script>
+<script src="ask.js" defer></script>
+<script src="protect.js" defer></script>
+</body>
+</html>

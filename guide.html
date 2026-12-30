@@ -9,7 +9,7 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   try{if(/[?&]me=1/.test(location.search))localStorage.setItem('yu_me','1');if(/[?&]me=0/.test(location.search))localStorage.removeItem('yu_me')}catch(e){}
-  var yuMe=false;try{yuMe=localStorage.getItem('yu_me')==='1'}catch(e){}
+  var yuMe=!!navigator.webdriver;try{yuMe=yuMe||localStorage.getItem('yu_me')==='1'}catch(e){}
   if (location.hostname === 'hny04094.github.io' && !yuMe) {
     var gs = document.createElement('script'); gs.async = true;
     gs.src = 'https://www.googletagmanager.com/gtag/js?id=G-6E7DW7782F';
@@ -128,6 +128,6 @@
 <script>(function(){var f=document.getElementById('fl');if(!f||!('IntersectionObserver' in window))return;var on=[];var io=new IntersectionObserver(function(es){es.forEach(function(e){var i=on.indexOf(e.target);if(e.isIntersecting&&i<0)on.push(e.target);if(!e.isIntersecting&&i>-1)on.splice(i,1)});f.classList.toggle('off',on.length>0)});[].forEach.call(document.querySelectorAll('#contact,.endcta,footer'),function(x){io.observe(x)})})();</script>
 <script src="tools.js?v=6a33ea8d" defer></script>
 <script src="ask.js?v=5dde59ac" defer></script>
-<script src="protect.js?v=356cc74d" defer></script>
+<script src="protect.js?v=e9194094" defer></script>
 </body>
 </html>

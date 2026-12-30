@@ -9,7 +9,7 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   try{if(/[?&]me=1/.test(location.search))localStorage.setItem('yu_me','1');if(/[?&]me=0/.test(location.search))localStorage.removeItem('yu_me')}catch(e){}
-  var yuMe=false;try{yuMe=localStorage.getItem('yu_me')==='1'}catch(e){}
+  var yuMe=!!navigator.webdriver;try{yuMe=yuMe||localStorage.getItem('yu_me')==='1'}catch(e){}
   if (location.hostname === 'hny04094.github.io' && !yuMe) {
     var gs = document.createElement('script'); gs.async = true;
     gs.src = 'https://www.googletagmanager.com/gtag/js?id=G-6E7DW7782F';
@@ -213,7 +213,7 @@ if(API&&type!=='post'){out.hidden=false;out.textContent='Searching…';fetch(API
 if(type==='post'&&window.yuMail){yuMail(out,no,API);return}window.open(UP,'_blank','noopener');copy(no);
 if(type==='post')guide(out,no,'postal item clearance');else{var k=form.kind.value;guide(out,no,'cargo progress (화물진행정보)',k==='cargo'?'<li>Choose <b>cargo control number</b>.</li>':'<li>Choose <b>'+(k==='mbl'?'M B/L':'H B/L')+'</b> and year <b>'+form.year.value+'</b>.</li>')}})}
 var a=document.getElementById('tf-bl'),b=document.getElementById('tf-post');if(a)run(a,document.getElementById('to-bl'),'bl');if(b)run(b,document.getElementById('to-post'),'post');})();</script>
-<script src="protect.js?v=356cc74d" defer></script>
+<script src="protect.js?v=e9194094" defer></script>
 <script id="errfb">(function(){var f=document.getElementById('f'),e=document.getElementById('err');if(!f||!e)return;
 var L=(document.documentElement.lang||'ko').toLowerCase(),M='hny0409@cacustoms.co.kr',W3='';
 var T={ko:['메일 창에 적으신 내용을 옮겨 두었습니다. 보내기를 누르시면 관세사에게 바로 도착합니다. 메일 창이 열리지 않으면 아래에서 편한 방법을 골라 주세요.','전송이 잠시 안 되고 있습니다. 적으신 내용은 그대로 있으니 아래 버튼으로 보내 주세요.','메일 창 열기','내용 복사','복사했습니다','카카오톡으로 물어보기','전화 031-287-7457 (내선 203)','[홈페이지 문의] '],

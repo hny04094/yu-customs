@@ -24,10 +24,12 @@ window.yuTrack=function(out,j){
  var P=K.map(function(){return {d:'',fix:0}}),top=-1;
  S.slice().reverse().forEach(function(s){var n=stage(s);if(n<0)return;if(/정정/.test(s.name)){P[n].fix++;return}if(!P[n].d||n===6)P[n].d=s.time;if(n>top)top=n});
  var c=(j.clearance||'').replace(/\s/g,'');if(/수리$/.test(c)&&top<5)top=5;if(/반출완료/.test(j.status||''))top=6;
+ /* 보세공장 화물은 관세청이 '수입신고전'으로 주므로 사용신고 기록으로 바꿔 보여 준다 */
+ var cl=j.clearance;if(!cl||/신고전$/.test(c)){var bf=S.filter(function(s){return /^보세공장사용신고(수리)?$/.test((s.name||'').replace(/\s/g,''))}),bo=bf.filter(function(s){return /수리$/.test(s.name)});if(bf.length)cl=(bo[0]||bf[0]).name}
  var h='<p class="tk-s">'+l.src+(j.updated?' · '+esc(j.updated):'')+'</p><p class="tk-b">'+tr(j.status||l.st[Math.max(top,0)])+'</p>';
  h+='<ol class="tk-p" aria-label="'+l.h1+'">'+l.st.map(function(n,i){var p=P[i],q=i>top?'':i===top?'now':p.d?'on':'on no';
   return '<li class="'+q+'"'+(i===top?' aria-current="step"':'')+'><i></i><b>'+n+'</b><span>'+(p.d?esc(p.d.slice(5,10).replace('-','.')):i<top?'<span class="sr">'+l.none+'</span>–':'')+'</span>'+(p.fix?'<em>'+l.fix+' '+p.fix+'</em>':'')+'</li>'}).join('')+'</ol>';
- var V=[j.clearance&&tr(j.clearance),j.status&&tr(j.status),esc(j.product),esc(j.customs),esc(j.arrival),esc(j.port),esc(j.carrier),esc(j.forwarder),esc(j.packages),esc(j.weight),esc(j.containers),esc(j.cargo),esc(j.hbl),esc(j.mbl)];
+ var V=[cl&&tr(cl),j.status&&tr(j.status),esc(j.product),esc(j.customs),esc(j.arrival),esc(j.port),esc(j.carrier),esc(j.forwarder),esc(j.packages),esc(j.weight),esc(j.containers),esc(j.cargo),esc(j.hbl),esc(j.mbl)];
  h+='<h4>'+l.h2+'</h4><dl class="tk-i">'+l.f.map(function(n,i){return V[i]?'<div><dt>'+n+'</dt><dd>'+V[i]+'</dd></div>':''}).join('')+'</dl>';
  if(S.length){var w=S.some(function(s){return s.pkg||s.weight});
   h+='<h4>'+l.h3+' <small>'+S.length+l.n+'</small></h4><table class="tk-t"><thead><tr>'+l.c.map(function(n,i){return i===3&&!w?'':'<th scope="col">'+n+'</th>'}).join('')+'</tr></thead><tbody>'+S.map(function(s){

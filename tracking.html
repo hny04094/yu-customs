@@ -138,7 +138,7 @@
         <div class="tout" id="to-post" role="status" aria-live="polite" hidden></div>
       </div>
     </div>
-    <p class="tsrc">조회 정보: 관세청 UNI-PASS 화물통관 진행정보 · 우편물통관 진행정보. 입력한 번호는 이 사이트에 저장하지 않습니다.</p>
+    <p class="tsrc">조회 정보: 관세청 UNI-PASS 화물통관 진행정보 · 우편물통관 진행정보. 입력한 번호는 조회에만 쓰고, 조회 결과는 길어도 5분 뒤 지웁니다.</p>
   </div>
 </section>
 <section class="band" id="steps">
@@ -172,7 +172,7 @@
 </section>
 <script>(function(){
 var UP='https://unipass.customs.go.kr/';
-var API='';
+var API='';/*tl*/try{fetch('https://yu-track.yucustoms.workers.dev/check').then(function(r){return r.json()}).then(function(j){if(j&&j.ok)API='https://yu-track.yucustoms.workers.dev/'}).catch(function(){})}catch(e){}[].forEach.call(document.querySelectorAll('select[name=year]'),function(s){var y=new Date().getFullYear(),o=s.options[0];if(!o||+o.value>=y)return;for(var k=+o.value+1;k<=y;k++){var n=document.createElement('option');n.value=k;n.textContent=o.textContent.replace(/\d{4}/,k);s.insertBefore(n,s.firstChild)}s.value=y});
 var LK='<a target="_blank" rel="noopener" style="text-decoration:underline" href='+'"'+UP+'"'+'>';
 function clean(v){return (v||'').toUpperCase().replace(/[\s-]/g,'')}
 function esc(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}

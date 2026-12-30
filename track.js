@@ -30,7 +30,7 @@ window.yuTrack=function(out,j){
  h+='<h4>'+l.h2+'</h4><dl class="tk-i">'+l.f.map(function(n,i){return V[i]?'<div><dt>'+n+'</dt><dd>'+V[i]+'</dd></div>':''}).join('')+'</dl>';
  if(S.length){var w=S.some(function(s){return s.pkg||s.weight});
   h+='<h4>'+l.h3+' <small>'+S.length+l.n+'</small></h4><table class="tk-t"><thead><tr>'+l.c.map(function(n,i){return i===3&&!w?'':'<th scope="col">'+n+'</th>'}).join('')+'</tr></thead><tbody>'+S.map(function(s){
-   return '<tr><td class="t">'+esc(s.time)+'</td><td class="n">'+tr(s.name)+'</td><td>'+(esc(s.place)||'–')+'</td>'+(w?'<td class="pw">'+([esc(s.pkg),esc(s.weight)].filter(Boolean).join('<br>')||'–')+'</td>':'')+'<td>'+(esc(s.note)||'–')+(s.extra?'<br><small>'+esc(s.extra)+'</small>':'')+'</td></tr>'}).join('')+'</tbody></table>'}
+   return '<tr><td class="t">'+esc(s.time)+'</td><td class="n">'+tr(s.name)+'</td><td'+(s.place?'':' class="e"')+'>'+(esc(s.place)||'–')+'</td>'+(w?'<td class="pw'+((s.pkg&&s.pkg!=='0')||s.weight?'':' e')+'">'+([s.pkg==='0'?'':esc(s.pkg),esc(s.weight)].filter(Boolean).map(function(x){return '<span>'+x+'</span>'}).join(' ')||'–')+'</td>':'')+'<td'+(s.note||s.extra?'':' class="e"')+'>'+(esc(s.note)||(s.extra?'':'–'))+(s.extra?(s.note?'<br>':'')+'<small>'+esc(s.extra)+'</small>':'')+'</td></tr>'}).join('')+'</tbody></table>'}
  h+='<p class="tk-a">'+l.ask+' <a href="'+l.url+'">'+l.go+'</a></p>';
  out.innerHTML=h;out.classList.add('tk');var b=out.closest('.tcard');if(b)b.classList.add('tk-w');
 };})();

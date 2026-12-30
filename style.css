@@ -725,3 +725,5 @@ h1,h2{text-wrap:balance}
 :lang(en) .tout.tk .tk-p{grid-template-columns:minmax(0,1fr);margin-inline:0;gap:4px}:lang(en) .tout.tk .tk-p li{flex-direction:row;gap:10px;font-size:15px;letter-spacing:0;text-align:left}:lang(en) .tk-p li::before{display:none}:lang(en) .tk-p i{margin:4px}:lang(en) .tk-p em{margin:0}.tk-p li>span,.tk-p em{font-size:12px}.tk-p em{padding:0 3px}
 .tk-t,.tk-t tbody{display:block}.tk-t thead{display:none}.tk-t tr{display:flex;flex-direction:column;padding:12px 0;border-bottom:1px solid var(--line)}.tk-t td{display:block;border:0;padding:1px 0}.tk-t .n{order:-1;font-size:16px}.tk-t .t{font-size:14px;color:var(--mute)}.tk-t .pw span{display:inline}.tk-t .pw span+span::before{content:"· "}.tk-t .e{display:none}}
 /* /trk */
+
+/* nav8 */@media(min-width:1241px){header nav a{padding-inline:8px;font-size:14.5px}header .in{gap:14px}}@media(min-width:901px) and (max-width:1040px){header nav a{padding-inline:4px;font-size:12.5px;letter-spacing:-.03em}header .in{gap:10px}header .btn{padding-inline:10px;font-size:14px}}/* /nav8 */

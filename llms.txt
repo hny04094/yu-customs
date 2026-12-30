@@ -105,6 +105,7 @@
 
 ## 바로 쓰는 도구
 - 화물추적 (B/L·화물관리번호·국제우편 번호로 관세청 UNI-PASS 통관 진행 조회, 진행 단계 읽는 법): https://hny04094.github.io/yu-customs/tracking.html
+- 통관현황 (무역업체용 통관 레포트와 화물 진행현황 예시 화면, 고객사 로그인은 계정 발급 준비 중): https://hny04094.github.io/yu-customs/portal.html
 - 수입 요건 자가진단 (물품 종류별 대표 요건): https://hny04094.github.io/yu-customs/check.html#rq
 
 ## 이용 조건

@@ -37,4 +37,30 @@ window.yuTrack=function(out,j){
    return '<tr><td class="t">'+esc(s.time)+'</td><td class="n">'+tr(s.name)+'</td><td'+(s.place?'':' class="e"')+'>'+(esc(s.place)||'–')+'</td>'+(w?'<td class="pw'+((s.pkg&&s.pkg!=='0')||s.weight?'':' e')+'">'+([s.pkg==='0'?'':esc(s.pkg),esc(s.weight)].filter(Boolean).map(function(x){return '<span>'+x+'</span>'}).join(' ')||'–')+'</td>':'')+'<td'+(s.note||s.extra?'':' class="e"')+'>'+(esc(s.note)||(s.extra?'':'–'))+(s.extra?(s.note?'<br>':'')+'<small>'+esc(s.extra)+'</small>':'')+'</td></tr>'}).join('')+'</tbody></table>'}
  h+='<p class="tk-a">'+l.ask+' <a href="'+l.url+'">'+l.go+'</a></p>';
  out.innerHTML=h;out.classList.add('tk');var b=out.closest('.tcard');if(b)b.classList.add('tk-w');
+};
+/* 국제우편물: 관세청 규격상 우편물종류(psmtKcd)가 필수라, 번호 앞 글자로 종류를 정하고 없으면 다른 종류로 다시 찾는다 */
+var M={
+ko:{f:['처리상태','통관관리번호','우편물번호','우편물종류','반입일자','발송국가','총중량','통관일자','세액','합계'],k:{13:'소포',14:'특급(EMS)'},w:'조회 중입니다…',h:'우편물 정보',src:'관세청 UNI-PASS 우편물통관 진행정보',bad:'번호를 확인해 주세요.',bad2:'국제우편물 번호는 영문 2자, 숫자 9자, 영문 2자입니다. 예: EE123456789US',no:'조회 결과가 없습니다.',no2:'아직 한국에 도착하지 않았거나 번호가 다를 수 있습니다.',er:'지금은 관세청 조회가 되지 않습니다.',er2:'잠시 뒤 다시 눌러 주세요.',up:'UNI-PASS에서 직접 조회하기 →',won:'원'},
+en:{f:['Status','Clearance no.','Postal item no.','Type','Entry date','Origin','Gross weight','Clearance date','Tax','Total'],k:{13:'Parcel',14:'Express (EMS)'},w:'Searching…',h:'Postal item',src:'Korea Customs UNI-PASS',bad:'Please check the number.',bad2:'Use 2 letters, 9 digits and 2 letters, e.g. EE123456789US',no:'No result yet.',no2:'The item may not have arrived in Korea, or the number may differ.',er:'The customs lookup is not available right now.',er2:'Please try again shortly.',up:'Search on UNI-PASS →',won:' KRW'},
+ja:{f:['処理状況','通関管理番号','郵便物番号','種類','搬入日','発送国','総重量','通関日','税額','合計'],k:{13:'小包',14:'EMS'},w:'照会中です…',h:'郵便物情報',src:'韓国関税庁 UNI-PASS 照会結果',bad:'番号をご確認ください。',bad2:'英字2文字、数字9桁、英字2文字です。例: EE123456789JP',no:'まだ結果がありません。',no2:'韓国に未到着か、番号が異なる可能性があります。',er:'現在、関税庁の照会ができません。',er2:'しばらくしてからもう一度お試しください。',up:'UNI-PASSで照会 →',won:'ウォン'},
+cn:{f:['处理状态','通关管理号','邮件号码','邮件种类','入库日期','寄出国家','总重量','通关日期','税额','合计'],k:{13:'包裹',14:'EMS'},w:'查询中…',h:'邮件信息',src:'韩国关税厅 UNI-PASS 查询结果',bad:'请确认号码。',bad2:'格式为2个字母、9位数字、2个字母，例如 EE123456789CN',no:'暂无结果。',no2:'邮件可能尚未到达韩国，或号码有误。',er:'目前无法查询关税厅信息。',er2:'请稍后再试。',up:'在UNI-PASS查询 →',won:'韩元'},
+tw:{f:['處理狀態','通關管理號','郵件號碼','郵件種類','入庫日期','寄出國家','總重量','通關日期','稅額','合計'],k:{13:'包裹',14:'EMS'},w:'查詢中…',h:'郵件資訊',src:'韓國關稅廳 UNI-PASS 查詢結果',bad:'請確認號碼。',bad2:'格式為2個字母、9位數字、2個字母，例如 EE123456789TW',no:'暫無結果。',no2:'郵件可能尚未到達韓國，或號碼有誤。',er:'目前無法查詢關稅廳資訊。',er2:'請稍後再試。',up:'在UNI-PASS查詢 →',won:'韓元'}};
+T['완료/배송준비중']=['Cleared / preparing for delivery','完了・配達準備中','已完成/准备派送','已完成/準備派送'];
+window.yuMail=function(out,no,API){
+ var g=(document.documentElement.lang||'ko').toLowerCase(),k=/^en/.test(g)?'en':/^ja/.test(g)?'ja':/hant|tw|hk/.test(g)?'tw':/^zh/.test(g)?'cn':'ko',l=M[k],ti={en:0,ja:1,cn:2,tw:3}[k];
+ var n=yuMail.n=(yuMail.n||0)+1,UP='<p style="margin-top:8px"><a target="_blank" rel="noopener" style="text-decoration:underline" href="https://unipass.customs.go.kr/">'+l.up+'</a></p>';
+ function msg(a,b,u){if(n!==yuMail.n)return;out.classList.remove('tk');out.innerHTML='<span class="err">'+a+'</span> '+b+(u?UP:'')}
+ out.hidden=false;if(!/^[A-Z]{2}\d{9}[A-Z]{2}$/.test(no)){msg(l.bad,l.bad2);return}
+ out.classList.remove('tk');out.textContent=l.w;
+ function d(x){x=String(x||'');return /^\d{8}$/.test(x)?x.slice(0,4)+'-'+x.slice(4,6)+'-'+x.slice(6):x}
+ function num(x){return x===''||x==null||isNaN(x)?'':Number(x).toLocaleString('en-US')}
+ function show(r){if(n!==yuMail.n)return;var st=r.psmtPrcsStcd||'',t=ti==null?null:T[st.replace(/\s/g,'')],s=t?esc(t[ti])+' <small lang="ko">'+esc(st)+'</small>':esc(st);
+  var won=function(x){x=num(x);return x===''?'':x+l.won};
+  var V=[s,esc(r.psmtCsclMtNo),esc(r.psmtNo||no),l.k[{E:14,C:13}[no[0]]]||'',esc(d(r.brngArvlDt)),esc(r.sendCntyCdNm),r.ttwg?num(r.ttwg)+' '+esc(r.ttwgUtCd||'g'):'',esc(d(r.aprvDt)),won(r.tamt),won(r.alSum)];
+  out.innerHTML='<p class="tk-s">'+l.src+'</p><p class="tk-b">'+s+'</p><h4>'+l.h+'</h4><dl class="tk-i">'+l.f.map(function(f,i){return V[i]?'<div><dt>'+f+'</dt><dd>'+V[i]+'</dd></div>':''}).join('')+'</dl><p class="tk-a">'+L[k].ask+' <a href="'+L[k].url+'">'+L[k].go+'</a></p>';
+  out.classList.add('tk');var b=out.closest('.tcard');if(b)b.classList.add('tk-w')}
+ var K2=/^E/.test(no)?['14','13','12','11']:/^C/.test(no)?['13','14','12','11']:['12','11','13','14'];
+ (function next(i){if(n!==yuMail.n)return;if(i>=K2.length){msg(l.no,l.no2,1);return}
+  fetch(API+'?'+new URLSearchParams({type:'post',no:no,'q.psmtKcd':K2[i],'q.psmtNo':no}),window.AbortSignal&&AbortSignal.timeout?{signal:AbortSignal.timeout(20000)}:{}).then(function(r){return r.json()}).then(function(j){
+   if(j&&j.ok&&j.rows&&j.rows.length)show(j.rows[0]);else if(j&&j.reason==='notfound'&&!/필수/.test(j.notice||''))next(i+1);else msg(l.er,l.er2,1)}).catch(function(){msg(l.er,l.er2,1)})})(0);
 };})();

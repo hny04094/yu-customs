@@ -83,7 +83,7 @@
 .tl2 h3{font-size:16px;margin-top:10px}.tl2 p{font-size:14px;color:var(--mute);margin-top:4px}
 @media(max-width:900px){.trk{grid-template-columns:minmax(0,1fr)}.tl2{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
-<script src="track.js?v=2f80018a" defer></script>
+<script src="track.js?v=a98e505a" defer></script>
 </head>
 <body data-topic="화물추적">
 <a class="skip" href="#main">본문 바로가기</a>
@@ -197,7 +197,7 @@ function run(form,out,type){form.addEventListener('submit',function(e){e.prevent
  if(window.gtag)gtag('event','track_lookup',{kind:type,mode:(API&&type!=='post')?'live':'link'});
  if(type!=='post'&&form.kind.value==='cargo'&&no.length<15){out.hidden=false;out.innerHTML='<span class="err">화물관리번호는 15자리 이상입니다.</span> B/L 번호라면 번호 종류를 House B/L이나 Master B/L로 바꿔 주세요.';inp.focus();return}
  if(API&&type!=='post'){live(out,{type:form.kind.value,no:no,year:form.year.value},form,no);return}
- window.open(UP,'_blank','noopener');copy(no);
+ if(type==='post'&&window.yuMail){yuMail(out,no,API);return}window.open(UP,'_blank','noopener');copy(no);
  if(type==='post')guide(out,no,'우편물 통관');
  else{var k=form.kind.value;guide(out,no,'화물진행정보',k==='cargo'?'<li><b>화물관리번호</b> 조회를 고릅니다.</li>':'<li><b>'+(k==='mbl'?'M B/L':'H B/L')+'</b>과 연도 <b>'+form.year.value+'</b>을 고릅니다.</li>')}})}
 var a=document.getElementById('tf-bl'),b=document.getElementById('tf-post');

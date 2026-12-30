@@ -77,7 +77,7 @@
 .tl2 h3{font-size:16px;margin-top:10px}.tl2 p{font-size:14px;color:var(--mute);margin-top:4px}
 @media(max-width:900px){.trk{grid-template-columns:minmax(0,1fr)}.tl2{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
-<script src="track.js?v=2f80018a" defer></script>
+<script src="track.js?v=a98e505a" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -210,7 +210,7 @@ function run(form,out,type){form.addEventListener('submit',function(e){e.prevent
 if(!/^[A-Z0-9]{4,35}$/.test(no)){out.hidden=false;out.innerHTML='<span class="err">Please check the number.</span> Use 4 to 35 letters and digits.';inp.focus();return}
 if(window.gtag)gtag('event','track_lookup',{kind:type,language:'en',mode:(API&&type!=='post')?'live':'link'});
 if(API&&type!=='post'){out.hidden=false;out.textContent='Searching…';fetch(API+'?'+new URLSearchParams({type:form.kind.value,no:no,year:form.year.value}),window.AbortSignal&&AbortSignal.timeout?{signal:AbortSignal.timeout(20000)}:{}).then(function(r){return r.json()}).then(function(j){if(j&&j.ok)(window.yuTrack&&!j.multiple?yuTrack:show)(out,j);else{copy(no);out.innerHTML='No result yet. The cargo may not have arrived, or the B/L type or year may differ.<p style="margin-top:8px">'+LK+'Search on UNI-PASS →</a></p>'}}).catch(function(){copy(no);out.innerHTML=LK+'Search on UNI-PASS →</a>'});return}
-window.open(UP,'_blank','noopener');copy(no);
+if(type==='post'&&window.yuMail){yuMail(out,no,API);return}window.open(UP,'_blank','noopener');copy(no);
 if(type==='post')guide(out,no,'postal item clearance');else{var k=form.kind.value;guide(out,no,'cargo progress (화물진행정보)',k==='cargo'?'<li>Choose <b>cargo control number</b>.</li>':'<li>Choose <b>'+(k==='mbl'?'M B/L':'H B/L')+'</b> and year <b>'+form.year.value+'</b>.</li>')}})}
 var a=document.getElementById('tf-bl'),b=document.getElementById('tf-post');if(a)run(a,document.getElementById('to-bl'),'bl');if(b)run(b,document.getElementById('to-post'),'post');})();</script>
 <script src="protect.js" defer></script>

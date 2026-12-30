@@ -77,6 +77,7 @@
 .tl2 h3{font-size:16px;margin-top:10px}.tl2 p{font-size:14px;color:var(--mute);margin-top:4px}
 @media(max-width:900px){.trk{grid-template-columns:minmax(0,1fr)}.tl2{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
+<script src="track.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">跳到正文</a>
@@ -209,7 +210,7 @@ out.innerHTML='<p style="font-size:13px;color:var(--mute)">UNI-PASS'+(j.updated?
 function run(form,out,type){form.addEventListener('submit',function(e){e.preventDefault();var inp=form.querySelector('input[name=no]');var no=clean(inp.value);inp.value=no;
 if(!/^[A-Z0-9]{4,35}$/.test(no)){out.hidden=false;out.innerHTML='<span class="err">'+J.bad+'</span> '+J.bad2;inp.focus();return}
 if(window.gtag)gtag('event','track_lookup',{kind:type,language:'zh-cn',mode:(API&&type!=='post')?'live':'link'});
-if(API&&type!=='post'){out.hidden=false;out.textContent=J.searching;fetch(API+'?'+new URLSearchParams({type:form.kind.value,no:no,year:form.year.value}),window.AbortSignal&&AbortSignal.timeout?{signal:AbortSignal.timeout(20000)}:{}).then(function(r){return r.json()}).then(function(j){if(j&&j.ok)show(out,j);else{copy(no);out.innerHTML=J.none+'<p style="margin-top:8px">'+LK+J.up+'</a></p>'}}).catch(function(){copy(no);out.innerHTML=LK+J.up+'</a>'});return}
+if(API&&type!=='post'){out.hidden=false;out.textContent=J.searching;fetch(API+'?'+new URLSearchParams({type:form.kind.value,no:no,year:form.year.value}),window.AbortSignal&&AbortSignal.timeout?{signal:AbortSignal.timeout(20000)}:{}).then(function(r){return r.json()}).then(function(j){if(j&&j.ok)(window.yuTrack&&!j.multiple?yuTrack:show)(out,j);else{copy(no);out.innerHTML=J.none+'<p style="margin-top:8px">'+LK+J.up+'</a></p>'}}).catch(function(){copy(no);out.innerHTML=LK+J.up+'</a>'});return}
 window.open(UP,'_blank','noopener');copy(no);
 if(type==='post')guide(out,no,J.menu_post);else{var k=form.kind.value;guide(out,no,J.menu_cargo,'<li>'+(k==='cargo'?J.choose_cargo:f(J.choose_bl,{k:k==='mbl'?'M B/L':'H B/L',y:form.year.value}))+'</li>')}})}
 var a=document.getElementById('tf-bl'),b=document.getElementById('tf-post');if(a)run(a,document.getElementById('to-bl'),'bl');if(b)run(b,document.getElementById('to-post'),'post');})();</script>

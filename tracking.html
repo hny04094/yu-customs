@@ -83,6 +83,7 @@
 .tl2 h3{font-size:16px;margin-top:10px}.tl2 p{font-size:14px;color:var(--mute);margin-top:4px}
 @media(max-width:900px){.trk{grid-template-columns:minmax(0,1fr)}.tl2{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
+<script src="track.js" defer></script>
 </head>
 <body data-topic="화물추적">
 <a class="skip" href="#main">본문 바로가기</a>
@@ -188,7 +189,7 @@ function show(out,j,form,no){
  '<p style="margin-top:10px;font-size:14px">진행이 멈춰 있다면 <a href="index.html#contact" style="text-decoration:underline">관세사에게 바로 물어보세요 →</a></p>'}
 function live(out,q,form,no){out.hidden=false;out.textContent='조회 중입니다…';
  fetch(API+'?'+new URLSearchParams(q),window.AbortSignal&&AbortSignal.timeout?{signal:AbortSignal.timeout(20000)}:{}).then(function(r){return r.json()}).then(function(j){
-  if(j&&j.ok){show(out,j,form,no);return}
+  if(j&&j.ok){if(window.yuTrack&&!j.multiple)yuTrack(out,j);else show(out,j,form,no);return}
   if(j&&j.reason==='notfound'){out.innerHTML='<span class="err">조회 결과가 없습니다.</span> 아직 입항 전이거나, 번호 종류·연도가 다를 수 있습니다. 하이픈과 공백 없이 다시 넣어 보세요.<p style="margin-top:8px">'+LK+'UNI-PASS에서 직접 조회하기 →</a></p>';return}
   linkout(out,no,form)}).catch(function(){linkout(out,no,form)})}
 function run(form,out,type){form.addEventListener('submit',function(e){e.preventDefault();var inp=form.querySelector('input[name=no]');var no=clean(inp.value);inp.value=no;

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src 'self' https://cdn.jsdelivr.net; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com https://*.g.doubleclick.net https://www.google.com https://www.google.co.kr; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://*.g.doubleclick.net https://www.google.com https://www.google.co.kr https://api.web3forms.com https://yu-track.hnhn9449.workers.dev; form-action 'self'; base-uri 'self'; object-src 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google 애널리틱스 (G-6E7DW7782F) · 실제 홈페이지 주소에서만 작동합니다 -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  try{if(/[?&]me=1/.test(location.search))localStorage.setItem('yu_me','1');if(/[?&]me=0/.test(location.search))localStorage.removeItem('yu_me')}catch(e){}
+  var yuMe=false;try{yuMe=localStorage.getItem('yu_me')==='1'}catch(e){}
+  if (location.hostname === 'hny04094.github.io' && !yuMe) {
+    var gs = document.createElement('script'); gs.async = true;
+    gs.src = 'https://www.googletagmanager.com/gtag/js?id=G-6E7DW7782F';
+    document.head.appendChild(gs);
+    gtag('js', new Date());
+    gtag('config', 'G-6E7DW7782F');
+    // 문의 버튼 클릭 집계: 전화, 카카오톡, 이메일
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
+      var h = a.getAttribute('href');
+      var t = h.indexOf('tel:') === 0 ? 'phone' : h.indexOf('pf.kakao.com') > -1 ? 'kakao' : h.indexOf('mailto:') === 0 ? 'email' : '';
+      if (t) gtag('event', 'contact_click', { method: t });
+      // 상담 버튼, 메뉴 클릭: 어느 페이지 어느 위치에서 눌렀는지
+      var sec = a.closest('section,header,footer,.kfab'); var pos = sec ? (sec.id || sec.className.split(' ').pop() || sec.tagName.toLowerCase()) : '';
+      if (/#contact$/.test(h)) gtag('event', 'cta_click', { from_page: location.pathname.split('/').pop() || 'index.html', position: pos });
+      else if (a.closest('#qgrid,#start,#who')) gtag('event', 'menu_click', { target: h, position: pos });
+    });
+    // 상담 신청서: 쓰기 시작
+    document.addEventListener('focusin', function (e) {
+      var f = e.target.closest && e.target.closest('form#f'); if (!f || f.dataset.started) return;
+      f.dataset.started = '1'; gtag('event', 'form_start', { form_lang: f.dataset.lang || 'ko' });
+    });
+  }
+</script>
+<title>서비스 · 수출입 통관, 관세환급, 통관 안내 | 유한나 관세사</title>
+<meta name="description" content="수입통관과 수출통관, 검역·요건 확인, FTA·원산지, 보세공장, 관세환급까지 맡기실 수 있는 업무와 수수료, 상황별 통관 안내 48편을 한곳에 모았습니다.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="tdm-reservation" content="1">
+<meta name="tdm-policy" content="https://hny04094.github.io/yu-customs/content-policy.html">
+<link rel="canonical" href="https://hny04094.github.io/yu-customs/service.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="유한나 관세사">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="서비스 · 수출입 통관, 관세환급, 통관 안내 | 유한나 관세사">
+<meta property="og:description" content="수입통관과 수출통관, 검역·요건 확인, FTA·원산지, 보세공장, 관세환급까지 맡기실 수 있는 업무와 수수료, 상황별 통관 안내 48편을 한곳에 모았습니다.">
+<meta property="og:url" content="https://hny04094.github.io/yu-customs/service.html">
+<meta property="og:image" content="https://hny04094.github.io/yu-customs/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- 네이버·구글 소유 확인 코드는 이 아래에 넣습니다 -->
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"></noscript>
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://hny04094.github.io/yu-customs/service.html#page", "url": "https://hny04094.github.io/yu-customs/service.html", "name": "서비스 · 수출입 통관, 관세환급, 통관 안내 | 유한나 관세사", "description": "수입통관과 수출통관, 검역·요건 확인, FTA·원산지, 보세공장, 관세환급까지 맡기실 수 있는 업무와 수수료, 상황별 통관 안내 48편을 한곳에 모았습니다.", "inLanguage": "ko", "isPartOf": {"@id": "https://hny04094.github.io/yu-customs/#website"}, "dateModified": "2026-12-30", "usageInfo": "https://hny04094.github.io/yu-customs/content-policy.html", "copyrightHolder": {"@type": "Person", "name": "유한나"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://hny04094.github.io/yu-customs/"}, {"@type": "ListItem", "position": 2, "name": "서비스", "item": "https://hny04094.github.io/yu-customs/service.html"}]}]}</script>
+<style>
+.sjump{margin-top:26px}.sjump a{display:inline-flex;align-items:center;min-height:44px;background:transparent;border-color:#3A4541;color:#F2F5F4}
+.sref{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 48px;margin-top:28px}.sref h3{font-size:18px}.sref ul,.sref ol{margin:10px 0 0;padding-left:20px}.sref li{margin:6px 0}.sref li::marker{color:var(--ort);font-weight:700}
+.smore{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px 22px}.smore a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.sgs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 48px;margin-top:28px;align-items:start}.sgs section{border-top:2px solid var(--orline);padding-top:14px}.sgs h3 small{font-weight:400;color:var(--mute);font-size:14px;margin-left:6px}
+.sgl{list-style:none;margin:8px 0 0;padding:0}.sgl a{display:block;padding:10px 0;text-decoration:none;border-bottom:1px solid var(--line);line-height:1.5}.sgl li:last-child a{border-bottom:0}.sgl a:hover{color:var(--ort);text-decoration:underline}
+#guide .qs{margin-top:22px}
+@media(max-width:760px){.sref,.sgs{grid-template-columns:minmax(0,1fr);gap:28px}}
+#guide .qs input{background:var(--bg);color:var(--ink)}
+@media(max-width:560px){#work .areas{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#work .area{padding:16px 14px;gap:4px}#work .area svg{width:28px;height:28px}#work .area p{font-size:13.5px;line-height:1.5}#work .area .more{display:none}}
+</style>
+</head>
+<body data-topic="서비스">
+<a class="skip" href="#main">본문 바로가기</a>
+<header>
+  <div class="in">
+    <a class="logo" href="index.html"><i></i>유한나 관세사</a>
+    <nav aria-label="주요 메뉴">
+      <a href="service.html" aria-current="page">서비스</a>
+      <a href="pricing.html">비용</a>
+      <a href="tracking.html">화물추적</a>
+      <a href="portal.html">통관현황</a>
+      <a href="faq.html">자주 묻는 질문</a>
+      <a href="about.html">관세사 소개</a>
+    </nav>
+    <a class="hlang" href="en.html" lang="en" aria-label="English and other languages">EN<span class="hlg"> · Global</span></a>
+    <a class="btn" href="index.html#contact">무료 상담 신청</a>
+  </div>
+</header>
+<main>
+<section id="main" class="band dk dhero" style="--ph:url(img/d-import.webp);--phm:url(img/d-import-m.webp)">
+  <div class="in">
+    <p class="crumb"><a href="index.html">홈</a> › 서비스</p>
+    <h1>통관 업무와 안내를 한곳에서</h1>
+    <p class="sub">맡기실 수 있는 업무, 관세환급, 상황별 통관 안내를 모았습니다. 찾으시는 내용으로 바로 가세요.</p>
+    <nav class="related sjump" aria-label="이 페이지 바로가기"><a href="#work">맡길 수 있는 업무</a><a href="#refund">관세환급</a><a href="#guide">통관 안내 48편</a></nav>
+  </div>
+</section>
+<section class="band alt" id="work">
+  <div class="in">
+    <h2>맡기실 수 있는 업무</h2>
+    <div class="areas"><a class="area core" href="import.html"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 26h32l-4 8H8z" fill="currentColor"></path><path d="M10 26V16h20v10" fill="none" stroke="currentColor" stroke-width="2.5"></path><rect x="14" y="10" width="5" height="6" fill="#2FBF9C"></rect><rect x="21" y="10" width="5" height="6" fill="#2FBF9C"></rect></svg><small>핵심 업무</small><h3>수입통관</h3><p>품목분류·세액 검토부터 신고, 세관 대응까지</p><span class="more">자세히 보기 →</span></a><a class="area" href="export.html"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 13l14-7 14 7v15l-14 7-14-7z" fill="none" stroke="currentColor" stroke-width="2.5"></path><path d="M6 13l14 7 14-7M20 20v15" fill="none" stroke="currentColor" stroke-width="2.5"></path><path d="M13 9.5l14 7" stroke="#2FBF9C" stroke-width="3"></path></svg><small>수출</small><h3>수출통관</h3><p>수출신고와 선적 일정 관리</p><span class="more">자세히 보기 →</span></a><a class="area" href="check.html"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="9" fill="none" stroke="currentColor" stroke-width="2.5"></circle><path d="M24 24l9 9" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"></path><path d="M13 17l3 3 6-6" fill="none" stroke="#2FBF9C" stroke-width="3"></path></svg><small>식품·주류·식물</small><h3>검역·요건 확인</h3><p>처음 들여오는 품목은 계약 전에 확인</p><span class="more">자세히 보기 →</span></a><a class="area" href="fta.html"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="14" fill="none" stroke="currentColor" stroke-width="2.5"></circle><path d="M6 20h28M20 6c-6 8-6 20 0 28M20 6c6 8 6 20 0 28" fill="none" stroke="currentColor" stroke-width="2"></path><circle cx="29" cy="11" r="4" fill="#2FBF9C"></circle></svg><small>원산지증명서</small><h3>FTA·원산지</h3><p>협정관세 적용과 원산지증명 지원</p><span class="more">자세히 보기 →</span></a><a class="area" href="bonded.html"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 34V18l9 5v-5l9 5v-5l12 6v10z" fill="none" stroke="currentColor" stroke-width="2.5"></path><rect x="27" y="6" width="5" height="12" fill="#2FBF9C"></rect></svg><small>반출입·재고</small><h3>보세공장</h3><p>반출입 신고와 재고 관리</p><span class="more">자세히 보기 →</span></a><a class="area core" href="refund.html"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M30 14A12 12 0 1 0 32 24" fill="none" stroke="currentColor" stroke-width="2.5"></path><path d="M26 8l5 6-7 2" fill="none" stroke="#2FBF9C" stroke-width="3"></path><path d="M17 15h6M17 20h6M20 15v10" stroke="currentColor" stroke-width="2.5"></path></svg><small>누적 50억 원</small><h3>관세환급</h3><p>수출용 원재료의 관세를 돌려받습니다</p><span class="more">자세히 보기 →</span></a></div>
+    <p class="smore"><a href="pricing.html">업무별 수수료 보기 →</a></p>
+  </div>
+</section>
+<section class="band" id="refund">
+  <div class="in">
+    <h2>관세환급</h2>
+    <p class="lead">수입한 원재료로 만든 제품을 수출했다면, 원재료를 수입할 때 낸 관세를 돌려받을 수 있습니다.</p>
+    <div class="sref">
+      <div><h3>이런 회사라면 확인해 보세요</h3><ul><li>수입 원재료로 제품을 만들어 수출하는 제조사</li><li>수출은 하지만 환급을 신청해 본 적이 없는 회사</li><li>받고 있는 환급 금액이 맞는지 궁금한 회사</li></ul></div>
+      <div><h3>진행 순서</h3><ol><li>수입·수출신고필증을 보내 주세요.</li><li>간이정액환급과 개별환급 중 맞는 방법을 고릅니다.</li><li>관세사가 환급을 신청합니다.</li><li>환급금을 받습니다.</li></ol></div>
+      <div><h3>기한</h3><ul><li>원재료 수입신고 수리일부터 2년 안에 수출에 써야 합니다.</li><li>수출신고 수리일부터 5년 안에 환급을 청구합니다.</li></ul></div>
+      <div><h3>준비하실 자료</h3><ul><li>원재료 수입신고필증</li><li>수출신고필증</li><li>원재료 소요량 자료 (개별환급)</li></ul></div>
+    </div>
+    <h3 style="margin-top:36px">관세환급 수수료</h3>
+    <div class="ptw"><table class="ptb pt3"><thead><tr><th>업무</th><th>수수료</th><th>기준</th></tr></thead><tbody><tr><th scope="row">간이정액환급</th><td data-l="수수료" class="pr">필증 1건 10,000원</td><td data-l="기준">수출신고필증 1건 기준</td></tr><tr><th scope="row">개별환급</th><td data-l="수수료" class="pr">필증 1건 10,000원</td><td data-l="기준">소요량 산정 등 최초 설정은 따로 협의</td></tr><tr><th scope="row">자동간이정액환급 설정</th><td data-l="수수료" class="pr">200,000원</td><td data-l="기준">1회 · 자동 신청된 건은 필증 수수료를 청구하지 않음</td></tr></tbody></table></div>
+    <p class="src">부가세 별도입니다.</p>
+    <p class="smore"><a href="refund.html">관세환급 자세히 보기 →</a><a href="guide-refund-method.html">간이정액환급과 개별환급 비교 →</a><a href="guide-refund-rate.html">2027년 환급률표 →</a></p>
+  </div>
+</section>
+<section class="band alt" id="guide">
+  <div class="in">
+    <h2>상황별 통관 안내 48편</h2>
+    <p class="lead">처음 수입·수출하는 회사가 많이 묻는 내용을 관세사가 직접 정리했습니다.</p>
+    <label class="qs"><span>안내 글 검색</span><input type="search" id="qs" data-items=".sgl li" data-hide-groups="1" placeholder="예: 화장품, 중국, 처음 수출" autocomplete="off" enterkeyhint="search"></label><p id="qs-out" class="fnote" aria-live="polite"></p>
+    <div class="sgs"><section class="gsec" aria-labelledby="sg-start"><h3 id="sg-start">처음 수입·수출<small>13편</small></h3><ul class="sgl"><li><a href="guide-how-customs.html">통관 어떻게 하나요? 수입·수출 통관 절차와 방법 총정리</a><span hidden>통관 절차 한눈에 통관은 어떻게 하는지 처음부터 정리했습니다. 수입통관 절차(도착, 보세구역, 수입신고, 심사·검사, 세금 납부, 반출), 수출통관 절차, 신고 기한, 걸리는 기간과 비용까지 한눈에 확인하세요.</span></li><li><a href="guide-customs-time.html">수입 통관 기간</a><span hidden>처음 수입 수입 통관이 며칠 걸리는지는 서류 준비, 세관 검사 지정, 식품·화장품 같은 요건 확인에 따라 달라집니다. 통관이 늦어지는 이유와 일정을 줄이는 방법, 30일 신고 기한을 정리했습니다.</span></li><li><a href="guide-first-import.html">처음 수입할 때 절차</a><span hidden>처음 수입 처음 수입하는 회사를 위한 순서입니다. 사업자등록과 통관고유부호, 품목·요건 확인, 인코텀즈 계약, 포워더 운송, 서류, 수입통관과 세금까지 7단계로 정리했습니다.</span></li><li><a href="guide-first-export.html">처음 수출할 때 절차</a><span hidden>수출 처음 처음 수출할 때는 수출신고, 선적 기한, 원산지증명서, 관세환급까지 이어서 챙겨야 합니다. 수출신고 절차, 수리 후 30일 선적 기한, 준비 서류와 수수료를 정리했습니다.</span></li><li><a href="guide-customs-code.html">통관고유부호 발급 방법</a><span hidden>처음 수입·수출 준비 처음 수입·수출하는 사업자는 사업자 통관고유부호가 필요합니다. UNI-PASS에서 사업자등록번호와 사업자 인증서로 신청하는 순서, 준비 서류, 개인통관고유부호와의 차이를 정리했습니다.</span></li><li><a href="guide-hire-broker.html">통관 대행 맡기는 방법</a><span hidden>처음 맡기는 통관 처음 관세사에게 수입·수출 통관을 맡길 때 보낼 자료, 진행 순서, 포워더와 관세사의 차이, 비용 확인 방법을 정리했습니다. 첫 상담과 품목·요건 사전 검토는 무료입니다.</span></li><li><a href="guide-small-business-import.html">개인사업자 수입통관</a><span hidden>개인사업자·온라인 판매 스마트스토어·쿠팡 등에서 팔 해외 상품을 들여오는 개인사업자를 위한 수입통관 안내입니다. 통관고유부호, 직구와 다른 점, 판매 품목 요건, 수입 부가세 공제와 수수료를 정리했습니다.</span></li><li><a href="guide-group-buy-import.html">공동구매·인플루언서 해외 상품 판매 통관</a><span hidden>공동구매·인플루언서 인스타그램·유튜브 공동구매로 해외 상품을 판매할 때 필요한 통관 안내입니다. 판매용 수입이 필요한 이유와 진행 순서, 식품·화장품·어린이제품 요건과 수수료를 정리했습니다.</span></li><li><a href="guide-sample-import.html">샘플·견본품 수입 통관</a><span hidden>샘플·견본품 판매하지 않는 샘플·견본품도 수입할 때는 통관을 거칩니다. 견본품 면세 기준, 요건 확인 대상 품목의 샘플, 특송으로 받을 때 확인할 점과 수수료를 정리했습니다.</span></li><li><a href="guide-express-import.html">특송 수입 통관 방법</a><span hidden>처음 수입 DHL·FedEx·UPS 같은 특송으로 상품이나 샘플을 수입할 때 목록통관과 수입신고 중 어떤 방식으로 통관되는지, 판매용이면 무엇을 준비해야 하는지 정리했습니다.</span></li><li><a href="guide-china-import.html">중국 수입 통관</a><span hidden>중국 수입 중국에서 상품을 수입할 때 필요한 통관 순서, 한중 FTA·RCEP 원산지증명서로 관세 줄이는 법, 1688·알리바바 구매 시 준비할 서류, 품목별 요건과 수수료를 정리했습니다.</span></li><li><a href="guide-bonded-warehouse.html">보세창고에 들어간 화물, 찾는 순서와 보관료 줄이는 방법</a><span hidden>보세창고 보세창고는 통관 전 외국물품을 보관하는 곳입니다. 장치기간은 6개월이고 인천공항·부산항 등은 2개월입니다. 30일 안 수입신고, 가산세 대상, 화물 찾는 순서, 보관료 줄이는 방법을 안내합니다.</span></li><li><a href="guide-change-broker.html">지금 맡기는 관세사를 바꾸고 싶을 때</a><span hidden>관세사 변경 수입·수출신고는 건마다 맡기므로 다음 건부터 관세사를 바꿀 수 있습니다. 통관고유부호는 그대로 씁니다. 옮길 때 챙길 신고필증과 자료, 진행 중인 건을 다루는 순서, 수수료를 안내합니다.</span></li></ul></section><section class="gsec" aria-labelledby="sg-tax"><h3 id="sg-tax">세금·서류·비용<small>10편</small></h3><ul class="sgl"><li><a href="guide-import-tax.html">수입 관세 계산 방법</a><span hidden>관세 계산 방법 수입할 때 내는 세금은 이렇게 계산합니다. 과세가격(물품 가격+운임+보험료)에 관세율을 곱한 관세와, 과세가격과 관세를 더한 금액의 10%인 부가세를 공식과 예시로 정리했습니다.</span></li><li><a href="guide-tax-payment.html">관세·부가세 납부 방법</a><span hidden>수입 세금 납부 수입할 때 내는 관세와 부가세는 수입신고 수리일부터 15일 이내에 냅니다. 납부 순서, 수리 전 납부, 세관이 발급하는 수입세금계산서와 매입세액 공제를 정리했습니다.</span></li><li><a href="guide-import-documents.html">수입 서류 읽는 법</a><span hidden>인보이스·패킹리스트·B/L 수입통관에는 상업송장(Invoice), 포장명세서(Packing List), 선하증권(B/L)이 기본입니다. 각 서류에서 꼭 확인할 항목과 통관이 늦어지는 흔한 실수, 수수료를 정리했습니다.</span></li><li><a href="guide-declaration-certificate.html">수입신고필증·수출신고필증 발급 방법과 쓰임</a><span hidden>신고필증 수입신고필증과 수출신고필증은 세관이 신고를 수리했다는 증명서입니다. 관세사에게 받거나 UNI-PASS에서 출력하는 방법, 부가세·관세환급·판매처 제출 등 쓰임과 보관 기간을 정리했습니다.</span></li><li><a href="guide-hs-code.html">HS코드 확인 방법</a><span hidden>품목분류 HS코드(품목분류번호)에 따라 관세율과 수입 요건이 정해집니다. HS코드 구조, 확인하는 순서, 잘못 분류했을 때 생기는 일, 품목분류 사전심사와 수수료를 정리했습니다.</span></li><li><a href="guide-customs-cost.html">수입 통관 비용 구성</a><span hidden>청구서 읽는 법 수입 청구서는 관세사 수수료, 관세·부가세 같은 세금, 운송·창고·검사기관 실비로 나뉩니다. 과세가격과 세금 계산법을 예시로 설명하고, 업무별 수수료도 함께 정리했습니다.</span></li><li><a href="guide-incoterms-value.html">인코텀즈와 과세가격</a><span hidden>FOB·CIF·EXW·DDP 우리나라는 수입항에 도착할 때까지의 운임과 보험료를 포함한 금액(CIF)에 관세를 매깁니다. FOB, EXW, CFR, DDP 계약별로 과세가격을 어떻게 맞추는지 예시와 함께 정리했습니다.</span></li><li><a href="guide-customs-hold.html">통관 보류됐을 때 대처법</a><span hidden>통관 보류·세관 검사 수입 물품이 통관 보류되면 보류 사유를 먼저 확인하고 필요한 서류나 요건을 갖춰야 합니다. 자주 생기는 보류 사유, 해결 순서, 세관 검사와의 차이, 수수료를 정리했습니다.</span></li><li><a href="guide-cargo-status.html">통관 진행 상태 뜻 정리</a><span hidden>화물추적 UNI-PASS 화물진행정보에 나오는 입항, 하선신고, 반입신고, 수입신고, 수입신고수리, 반출신고가 무슨 뜻인지, 각 단계에서 화주가 할 일과 멈췄을 때 확인할 점을 정리했습니다.</span></li><li><a href="guide-tax-correction.html">관세 더 냈을 때·덜 냈을 때</a><span hidden>보정·수정신고·경정청구 수입할 때 관세를 덜 냈다면 보정이나 수정신고로 고치고, 더 냈다면 경정청구로 돌려받을 수 있습니다. 경정청구 5년 기한, 상황별 방법, 준비 서류와 수수료를 정리했습니다.</span></li></ul></section><section class="gsec" aria-labelledby="sg-food"><h3 id="sg-food">식품·주류 수입<small>8편</small></h3><ul class="sgl"><li><a href="guide-food-import.html">식품 수입 절차와 서류</a><span hidden>처음 수입하는 식품 식품은 세관 통관 전에 식약처 수입신고를 먼저 마쳐야 합니다. 영업등록, 해외제조업소 등록, 정밀검사, 한글표시사항까지 처음 수입할 때 순서와 서류, 수수료를 정리했습니다.</span></li><li><a href="guide-foreign-facility.html">해외제조업소 등록 방법</a><span hidden>식품 수입 준비 수입식품은 해외 제조공장을 식약처에 해외제조업소로 등록해야 합니다. 등록은 수입신고 전까지 신청하고, 유효기간 2년이 끝나기 전에 연장합니다. 준비 정보와 순서를 정리했습니다.</span></li><li><a href="guide-food-label.html">수입식품 한글표시사항</a><span hidden>식품 수입 준비 수입식품은 판매 전에 한글표시사항을 갖춰야 합니다. 제품명, 식품유형, 내용량, 원재료명, 소비기한, 보관방법, 수입판매업소 정보 등 필수 항목과 수출국 부착·보세구역 부착 방법을 정리했습니다.</span></li><li><a href="guide-health-food-import.html">건강기능식품 수입 방법</a><span hidden>식품 수입 판매용 건강기능식품을 수입하려면 수입식품등 수입판매업 영업등록, 해외제조업소 등록, 기능성 원료 확인, 식약처 수입신고, 건강기능식품 한글표시가 필요합니다. 순서와 준비 자료를 정리했습니다.</span></li><li><a href="guide-coffee-import.html">커피 원두 수입 방법</a><span hidden>식품 수입 커피 생두는 식물검역과 식약처 수입신고를, 볶은 원두는 식약처 수입신고를 거칩니다. 카페·로스터리가 처음 원두를 수입할 때 필요한 서류와 순서, 비용을 정리했습니다.</span></li><li><a href="guide-liquor-import.html">와인·주류 수입 절차</a><span hidden>와인·주류 수입 와인, 위스키, 맥주 등 주류를 수입할 때 필요한 주류 수입업 면허, 식약처 수입신고, 해외제조업소 등록, 관세·주세 등 세금, FTA 활용과 수수료를 정리했습니다.</span></li><li><a href="guide-kitchenware-import.html">식기·텀블러·주방용품 수입 절차</a><span hidden>식기·텀블러·조리도구 접시, 컵, 텀블러, 조리도구처럼 음식에 닿는 물건은 식약처 수입신고를 합니다. 해외제조업소 등록, 재질 표시, 최초 정밀검사와 대행 수수료(21만 원부터)를 안내합니다.</span></li><li><a href="guide-olive-oil-import.html">올리브유 수입 절차와 관세율</a><span hidden>엑스트라버진·버진·정제 올리브유 올리브유는 기본 관세율이 5%이고 EU·튀르키예산은 원산지 서류를 갖추면 0%입니다. 식약처 수입신고, 공장 등록, 한글표시, 대행 수수료(28만 원부터)를 순서대로 안내합니다.</span></li></ul></section><section class="gsec" aria-labelledby="sg-cert"><h3 id="sg-cert">화장품·인증·표시<small>5편</small></h3><ul class="sgl"><li><a href="guide-cosmetics-import.html">화장품 수입 절차</a><span hidden>화장품 수입 화장품을 수입해 판매하려면 화장품책임판매업 등록, 수입 전 표준통관예정보고, 한글표시사항이 필요합니다. 처음 수입할 때 순서와 준비 자료, 통관 수수료를 정리했습니다.</span></li><li><a href="guide-kc-import.html">KC 인증 수입</a><span hidden>전기용품·어린이제품·전파 전기용품, 생활용품, 어린이제품, 무선기기는 KC 안전인증이나 전파법 적합성평가 대상인지 수입 전에 확인해야 합니다. 인증 종류, 통관 때 요건확인, 준비 자료와 수수료를 정리했습니다.</span></li><li><a href="guide-origin-marking.html">수입물품 원산지 표시 방법</a><span hidden>원산지 표시 원산지 표시 대상 물품은 수입할 때 ‘원산지: 중국’, ‘Made in China’처럼 원산지를 표시해야 통관됩니다. 표시 대상, 표시 방법, 표시가 없을 때 해결법과 수수료를 정리했습니다.</span></li><li><a href="guide-clothing-import.html">의류 수입 절차와 라벨 표시사항</a><span hidden>의류·패션 잡화 성인 의류는 섬유 혼용률, 수입자, 제조국, 치수, 취급 주의사항을 한글로 표시하고, 원산지 표시를 갖춰야 통관됩니다. 아동복 확인 방법과 통관 수수료(3만 원부터)를 안내합니다.</span></li><li><a href="guide-petfood-import.html">반려동물 사료·간식 수입 절차</a><span hidden>강아지·고양이 사료 강아지·고양이 사료와 간식을 수입해 팔려면 시·도에 성분등록을 하고, 통관 전까지 신고단체에 사료 수입신고를 합니다. 첨부 서류, 한글 표시, 동물성 원료 검역을 안내합니다.</span></li></ul></section><section class="gsec" aria-labelledby="sg-export"><h3 id="sg-export">수출·역직구<small>6편</small></h3><ul class="sgl"><li><a href="guide-cosmetics-export.html">화장품 수출 통관</a><span hidden>화장품 수출 K-뷰티 화장품을 해외로 수출할 때 필요한 수출신고, 서류, FTA 원산지증명서와 인증수출자, 수입국 등록 제도, 원료·용기 관세환급과 수수료를 정리했습니다.</span></li><li><a href="guide-cosmetics-export-country.html">화장품 수출 국가별 준비</a><span hidden>화장품 수출 화장품은 나라마다 판매 전 등록 방법이 다릅니다. 중국 NMPA 등록·신고와 경내책임자, EU CPNP와 책임자(RP), 대만 제품 등록과 PIF, 일본 수입자의 제조판매 신고를 한국 쪽 수출 준비와 함께 정리했습니다.</span></li><li><a href="guide-ecommerce-export-rules.html">해외 전자상거래 수출 제도 변화 2026~2028</a><span hidden>2026~2028 제도 변화 EU는 2026년 7월부터 저가 소포에 품목당 €3 관세를, 미국은 2027년 7월 소액면세를 법으로 폐지하고, 일본은 2028년 4월부터 해외 판매자의 소비세 납부를 시작합니다. 한국에서 역직구로 수출하는 기업이 준비할 데이터와 순서를 정리했습니다.</span></li><li><a href="guide-reimport.html">수출한 물건이 돌아올 때, 재수입 관세 면제</a><span hidden>반품·수리·전시품 수출신고 수리일부터 2년 안에, 해외에서 쓰거나 고치지 않고 돌아온 물품은 관세를 면제받을 수 있습니다. 환급받은 물품, 수리 후 재수입, 전시품의 차이와 서류를 안내합니다.</span></li><li><a href="guide-refund-rate.html">2027년 간이정액환급률표와 바뀐 품목</a><span hidden>2027년 1월 1일 시행 2027년 1월 1일 수리분부터 새 간이정액환급률표를 적용합니다. 4,581개 품목의 2026년·2027년 환급액을 HS코드로 찾고, 식품·화장품에서 오르고 내린 품목을 확인하세요.</span></li><li><a href="guide-car-export.html">중고차 수출 통관 절차와 서류</a><span hidden>수출 말소등록·수출신고 컨테이너로 보내는 중고차는 항만 보세구역에 넣은 뒤 수출신고합니다. 말소등록 서류, 수리 후 30일 안 선적, 말소 후 1년 안 수출 이행 신고, 통관 수수료(15,000원부터)를 안내합니다.</span></li></ul></section><section class="gsec" aria-labelledby="sg-fta"><h3 id="sg-fta">FTA·원산지·환급<small>6편</small></h3><ul class="sgl"><li><a href="guide-approved-exporter.html">인증수출자 유효기간·연장·자율점검</a><span hidden>FTA 원산지 관리 원산지 인증수출자는 유효기간 5년이며 만료 30일 전까지 연장을 신청하면 5년 더 유지됩니다. 자율점검, 공급사 원산지확인서 수집, 원산지증명서 발급 이력까지 기업이 놓치기 쉬운 원산지 관리 순서를 정리했습니다.</span></li><li><a href="guide-origin-certificate.html">원산지증명서 발급 방법</a><span hidden>FTA 원산지증명서 FTA 원산지증명서는 세관·대한상공회의소가 발급하는 기관발급과 수출자가 직접 작성하는 자율발급으로 나뉩니다. 한-아세안·한-중은 기관발급, 한-EU·한-미는 자율발급이며, 한-EU는 건당 6,000유로를 넘으면 인증수출자만 작성할 수 있습니다.</span></li><li><a href="guide-origin-verification.html">FTA 원산지 검증 대응</a><span hidden>원산지 검증 FTA 원산지 검증은 수입국 세관이 원산지증명서가 맞는지 확인하는 절차로, 한국 관세청을 거치는 간접검증과 수입국이 수출자에게 직접 묻는 직접검증이 있습니다. 통지를 받았을 때 확인할 것과 준비 서류를 정리했습니다.</span></li><li><a href="guide-fta-late.html">원산지증명서 늦게 받았을 때</a><span hidden>FTA 사후 적용 수입신고 때 원산지증명서가 없어 관세를 그대로 냈어도, 수입신고 수리일부터 1년 이내라면 협정관세 사후 적용을 신청해 차액을 돌려받을 수 있습니다. 절차와 거절되는 이유를 정리했습니다.</span></li><li><a href="guide-refund-method.html">관세환급 간이정액환급 vs 개별환급</a><span hidden>간이정액환급·개별환급 수입 원재료로 만든 제품을 수출하면 낸 관세를 돌려받을 수 있습니다. 간이정액환급과 개별환급의 차이, 대상 기업, 수출 2년·청구 5년 기한과 수수료를 정리했습니다.</span></li><li><a href="guide-ecuador-fta.html">한-에콰도르 협정 발효, 관세 인하와 원산지증명서 발급</a><span hidden>2026년 12월 28일 발효 한-에콰도르 협정이 2026년 12월 28일 발효됐습니다. 화장품 20%, 라면 30% 등이던 관세가 언제 내려가는지, 원산지증명서를 어디서 발급받는지, 운송 중인 물품은 어떻게 하는지 안내합니다.</span></li></ul></section></div>
+    <p class="smore"><a href="guide.html">요약과 함께 보기 →</a><a href="glossary.html">관세 용어 사전 →</a><a href="check.html#rq">수입 요건 자가진단 →</a></p>
+  </div>
+</section>
+<section class="band dk endcta">
+  <div class="in">
+    <h2>어떤 업무인지 몰라도 괜찮습니다</h2>
+    <p class="lead" style="margin:12px auto 0">품목과 하시려는 일만 알려 주시면 필요한 절차와 서류를 관세사가 정리해 드립니다. 첫 상담은 무료입니다.</p>
+    <div class="cta" style="margin-top:20px;justify-content:center"><a class="btn" href="https://pf.kakao.com/_cinkX/chat" target="_blank" rel="noopener">카카오톡으로 물어보기</a><a class="btn ghost" href="tel:0312877457">전화 031-287-7457 <small>(내선 203)</small></a></div>
+  </div>
+</section>
+</main>
+<footer class="band" style="padding-block:28px;background:var(--soft)">
+  <div class="in" style="display:block">
+    <p><b>유한나 관세사</b> · 우리 회사 통관 전담팀</p>
+    <p style="margin-top:4px">관세사 유한나 (천안관세법인 소속) · 031-287-7457 (내선 203) · hny0409@cacustoms.co.kr</p>
+    <p style="margin-top:4px"><a href="suwon.html">천안관세법인 수원사무소</a> · 경기 수원시 영통구 반달로 110 남일빌딩 4층 402호, 403호 · <a href="https://naver.me/F6QrWlhT" target="_blank" rel="noopener">네이버 지도</a></p>
+    <p style="margin-top:4px"><a href="https://pf.kakao.com/_cinkX" target="_blank" rel="noopener">카카오톡 상담</a> · <a href="https://www.youtube.com/@%EC%9C%A0%EA%B4%80%EC%84%B8%EC%82%ACTV" target="_blank" rel="noopener">유튜브 유관세사TV</a> · <a href="https://blog.naver.com/hnhn9449" target="_blank" rel="noopener">네이버 블로그</a></p>
+    <p style="margin-top:4px">작성·감수 <a href="about.html" rel="author">유한나 관세사</a> · 최종 업데이트 2026년 12월 30일</p>
+    <p class="cr" style="margin-top:4px">© 유한나 관세사. 이 홈페이지의 글과 표를 허락 없이 옮기거나 AI 학습에 쓰는 것을 금합니다. <a href="content-policy.html">콘텐츠 이용 안내</a></p>
+    <p class="langsw" style="margin-top:6px"><a href="index.html" lang="ko">한국어</a> · <a href="en.html" lang="en">English</a> · <a href="zh-cn.html" lang="zh-Hans">简体中文</a> · <a href="zh-tw.html" lang="zh-Hant">繁體中文</a> · <a href="ja.html" lang="ja">日本語</a></p>
+  </div>
+</footer>
+<aside aria-label="빠른 문의"><a class="float kfab" id="fl" href="https://pf.kakao.com/_cinkX/chat" target="_blank" rel="noopener"><svg class="ki" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.48 3 2 6.58 2 11c0 2.84 1.86 5.33 4.66 6.75l-.95 3.48c-.08.3.26.54.52.37l4.13-2.73c.54.07 1.08.13 1.64.13 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>문의하기</a></aside>
+<script>(function(){var f=document.getElementById('fl');if(!f||!('IntersectionObserver' in window))return;var on=[];var io=new IntersectionObserver(function(es){es.forEach(function(e){var i=on.indexOf(e.target);if(e.isIntersecting&&i<0)on.push(e.target);if(!e.isIntersecting&&i>-1)on.splice(i,1)});f.classList.toggle('off',on.length>0)});[].forEach.call(document.querySelectorAll('#contact,.endcta,footer'),function(x){io.observe(x)})})();</script>
+<script src="tools.js" defer></script>
+<script>if(matchMedia("(max-width:700px)").matches)document.querySelectorAll("details.fgrp").forEach(function(d){d.open=false});</script>
+<script src="ask.js" defer></script>
+<script src="protect.js" defer></script>
+</body>
+</html>

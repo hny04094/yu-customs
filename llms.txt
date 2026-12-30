@@ -104,6 +104,7 @@
 - 수입 통관 기간 (서류·검사 지정·요건 확인에 따라 달라짐, 반입일부터 30일 안에 신고, 입항 전 신고 가능): https://hny04094.github.io/yu-customs/guide-customs-time.html
 
 ## 바로 쓰는 도구
+- 서비스 (맡길 수 있는 통관 업무, 관세환급 절차·기한·수수료, 상황별 통관 안내 전체 목록): https://hny04094.github.io/yu-customs/service.html
 - 화물추적 (B/L·화물관리번호·국제우편 번호로 관세청 UNI-PASS 통관 진행 조회, 진행 단계 읽는 법): https://hny04094.github.io/yu-customs/tracking.html
 - 통관현황 (무역업체용 통관 레포트와 화물 진행현황 예시 화면, 고객사 로그인은 계정 발급 준비 중): https://hny04094.github.io/yu-customs/portal.html
 - 수입 요건 자가진단 (물품 종류별 대표 요건): https://hny04094.github.io/yu-customs/check.html#rq

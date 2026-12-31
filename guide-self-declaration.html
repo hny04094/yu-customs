@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src 'self' https://cdn.jsdelivr.net; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com https://*.g.doubleclick.net https://www.google.com https://www.google.co.kr; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://*.g.doubleclick.net https://www.google.com https://www.google.co.kr https://api.web3forms.com https://yu-track.hnhn9449.workers.dev; form-action 'self'; base-uri 'self'; object-src 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google 애널리틱스 (G-6E7DW7782F) · 실제 홈페이지 주소에서만 작동합니다 -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  try{if(/[?&]me=1/.test(location.search))localStorage.setItem('yu_me','1');if(/[?&]me=0/.test(location.search))localStorage.removeItem('yu_me')}catch(e){}
+  var yuMe=!!navigator.webdriver;try{yuMe=yuMe||localStorage.getItem('yu_me')==='1'}catch(e){}
+  if (location.hostname === 'hny04094.github.io' && !yuMe) {
+    var gs = document.createElement('script'); gs.async = true;
+    gs.src = 'https://www.googletagmanager.com/gtag/js?id=G-6E7DW7782F';
+    document.head.appendChild(gs);
+    gtag('js', new Date());
+    gtag('config', 'G-6E7DW7782F');
+    // 문의 버튼 클릭 집계: 전화, 카카오톡, 이메일
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
+      var h = a.getAttribute('href');
+      var t = h.indexOf('tel:') === 0 ? 'phone' : h.indexOf('pf.kakao.com') > -1 ? 'kakao' : h.indexOf('mailto:') === 0 ? 'email' : '';
+      if (t) gtag('event', 'contact_click', { method: t });
+      // 상담 버튼, 메뉴 클릭: 어느 페이지 어느 위치에서 눌렀는지
+      var sec = a.closest('section,header,footer,.kfab'); var pos = sec ? (sec.id || sec.className.split(' ').pop() || sec.tagName.toLowerCase()) : '';
+      if (/#contact$/.test(h)) gtag('event', 'cta_click', { from_page: location.pathname.split('/').pop() || 'index.html', position: pos });
+      else if (a.closest('#qgrid,#start,#who')) gtag('event', 'menu_click', { target: h, position: pos });
+    });
+    // 상담 신청서: 쓰기 시작
+    document.addEventListener('focusin', function (e) {
+      var f = e.target.closest && e.target.closest('form#f'); if (!f || f.dataset.started) return;
+      f.dataset.started = '1'; gtag('event', 'form_start', { form_lang: f.dataset.lang || 'ko' });
+    });
+  }
+</script>
+<title>수입신고 직접 하는 방법 · 관세사에게 맡길 때와 비교 | 유한나 관세사</title>
+<meta name="description" content="사업자는 유니패스에서 신고인부호를 받아 수입신고를 직접 할 수 있습니다. 준비할 것, 신고 순서, 관세사에게 맡길 때와 다른 점, 대행 수수료(3만 원부터)를 비교했습니다.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="tdm-reservation" content="1">
+<meta name="tdm-policy" content="https://hny04094.github.io/yu-customs/content-policy.html">
+<link rel="canonical" href="https://hny04094.github.io/yu-customs/guide-self-declaration.html">
+<link rel="icon" href="favicon-96.png" sizes="96x96" type="image/png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="유한나 관세사">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="수입신고 직접 하는 방법 · 관세사에게 맡길 때와 비교 | 유한나 관세사">
+<meta property="og:description" content="사업자는 유니패스에서 신고인부호를 받아 수입신고를 직접 할 수 있습니다. 준비할 것, 신고 순서, 관세사에게 맡길 때와 다른 점, 대행 수수료(3만 원부터)를 비교했습니다.">
+<meta property="og:url" content="https://hny04094.github.io/yu-customs/guide-self-declaration.html">
+<meta property="og:image" content="https://hny04094.github.io/yu-customs/img/og-guide-self-declaration.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- 네이버·구글 소유 확인 코드는 이 아래에 넣습니다 -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://hny04094.github.io/yu-customs/guide-self-declaration.html#article", "headline": "수입신고, 직접 할까요 맡길까요?", "description": "사업자는 유니패스에서 신고인부호를 받아 수입신고를 직접 할 수 있습니다. 준비할 것, 신고 순서, 관세사에게 맡길 때와 다른 점, 대행 수수료(3만 원부터)를 비교했습니다.", "url": "https://hny04094.github.io/yu-customs/guide-self-declaration.html", "mainEntityOfPage": "https://hny04094.github.io/yu-customs/guide-self-declaration.html", "inLanguage": "ko-KR", "datePublished": "2026-12-31T00:00:00+09:00", "dateModified": "2026-12-31T00:00:00+09:00", "image": ["https://hny04094.github.io/yu-customs/img/og-guide-self-declaration.jpg", "https://hny04094.github.io/yu-customs/img/og-guide-self-declaration-4x3.jpg", "https://hny04094.github.io/yu-customs/img/og-guide-self-declaration-1x1.jpg"], "author": {"@type": "Person", "@id": "https://hny04094.github.io/yu-customs/#founder", "name": "유한나", "jobTitle": "관세사", "url": "https://hny04094.github.io/yu-customs/about.html"}, "publisher": {"@id": "https://hny04094.github.io/yu-customs/#org"}, "isPartOf": {"@id": "https://hny04094.github.io/yu-customs/#website"}, "about": "수입신고 직접 하기와 통관 대행 비교", "citation": ["https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EC%84%B8%EB%B2%95", "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%A0%9C38%EC%A1%B0%EC%9D%982", "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%A0%9C241%EC%A1%B0", "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%A0%9C242%EC%A1%B0"], "usageInfo": "https://hny04094.github.io/yu-customs/content-policy.html", "copyrightHolder": {"@type": "Person", "name": "유한나"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://hny04094.github.io/yu-customs/"}, {"@type": "ListItem", "position": 2, "name": "통관 안내", "item": "https://hny04094.github.io/yu-customs/guide.html"}, {"@type": "ListItem", "position": 3, "name": "직접 신고와 맡기기 비교", "item": "https://hny04094.github.io/yu-customs/guide-self-declaration.html"}]}]}</script>
+<link rel="preload" as="image" href="img/d-import-m.webp" media="(max-width:700px)" fetchpriority="high">
+<link rel="preload" as="image" href="img/d-import.webp" media="(min-width:701px)" fetchpriority="high">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"></noscript>
+<link rel="stylesheet" href="style.css?v=e9a20226">
+</head>
+<body data-topic="수입통관">
+<a class="skip" href="#main">본문 바로가기</a>
+<header>
+  <div class="in">
+    <a class="logo" href="index.html"><i></i>유한나 관세사</a>
+    <nav aria-label="주요 메뉴">
+      <a href="service.html" aria-current="page">서비스</a>
+      <a href="pricing.html">수수료 안내</a>
+      <a href="tracking.html">화물추적</a>
+      <a href="portal.html">통관현황</a>
+      <a href="faq.html">자주 묻는 질문</a>
+      <a href="about.html">관세사 소개</a>
+    </nav>
+    <a class="hlang" href="en.html" lang="en" aria-label="English and other languages">EN<span class="hlg"> · Global</span></a>
+    <a class="btn" href="index.html#contact">무료 상담 신청</a>
+  </div>
+</header>
+<main><!-- short -->
+
+<section id="main" class="band dk dhero" style="--ph:url(img/d-import.webp);--phm:url(img/d-import-m.webp)">
+  <div class="in">
+    <p class="crumb"><a href="index.html">홈</a> › <a href="service.html">서비스</a> › <a href="guide.html">통관 안내</a> › 직접 신고와 맡기기 비교</p>
+    <span class="tag">직접 신고 · 통관 대행</span>
+    <h1>수입신고, 직접 할까요 맡길까요?</h1>
+    <p class="sub">두 방법 모두 가능합니다. 품목과 수입 횟수를 놓고 비교해 보세요.</p>
+    <div class="cta"><a class="btn" href="index.html#contact">상담</a></div>
+  </div>
+</section>
+<div class="band tocband"><div class="in"><nav class="toc" aria-label="이 페이지 순서"><b>이 글의 순서</b><a href="#sum">핵심 답변</a><a href="#compare">비교표</a><a href="#steps">진행 순서</a><a href="#fees">수수료</a></nav></div></div>
+<section id="sum" class="band">
+  <div class="in">
+    <h2>수입신고를 회사가 직접 할 수 있나요?</h2>
+    <div class="dl" style="grid-template-columns:minmax(0,1fr)"><div><span><h3>핵심 답변</h3><p>네. 관세법은 수입신고를 화주나 관세사 명의로 하도록 정하고 있어 수입하는 회사가 직접 신고할 수 있습니다(제242조). 직접 하려면 사업자용 인증서로 통관고유부호를 받고, 유니패스에 업체화주직접신고 유형으로 가입해 세관 승인을 받은 뒤 신고인부호를 받습니다. 같은 물건을 자주 들여오고 신고를 맡을 직원이 있으면 직접 신고가 맞을 수 있습니다. 처음 들여오는 품목이거나 식품, 화장품, 전기제품처럼 먼저 갖출 요건이 있으면 관세사에게 맡기는 편이 준비할 일이 적습니다.</p></span></div></div>
+    <div class="dcols" style="margin-top:20px"><div class="dbox"><h3>직접 신고가 맞는 경우</h3><ul><li>같은 품목을 같은 조건으로 자주 들여옵니다</li><li>HS코드와 세율을 이미 확인해 두었습니다</li><li>검역이나 인증이 필요 없는 품목입니다</li><li>신고와 정정을 맡을 직원이 있습니다</li></ul></div><div class="dbox" style="background:var(--orbg)"><h3>맡기는 편이 맞는 경우</h3><ul><li>처음 들여오는 품목입니다</li><li>식품, 화장품, 전기제품처럼 요건이 있습니다</li><li>FTA 세율을 적용받으려 합니다</li><li>한 해에 몇 번만 수입합니다</li><li>도착 일정이 촘촘합니다</li></ul><small>첫 건만 맡겨 보고 정하셔도 됩니다.</small></div></div>
+  <!-- phil:tm --><details class="tmb" open><summary>이 글에 나오는 말 6개, 쉬운 말로 보기</summary><dl><div><dt>통관고유부호</dt><dd>회사가 수입하고 수출할 때 쓰는 고유 번호입니다.</dd></div><div><dt>요건</dt><dd>식품, 전기제품처럼 물건에 따라 따로 받아야 하는 허가와 인증입니다.</dd></div><div><dt>HS코드</dt><dd>물건마다 붙는 분류 번호입니다. 이 번호로 세율과 필요한 인증이 정해집니다.</dd></div><div><dt>보완</dt><dd>세관이나 기관이 서류나 설명을 더 내 달라고 하는 것입니다.</dd></div><div><dt>인보이스</dt><dd>물건 이름, 수량, 금액을 적은 거래 서류입니다.</dd></div><div><dt>패킹리스트</dt><dd>상자마다 무엇이 몇 개 들었는지 적은 서류입니다.</dd></div></dl></details><!-- /phil:tm -->
+</div>
+</section>
+<section id="compare" class="band alt">
+  <div class="in">
+    <h2>직접 할 때와 맡길 때 무엇이 다른가요?</h2>
+    <div class="ptw"><table class="ptb pt3"><caption>수입신고 직접 하기와 관세사에게 맡기기 비교</caption><thead><tr><th scope="col">항목</th><th scope="col">직접 신고</th><th scope="col">관세사에게 맡기기</th></tr></thead><tbody><tr><th scope="row">준비</th><td data-l="직접 신고">통관고유부호, 사업자용 인증서, 유니패스 가입과 세관 승인, 신고인부호</td><td data-l="맡기기">사업자등록증, 통관고유부호, 거래 서류</td></tr><tr><th scope="row">HS코드와 세율</th><td data-l="직접 신고">회사가 찾아 신고서에 적습니다</td><td data-l="맡기기">관세사가 자료를 보고 확인합니다</td></tr><tr><th scope="row">검역·인증</th><td data-l="직접 신고">필요한지 직접 확인하고 준비합니다</td><td data-l="맡기기">신고 전에 필요한 요건을 알려 드립니다</td></tr><tr><th scope="row">세관 연락</th><td data-l="직접 신고">보완 요청과 검사 일정을 회사가 챙깁니다</td><td data-l="맡기기">관세사가 받아 처리하고 알려 드립니다</td></tr><tr><th scope="row">비용</th><td data-l="직접 신고">대행 수수료가 들지 않습니다</td><td data-l="맡기기">수입통관 30,000원부터 (부가세 별도)</td></tr><tr><th scope="row">세금</th><td data-l="직접 신고">관세와 부가세는 같습니다</td><td data-l="맡기기">관세와 부가세는 같습니다</td></tr></tbody></table></div>
+    <p class="src">직접 신고 준비 순서는 관세청 <a href="https://www.customs.go.kr/download/UNIPASS_FAQ_240604.pdf" target="_blank" rel="noopener">유니패스 자주 묻는 질문(2024년 6월)</a>을 기준으로 적었습니다. 화면과 메뉴 이름은 바뀔 수 있습니다.</p>
+  </div>
+</section>
+<section id="steps" class="band alt">
+  <div class="in">
+    <h2>직접 신고할 때의 순서</h2>
+    <ol class="dsteps"><li><div><h3>통관고유부호 받기</h3><p>유니패스에서 사업자등록번호를 조회하고 사업자용 공동·금융인증서로 확인한 뒤 신청합니다. 인증서를 준비하기 어려우면 세관에 서류를 내고 신청할 수 있습니다. 자세한 내용은 <a href="guide-customs-code.html">통관고유부호 안내</a>에 있습니다.</p></div></li><li><div><h3>유니패스 가입과 신고인부호</h3><p>가입할 때 업체유형에서 무역업체와 업체화주직접신고를 고르고, 서비스종류에서 수출입통관을 고릅니다. 세관이 승인하면 신고인부호가 나옵니다.</p></div></li><li><div><h3>HS코드와 요건 확인</h3><p><a href="guide-hs-code.html">HS코드</a>를 정해야 세율과 검역·인증 대상인지 알 수 있습니다. 헷갈리는 품목은 물건을 보내기 전에 확인해 두세요.</p></div></li><li><div><h3>수입신고서 작성</h3><p>인보이스, 패킹리스트, B/L을 보고 품명, 규격, 수량, 가격을 적습니다. 보세창고나 지정장치장에 들어온 물건은 반입일부터 30일 안에 신고합니다.</p></div></li><li><div><h3>세금 내고 물건 찾기</h3><p>세관이 서류나 물건을 확인하겠다고 하면 자료를 내고, 관세와 부가세를 낸 뒤 신고가 수리되면 물건을 찾습니다. 세금은 <a href="guide-tax-payment.html">납부 방법</a>을 참고하세요.</p></div></li></ol>
+    <div class="dl" style="grid-template-columns:minmax(0,1fr);margin-top:24px"><div><span><h3>첫 건은 맡기고, 그 신고필증을 기준으로 삼아 보세요</h3><p>처음 한 건을 관세사에게 맡기면 신고필증에 HS코드, 세율, 과세가격이 정리되어 나옵니다. 같은 물건을 계속 들여오신다면 그 신고필증을 보면서 다음부터 직접 할지, 계속 맡길지 정하실 수 있습니다.</p></span></div></div>
+  </div>
+</section>
+<section id="fees" class="band">
+  <div class="in">
+    <h2>맡기면 수수료는 얼마인가요?</h2>
+    <p class="feesum">과세가격 1,000만 원짜리 물건이면 수입통관 수수료는 30,000원이고 부가세는 따로입니다. 첫 상담과 품목·요건 사전 검토는 무료입니다.</p>
+    <div class="ptw"><table class="ptb pt3"><thead><tr><th>업무</th><th>수수료</th><th>기준</th></tr></thead><tbody><tr><th scope="row">수입통관</th><td data-l="수수료" class="pr">30,000원부터</td><td data-l="기준">과세가격(CIF)의 0.2%, 1,500만 원 이하 물건이면 30,000원</td></tr><tr><th scope="row">세관 검사 입회</th><td data-l="수수료" class="pr">50,000원부터</td><td data-l="기준">검사 대상으로 선별된 경우, 검사 1회</td></tr><tr><th scope="row">수입신고 정정</th><td data-l="수수료" class="pr">20,000원부터</td><td data-l="기준">세금이 그대로면 20,000원, 세금이 바뀌면 30,000원부터</td></tr><tr><th scope="row">품목분류 사전심사</th><td data-l="수수료" class="pr">50,000원부터</td><td data-l="기준">신청서 작성 50,000원 · 품목 검토 후 신청 200,000원</td></tr></tbody></table></div>
+    <p class="src">부가세 별도 · 2026년 12월 기준 · 관세·부가세 등 세금과 운송·검사기관 비용은 따로입니다. <a href="pricing.html#detail">전체 수수료 보기 →</a></p>
+    <p class="src" style="margin-top:20px">근거: 관세청 유니패스 자주 묻는 질문(<a href="https://www.customs.go.kr/download/UNIPASS_FAQ_240604.pdf" target="_blank" rel="noopener">2024.6</a>, <a href="https://www.customs.go.kr/download/UNIPASS_FAQ_210524.pdf" target="_blank" rel="noopener">2021.5</a>) · <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EC%84%B8%EB%B2%95" target="_blank" rel="noopener">「관세법」</a> <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%A0%9C38%EC%A1%B0%EC%9D%982" target="_blank" rel="noopener">제38조의2</a>(보정), <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%A0%9C241%EC%A1%B0" target="_blank" rel="noopener">제241조</a>(수출·수입 또는 반송의 신고), <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%A0%9C242%EC%A1%B0" target="_blank" rel="noopener">제242조</a>(수출·수입·반송 등의 신고인) · 개별 사안은 품목과 거래 조건에 따라 달라질 수 있습니다.</p>
+  </div>
+</section>
+<section class="band dk endcta">
+  <div class="in">
+    <h2>직접 할지 맡길지, 품목부터 알려 주세요</h2>
+    <p class="lead" style="margin-inline:auto">무엇을 어느 나라에서 들여오는지 알려 주시면 필요한 요건과 맡길 때 비용을 알려 드립니다. 직접 하셔도 되는 품목이면 그렇게 말씀드립니다.</p>
+    <div class="cta" style="justify-content:center"></div>
+  </div>
+</section>
+</main>
+<footer class="band" style="padding-block:28px;background:var(--soft)">
+  <div class="in" style="display:block">
+    <p><b>유한나 관세사</b> · 우리 회사 통관 전담팀</p>
+    <p style="margin-top:4px">관세사 유한나 (천안관세법인 소속) · 031-287-7457 (내선 203) · hny0409@cacustoms.co.kr</p>
+    <p style="margin-top:4px"><a href="suwon.html">천안관세법인 수원사무소</a> · 경기 수원시 영통구 반달로 110 남일빌딩 4층 402호, 403호 · <a href="https://naver.me/F6QrWlhT" target="_blank" rel="noopener">네이버 지도</a></p>
+    <p style="margin-top:4px"><a href="https://pf.kakao.com/_cinkX" target="_blank" rel="noopener">카카오톡 상담</a> · <a href="https://www.youtube.com/@%EC%9C%A0%EA%B4%80%EC%84%B8%EC%82%ACTV" target="_blank" rel="noopener">유튜브 유관세사TV</a> · <a href="https://blog.naver.com/hnhn9449" target="_blank" rel="noopener">네이버 블로그</a></p>
+    <p style="margin-top:4px">작성·감수 <a href="about.html" rel="author">유한나 관세사</a> · 최종 업데이트 2026년 12월 31일</p>
+    <p class="cr" style="margin-top:4px">© 유한나 관세사. 이 홈페이지의 글과 표를 허락 없이 옮기거나 AI 학습에 쓰는 것을 금합니다. <a href="content-policy.html">콘텐츠 이용 안내</a></p>
+    <p class="langsw" style="margin-top:6px"><a href="index.html" lang="ko">한국어</a> · <a href="en.html" lang="en">English</a> · <a href="zh-cn.html" lang="zh-Hans">简体中文</a> · <a href="zh-tw.html" lang="zh-Hant">繁體中文</a> · <a href="ja.html" lang="ja">日本語</a></p>
+  </div>
+</footer>
+<aside aria-label="빠른 문의"><a class="float kfab" id="fl" href="https://pf.kakao.com/_cinkX/chat" target="_blank" rel="noopener"><svg class="ki" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.48 3 2 6.58 2 11c0 2.84 1.86 5.33 4.66 6.75l-.95 3.48c-.08.3.26.54.52.37l4.13-2.73c.54.07 1.08.13 1.64.13 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>문의하기</a></aside>
+<script>(function(){var f=document.getElementById('fl');if(!f||!('IntersectionObserver' in window))return;var on=[];var io=new IntersectionObserver(function(es){es.forEach(function(e){var i=on.indexOf(e.target);if(e.isIntersecting&&i<0)on.push(e.target);if(!e.isIntersecting&&i>-1)on.splice(i,1)});f.classList.toggle('off',on.length>0)});[].forEach.call(document.querySelectorAll('#contact,.endcta,footer'),function(x){io.observe(x)})})();</script>
+<script src="tools.js?v=6a33ea8d" defer></script>
+<script src="ask.js?v=5dde59ac" defer></script>
+<script src="protect.js?v=e9194094" defer></script>
+</body>
+</html>

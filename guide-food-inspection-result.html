@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src 'self' https://cdn.jsdelivr.net; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com https://*.g.doubleclick.net https://www.google.com https://www.google.co.kr; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://*.g.doubleclick.net https://www.google.com https://www.google.co.kr https://api.web3forms.com https://yu-track.hnhn9449.workers.dev; form-action 'self'; base-uri 'self'; object-src 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google 애널리틱스 (G-6E7DW7782F) · 실제 홈페이지 주소에서만 작동합니다 -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  try{if(/[?&]me=1/.test(location.search))localStorage.setItem('yu_me','1');if(/[?&]me=0/.test(location.search))localStorage.removeItem('yu_me')}catch(e){}
+  var yuMe=!!navigator.webdriver;try{yuMe=yuMe||localStorage.getItem('yu_me')==='1'}catch(e){}
+  if (location.hostname === 'hny04094.github.io' && !yuMe) {
+    var gs = document.createElement('script'); gs.async = true;
+    gs.src = 'https://www.googletagmanager.com/gtag/js?id=G-6E7DW7782F';
+    document.head.appendChild(gs);
+    gtag('js', new Date());
+    gtag('config', 'G-6E7DW7782F');
+    // 문의 버튼 클릭 집계: 전화, 카카오톡, 이메일
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
+      var h = a.getAttribute('href');
+      var t = h.indexOf('tel:') === 0 ? 'phone' : h.indexOf('pf.kakao.com') > -1 ? 'kakao' : h.indexOf('mailto:') === 0 ? 'email' : '';
+      if (t) gtag('event', 'contact_click', { method: t });
+      // 상담 버튼, 메뉴 클릭: 어느 페이지 어느 위치에서 눌렀는지
+      var sec = a.closest('section,header,footer,.kfab'); var pos = sec ? (sec.id || sec.className.split(' ').pop() || sec.tagName.toLowerCase()) : '';
+      if (/#contact$/.test(h)) gtag('event', 'cta_click', { from_page: location.pathname.split('/').pop() || 'index.html', position: pos });
+      else if (a.closest('#qgrid,#start,#who')) gtag('event', 'menu_click', { target: h, position: pos });
+    });
+    // 상담 신청서: 쓰기 시작
+    document.addEventListener('focusin', function (e) {
+      var f = e.target.closest && e.target.closest('form#f'); if (!f || f.dataset.started) return;
+      f.dataset.started = '1'; gtag('event', 'form_start', { form_lang: f.dataset.lang || 'ko' });
+    });
+  }
+</script>
+<title>수입식품 부적합 통보 받았을 때 · 재검사 60일, 반송 | 유한나 관세사</title>
+<meta name="description" content="수입식품 검사에서 부적합 통보를 받으면 1년 안에 반송, 다른 나라 반출, 사료 전환, 폐기 중 하나를 합니다. 재검사는 60일 안에 신청합니다. 순서와 서류, 수수료를 안내합니다.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="tdm-reservation" content="1">
+<meta name="tdm-policy" content="https://hny04094.github.io/yu-customs/content-policy.html">
+<link rel="canonical" href="https://hny04094.github.io/yu-customs/guide-food-inspection-result.html">
+<link rel="icon" href="favicon-96.png" sizes="96x96" type="image/png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="유한나 관세사">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="수입식품 부적합 통보 받았을 때 · 재검사 60일, 반송 | 유한나 관세사">
+<meta property="og:description" content="수입식품 검사에서 부적합 통보를 받으면 1년 안에 반송, 다른 나라 반출, 사료 전환, 폐기 중 하나를 합니다. 재검사는 60일 안에 신청합니다. 순서와 서류, 수수료를 안내합니다.">
+<meta property="og:url" content="https://hny04094.github.io/yu-customs/guide-food-inspection-result.html">
+<meta property="og:image" content="https://hny04094.github.io/yu-customs/img/og-guide-food-inspection-result.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- 네이버·구글 소유 확인 코드는 이 아래에 넣습니다 -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://hny04094.github.io/yu-customs/guide-food-inspection-result.html#article", "headline": "수입식품 검사에서 부적합 통보를 받았을 때", "description": "수입식품 검사에서 부적합 통보를 받으면 1년 안에 반송, 다른 나라 반출, 사료 전환, 폐기 중 하나를 합니다. 재검사는 60일 안에 신청합니다. 순서와 서류, 수수료를 안내합니다.", "url": "https://hny04094.github.io/yu-customs/guide-food-inspection-result.html", "mainEntityOfPage": "https://hny04094.github.io/yu-customs/guide-food-inspection-result.html", "inLanguage": "ko-KR", "datePublished": "2026-12-31T00:00:00+09:00", "dateModified": "2026-12-31T00:00:00+09:00", "image": ["https://hny04094.github.io/yu-customs/img/og-guide-food-inspection-result.jpg", "https://hny04094.github.io/yu-customs/img/og-guide-food-inspection-result-4x3.jpg", "https://hny04094.github.io/yu-customs/img/og-guide-food-inspection-result-1x1.jpg"], "author": {"@type": "Person", "@id": "https://hny04094.github.io/yu-customs/#founder", "name": "유한나", "jobTitle": "관세사", "url": "https://hny04094.github.io/yu-customs/about.html"}, "publisher": {"@id": "https://hny04094.github.io/yu-customs/#org"}, "isPartOf": {"@id": "https://hny04094.github.io/yu-customs/#website"}, "about": "수입식품 부적합 통보와 재검사", "citation": ["https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%88%98%EC%9E%85%EC%8B%9D%ED%92%88%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%ED%8A%B9%EB%B3%84%EB%B2%95%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99", "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%88%98%EC%9E%85%EC%8B%9D%ED%92%88%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%ED%8A%B9%EB%B3%84%EB%B2%95%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99/%EC%A0%9C30%EC%A1%B0", "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%88%98%EC%9E%85%EC%8B%9D%ED%92%88%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%ED%8A%B9%EB%B3%84%EB%B2%95%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99/%EC%A0%9C31%EC%A1%B0", "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%88%98%EC%9E%85%EC%8B%9D%ED%92%88%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%ED%8A%B9%EB%B3%84%EB%B2%95%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99/%EC%A0%9C34%EC%A1%B0", "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%8B%9D%ED%92%88%EC%9C%84%EC%83%9D%EB%B2%95", "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%8B%9D%ED%92%88%EC%9C%84%EC%83%9D%EB%B2%95/%EC%A0%9C23%EC%A1%B0", "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%8B%9D%ED%92%88%EC%9C%84%EC%83%9D%EB%B2%95%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99", "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%8B%9D%ED%92%88%EC%9C%84%EC%83%9D%EB%B2%95%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99/%EC%A0%9C20%EC%A1%B0%EC%9D%982", "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%8B%9D%ED%92%88%EC%9C%84%EC%83%9D%EB%B2%95%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99/%EC%A0%9C21%EC%A1%B0"], "usageInfo": "https://hny04094.github.io/yu-customs/content-policy.html", "copyrightHolder": {"@type": "Person", "name": "유한나"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://hny04094.github.io/yu-customs/"}, {"@type": "ListItem", "position": 2, "name": "통관 안내", "item": "https://hny04094.github.io/yu-customs/guide.html"}, {"@type": "ListItem", "position": 3, "name": "수입식품 부적합 통보", "item": "https://hny04094.github.io/yu-customs/guide-food-inspection-result.html"}]}]}</script>
+<link rel="preload" as="image" href="img/d-import-m.webp" media="(max-width:700px)" fetchpriority="high">
+<link rel="preload" as="image" href="img/d-import.webp" media="(min-width:701px)" fetchpriority="high">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"></noscript>
+<link rel="stylesheet" href="style.css?v=e9a20226">
+</head>
+<body data-topic="검역·요건 확인">
+<a class="skip" href="#main">본문 바로가기</a>
+<header>
+  <div class="in">
+    <a class="logo" href="index.html"><i></i>유한나 관세사</a>
+    <nav aria-label="주요 메뉴">
+      <a href="service.html" aria-current="page">서비스</a>
+      <a href="pricing.html">수수료 안내</a>
+      <a href="tracking.html">화물추적</a>
+      <a href="portal.html">통관현황</a>
+      <a href="faq.html">자주 묻는 질문</a>
+      <a href="about.html">관세사 소개</a>
+    </nav>
+    <a class="hlang" href="en.html" lang="en" aria-label="English and other languages">EN<span class="hlg"> · Global</span></a>
+    <a class="btn" href="index.html#contact">무료 상담 신청</a>
+  </div>
+</header>
+<main><!-- short -->
+
+<section id="main" class="band dk dhero" style="--ph:url(img/d-check.webp);--phm:url(img/d-check-m.webp)">
+  <div class="in">
+    <p class="crumb"><a href="index.html">홈</a> › <a href="service.html">서비스</a> › <a href="guide.html">통관 안내</a> › 수입식품 부적합 통보</p>
+    <span class="tag">부적합 통보 · 재검사 · 반송</span>
+    <h1>수입식품 검사에서 부적합 통보를 받았을 때</h1>
+    <p class="sub">통보서의 날짜와 검사 항목부터 확인하세요. 할 수 있는 일이 여기에서 정해집니다.</p>
+    <div class="cta"><a class="btn" href="index.html#contact">상담</a></div>
+  </div>
+</section>
+<div class="band tocband"><div class="in"><nav class="toc" aria-label="이 페이지 순서"><b>이 글의 순서</b><a href="#sum">핵심 답변</a><a href="#choice">처리 방법</a><a href="#steps">진행 순서</a><a href="#fees">수수료</a></nav></div></div>
+<section id="sum" class="band">
+  <div class="in">
+    <h2>부적합 통보를 받으면 무엇부터 하나요?</h2>
+    <div class="dl" style="grid-template-columns:minmax(0,1fr)"><div><span><h3>핵심 답변</h3><p>부적합통보서에서 통보받은 날과 기준을 벗어난 검사 항목을 먼저 확인합니다. 검사 결과에 이의가 있으면 통보받은 날부터 60일 안에 재검사를 신청할 수 있습니다. 재검사를 하지 않는다면 통보받은 날부터 1년 안에 반송, 다른 나라로 반출, 사료 전환, 공공 목적 제공, 폐기 가운데 하나로 처리합니다. 같은 제품을 다시 들여올 계획이면 제조공장과 원인을 찾아 고친 자료를 함께 준비하세요.</p></span></div></div>
+    <div class="dcols" style="margin-top:20px"><div class="dbox"><h3>통보서에서 볼 것</h3><ul><li>통보받은 날 (60일과 1년을 세는 기준)</li><li>부적합 항목과 검사 수치, 기준값</li><li>제품명, 제조공장, 제조일이나 소비기한</li><li>물량과 지금 보관 중인 창고</li></ul></div><div class="dbox" style="background:var(--orbg)"><h3>함께 모을 자료</h3><ul><li>수입신고 서류와 B/L</li><li>제조공장의 성분 분석표</li><li>제조 공정과 원재료 자료</li><li>공급처와 맺은 계약서의 반품 조건</li></ul><small>통보서 사진만 먼저 보내 주셔도 남은 기간과 방법을 알려 드립니다.</small></div></div>
+  <!-- phil:tm --><details class="tmb" open><summary>이 글에 나오는 말 6개, 쉬운 말로 보기</summary><dl><div><dt>반출</dt><dd>통관이 끝난 물건을 창고에서 꺼내는 것입니다.</dd></div><div><dt>B/L</dt><dd>배로 보낼 때 받는 운송 서류입니다. 여기 적힌 번호로 화물을 찾습니다.</dd></div><div><dt>보세구역</dt><dd>통관이 끝나기 전의 물건을 두는 곳입니다.</dd></div><div><dt>FOB</dt><dd>수출할 때 배나 비행기에 싣기까지 든 금액입니다. 해외 운임은 넣지 않습니다.</dd></div><div><dt>정밀검사</dt><dd>제품을 검사기관에 보내 성분과 안전을 확인하는 검사입니다.</dd></div><div><dt>수리</dt><dd>세관이 신고를 받아 주어 통관이 끝났다는 뜻입니다.</dd></div></dl></details><!-- /phil:tm -->
+</div>
+</section>
+<section id="choice" class="band alt">
+  <div class="in">
+    <h2>부적합 식품은 어떻게 처리하나요?</h2>
+    <p class="lead">수입식품안전관리 특별법 시행규칙 제34조가 정한 방법입니다. 통보받은 날부터 1년 안에 하나를 골라 마칩니다.</p>
+    <div class="ptw"><table class="ptb pt3"><caption>부적합 수입식품 처리 방법</caption><thead><tr><th scope="col">방법</th><th scope="col">내용</th><th scope="col">먼저 확인할 것</th></tr></thead><tbody><tr><th scope="row">수출국으로 반송</th><td data-l="내용">물건을 보낸 나라로 돌려보냅니다</td><td data-l="확인할 것">공급처가 받아 주는지, 운임을 누가 내는지</td></tr><tr><th scope="row">다른 나라로 반출</th><td data-l="내용">수출국이 아닌 나라로 보냅니다</td><td data-l="확인할 것">받는 나라의 기준에 맞는지</td></tr><tr><th scope="row">사료로 전환</th><td data-l="내용">농림축산식품부장관의 승인을 받아 사료로 씁니다</td><td data-l="확인할 것">사료관리법에서 사료로 쓸 수 있는 원료나 가공식품인지</td></tr><tr><th scope="row">공공 목적으로 제공</th><td data-l="내용">중앙행정기관이나 지방자치단체가 먹는 용도가 아닌 공적 목적으로 쓰도록 제공합니다</td><td data-l="확인할 것">받을 기관이 있는지</td></tr><tr><th scope="row">폐기</th><td data-l="내용">국내에서 폐기합니다</td><td data-l="확인할 것">폐기 비용과 보관료</td></tr></tbody></table></div>
+    <p class="src">창고 보관료는 처리할 때까지 이어질 수 있으니 공급처와의 반품 협의를 먼저 시작하세요.</p>
+  </div>
+</section>
+<section id="retest" class="band">
+  <div class="in">
+    <h2>재검사는 언제 신청할 수 있나요?</h2>
+    <p class="lead">같은 제품을 다른 검사기관에서 검사한 결과가 통보받은 결과와 다를 때 신청합니다.</p>
+    <div class="dcols" style="margin-top:20px"><div class="dbox"><h3>신청 조건</h3><ul><li>통보받은 날부터 60일 안에 신청</li><li>같은 날, 같은 공장, 같은 공정으로 만든 제품</li><li>식약처장이 인정하는 국내외 검사기관 2곳 이상에서 같은 항목을 검사</li><li>검사성적서와 같은 제품임을 보여 주는 자료 제출</li></ul></div><div class="dbox" style="background:var(--orbg)"><h3>재검사 대상이 아닌 항목</h3><ul><li>이물</li><li>미생물</li><li>곰팡이독소</li><li>잔류농약</li><li>잔류동물용의약품</li></ul><small>이 항목이면 처리 방법과 다음 수입 준비로 바로 넘어가세요.</small></div></div>
+    <p class="src">재검사 수수료와 보세창고료는 영업자가 냅니다(식품위생법 제23조, 같은 법 시행규칙 제20조의2, 제21조).</p>
+  </div>
+</section>
+<section id="steps" class="band alt">
+  <div class="in">
+    <h2>부적합 통보 뒤 진행 순서</h2>
+    <ol class="dsteps"><li><div><h3>통보서 확인</h3><p>통보받은 날, 부적합 항목, 물량을 확인하고 60일과 1년이 되는 날을 적어 둡니다.</p></div></li><li><div><h3>재검사할지 정하기</h3><p>항목이 재검사 대상인지, 같은 날 만든 제품이 남아 있는지 봅니다. 두 곳 이상의 검사 결과가 필요하므로 일정부터 잡습니다.</p></div></li><li><div><h3>공급처와 협의</h3><p>통보서를 공급처에 보내 원인을 묻고 반송과 비용을 협의합니다. 계약서에 한국 검사 기준에 맞지 않을 때의 반품 조건이 있는지 확인하세요.</p></div></li><li><div><h3>처리와 신고</h3><p>반송하기로 했다면 세관에 반송신고를 합니다. 사료 전환은 승인을 먼저 받습니다. 처리 계획을 언제, 어떤 서식으로 낼지는 통보한 지방식약청에 확인합니다.</p></div></li><li><div><h3>다음 수입 준비</h3><p>원재료나 공정을 바꿨다면 새 분석표를 받아 식품공전 기준과 비교합니다. 견본으로 먼저 검사해 보고 본 물량을 보내면 일정 잡기가 수월합니다.</p></div></li></ol>
+    <div class="dl" style="grid-template-columns:minmax(0,1fr);margin-top:24px"><div><span><h3>표시만 고치면 되는 경우도 있습니다</h3><p>한글표시 기준을 벗어난 정도가 가볍다고 식약처가 인정하면, 팔기 전에 고치는 조건으로 수입신고확인증을 받을 수 있습니다(시행규칙 제31조). 라벨 문안은 선적 전에 <a href="guide-food-label.html">한글표시 안내</a>로 확인해 두세요.</p></span></div></div>
+  </div>
+</section>
+<section id="fees" class="band">
+  <div class="in">
+    <h2>반송과 다시 수입할 때 수수료는 얼마인가요?</h2>
+    <p class="feesum">돌려보내는 금액이 2,000만 원 이하면 반송통관 수수료는 30,000원입니다. 부가세, 해외 운임, 검사기관 수수료는 따로입니다.</p>
+    <div class="ptw"><table class="ptb pt3"><thead><tr><th>업무</th><th>수수료</th><th>기준</th></tr></thead><tbody><tr><th scope="row">반송통관</th><td data-l="수수료" class="pr">30,000원부터</td><td data-l="기준">돌려보내는 금액(FOB)의 0.15%, 2,000만 원 이하면 30,000원</td></tr><tr><th scope="row">식품 수입신고 (최초 수입·정밀검사)</th><td data-l="수수료" class="pr">150,000~200,000원</td><td data-l="기준">건당 · 검사기관 수수료 별도</td></tr><tr><th scope="row">한글표시사항 검토</th><td data-l="수수료" class="pr">50,000원부터</td><td data-l="기준">식품 라벨 기준. 라벨 인쇄와 디자인은 따로입니다</td></tr><tr><th scope="row">보수작업 승인 신청</th><td data-l="수수료" class="pr">20,000원</td><td data-l="기준">라벨 부착 등, 건당</td></tr></tbody></table></div>
+    <p class="src">부가세 별도 · 2026년 12월 기준 · 관세·부가세 등 세금과 운송·검사기관 비용은 따로입니다. <a href="pricing.html#detail">전체 수수료 보기 →</a></p>
+    <p class="src" style="margin-top:20px">근거: <a href="https://www.fnnews.com/news/202609301408426784" target="_blank" rel="noopener">식약처 정밀검사 확대 발표 보도(2026.9.30)</a> · <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%88%98%EC%9E%85%EC%8B%9D%ED%92%88%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%ED%8A%B9%EB%B3%84%EB%B2%95%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99" target="_blank" rel="noopener">「수입식품안전관리 특별법 시행규칙」</a> <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%88%98%EC%9E%85%EC%8B%9D%ED%92%88%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%ED%8A%B9%EB%B3%84%EB%B2%95%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99/%EC%A0%9C30%EC%A1%B0" target="_blank" rel="noopener">제30조</a>(수입식품등의 검사 등), <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%88%98%EC%9E%85%EC%8B%9D%ED%92%88%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%ED%8A%B9%EB%B3%84%EB%B2%95%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99/%EC%A0%9C31%EC%A1%B0" target="_blank" rel="noopener">제31조</a>(조건부 수입 검사), <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%88%98%EC%9E%85%EC%8B%9D%ED%92%88%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%ED%8A%B9%EB%B3%84%EB%B2%95%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99/%EC%A0%9C34%EC%A1%B0" target="_blank" rel="noopener">제34조</a>(수입식품등의 사후관리) · <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%8B%9D%ED%92%88%EC%9C%84%EC%83%9D%EB%B2%95" target="_blank" rel="noopener">「식품위생법」</a> <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%8B%9D%ED%92%88%EC%9C%84%EC%83%9D%EB%B2%95/%EC%A0%9C23%EC%A1%B0" target="_blank" rel="noopener">제23조</a>(식품등의 재검사) · <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%8B%9D%ED%92%88%EC%9C%84%EC%83%9D%EB%B2%95%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99" target="_blank" rel="noopener">「식품위생법 시행규칙」</a> <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%8B%9D%ED%92%88%EC%9C%84%EC%83%9D%EB%B2%95%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99/%EC%A0%9C20%EC%A1%B0%EC%9D%982" target="_blank" rel="noopener">제20조의2</a>(재검사 요청 절차), <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%8B%9D%ED%92%88%EC%9C%84%EC%83%9D%EB%B2%95%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99/%EC%A0%9C21%EC%A1%B0" target="_blank" rel="noopener">제21조</a>(재검사 제외대상) · 개별 사안은 품목과 거래 조건에 따라 달라질 수 있습니다.</p>
+  </div>
+</section>
+<section class="band dk endcta">
+  <div class="in">
+    <h2>부적합통보서 사진부터 보내 주세요</h2>
+    <p class="lead" style="margin-inline:auto">남은 기간과 재검사 대상인지, 반송 절차와 비용을 관세사가 확인해 드립니다. 첫 상담은 무료입니다.</p>
+    <div class="cta" style="justify-content:center"></div>
+  </div>
+</section>
+</main>
+<footer class="band" style="padding-block:28px;background:var(--soft)">
+  <div class="in" style="display:block">
+    <p><b>유한나 관세사</b> · 우리 회사 통관 전담팀</p>
+    <p style="margin-top:4px">관세사 유한나 (천안관세법인 소속) · 031-287-7457 (내선 203) · hny0409@cacustoms.co.kr</p>
+    <p style="margin-top:4px"><a href="suwon.html">천안관세법인 수원사무소</a> · 경기 수원시 영통구 반달로 110 남일빌딩 4층 402호, 403호 · <a href="https://naver.me/F6QrWlhT" target="_blank" rel="noopener">네이버 지도</a></p>
+    <p style="margin-top:4px"><a href="https://pf.kakao.com/_cinkX" target="_blank" rel="noopener">카카오톡 상담</a> · <a href="https://www.youtube.com/@%EC%9C%A0%EA%B4%80%EC%84%B8%EC%82%ACTV" target="_blank" rel="noopener">유튜브 유관세사TV</a> · <a href="https://blog.naver.com/hnhn9449" target="_blank" rel="noopener">네이버 블로그</a></p>
+    <p style="margin-top:4px">작성·감수 <a href="about.html" rel="author">유한나 관세사</a> · 최종 업데이트 2026년 12월 31일</p>
+    <p class="cr" style="margin-top:4px">© 유한나 관세사. 이 홈페이지의 글과 표를 허락 없이 옮기거나 AI 학습에 쓰는 것을 금합니다. <a href="content-policy.html">콘텐츠 이용 안내</a></p>
+    <p class="langsw" style="margin-top:6px"><a href="index.html" lang="ko">한국어</a> · <a href="en.html" lang="en">English</a> · <a href="zh-cn.html" lang="zh-Hans">简体中文</a> · <a href="zh-tw.html" lang="zh-Hant">繁體中文</a> · <a href="ja.html" lang="ja">日本語</a></p>
+  </div>
+</footer>
+<aside aria-label="빠른 문의"><a class="float kfab" id="fl" href="https://pf.kakao.com/_cinkX/chat" target="_blank" rel="noopener"><svg class="ki" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.48 3 2 6.58 2 11c0 2.84 1.86 5.33 4.66 6.75l-.95 3.48c-.08.3.26.54.52.37l4.13-2.73c.54.07 1.08.13 1.64.13 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>문의하기</a></aside>
+<script>(function(){var f=document.getElementById('fl');if(!f||!('IntersectionObserver' in window))return;var on=[];var io=new IntersectionObserver(function(es){es.forEach(function(e){var i=on.indexOf(e.target);if(e.isIntersecting&&i<0)on.push(e.target);if(!e.isIntersecting&&i>-1)on.splice(i,1)});f.classList.toggle('off',on.length>0)});[].forEach.call(document.querySelectorAll('#contact,.endcta,footer'),function(x){io.observe(x)})})();</script>
+<script src="tools.js?v=6a33ea8d" defer></script>
+<script src="ask.js?v=5dde59ac" defer></script>
+<script src="protect.js?v=e9194094" defer></script>
+</body>
+</html>

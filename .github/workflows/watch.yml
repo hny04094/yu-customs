@@ -9,6 +9,6 @@ jobs:
   watch:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: 실제 홈페이지가 저장소와 같은지 확인 (다르면 깃허브가 메일로 알려 줍니다)
         run: python3 scripts/watch_live.py || (sleep 300 && git pull -q && python3 scripts/watch_live.py)

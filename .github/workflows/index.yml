@@ -10,7 +10,7 @@ jobs:
     if: "!contains(github.event.head_commit.message, '[skip index]')"
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           fetch-depth: 2
       - name: 바뀐 페이지 찾기
@@ -18,8 +18,10 @@ jobs:
         run: echo "files=$(git diff --name-only HEAD~1 HEAD -- '*.html' | tr '\n' ' ')" >> "$GITHUB_OUTPUT"
       - name: 사이트맵 날짜 갱신
         if: steps.diff.outputs.files != ''
+        env:
+          FILES: ${{ steps.diff.outputs.files }}
         run: |
-          python3 scripts/sitemap_lastmod.py ${{ steps.diff.outputs.files }}
+          python3 scripts/sitemap_lastmod.py $FILES
           if ! git diff --quiet sitemap.xml; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -31,9 +33,11 @@ jobs:
         run: sleep 120
       - name: 네이버·빙에 IndexNow로 알림
         if: steps.diff.outputs.files != ''
+        env:
+          FILES: ${{ steps.diff.outputs.files }}
         run: |
           B=https://hny04094.github.io/yu-customs
-          URLS=$(for f in ${{ steps.diff.outputs.files }} sitemap.xml; do if [ "$f" = index.html ]; then echo "\"$B/\""; else echo "\"$B/$f\""; fi; done | paste -sd, -)
+          URLS=$(for f in $FILES sitemap.xml; do if [ "$f" = index.html ]; then echo "\"$B/\""; else echo "\"$B/$f\""; fi; done | paste -sd, -)
           BODY="{\"host\":\"hny04094.github.io\",\"key\":\"64d2cd64ee57f2f9f0452690796c919a\",\"keyLocation\":\"$B/64d2cd64ee57f2f9f0452690796c919a.txt\",\"urlList\":[$URLS]}"
           echo "$BODY"
           curl -s -o /dev/null -w "naver %{http_code}\n" -H "Content-Type: application/json; charset=utf-8" -d "$BODY" https://searchadvisor.naver.com/indexnow

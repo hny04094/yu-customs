@@ -1,0 +1,14 @@
+name: 홈페이지 변조 감시
+on:
+  schedule:
+    - cron: '23 21 * * *'   # 매일 오전 6시 23분(한국 시간)
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: 실제 홈페이지가 저장소와 같은지 확인 (다르면 깃허브가 메일로 알려 줍니다)
+        run: python3 scripts/watch_live.py || (sleep 300 && git pull -q && python3 scripts/watch_live.py)

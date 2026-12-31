@@ -1,0 +1,10 @@
+# 자동화에 쓰는 도구의 보안 업데이트를 매달 확인합니다
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns: ['*']
